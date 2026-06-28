@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/swipeViewGroup" android:background="@color/C_Black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/C_Gray2" android:id="@id/swipeChannelName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" style="@style/LoadingChannelName" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/C_Gray1" android:id="@id/swipeProgramName" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/LoadingProgramName" />
+        <ImageView android:gravity="center_horizontal" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="15.0dp" android:src="@drawable/activity_circle" />
+    </LinearLayout>
+</FrameLayout>

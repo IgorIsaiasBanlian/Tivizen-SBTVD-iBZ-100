@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15.0sp" android:textColor="@color/C_Gray1" android:id="@id/channelScanStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/message_scanning_channels" />
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_marginTop="16.0dp" android:progressDrawable="@drawable/progress_bar" style="?android:attr/progressBarStyleHorizontal" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/C_Gray2" android:gravity="right" android:id="@id/lbl_progress_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="0/56" />
+        <ListView android:id="@id/list_view" android:background="@android:color/transparent" android:fadingEdgeLength="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8.0dp" android:listSelector="@android:color/transparent" android:cacheColorHint="#00000000" android:divider="@android:color/transparent" android:dividerHeight="0.0dp" />
+    </LinearLayout>
+</FrameLayout>

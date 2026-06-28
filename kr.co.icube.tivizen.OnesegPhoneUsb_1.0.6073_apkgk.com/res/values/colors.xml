@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="C_Blue1">#37a0c8</color>
+    <color name="C_Blue2">#2387b4</color>
+    <color name="C_Blue3">#cbf1ff</color>
+    <color name="C_Gray1">#dcdcdc</color>
+    <color name="C_Gray2">#5a5a5a</color>
+    <color name="C_Gray3">#787878</color>
+    <color name="C_Gray4">#9c9c9c</color>
+    <color name="C_Gray5">#a6a6a6</color>
+    <color name="C_Gray6">#f0f0f0</color>
+    <color name="C_White">#ffffff</color>
+    <color name="C_Transparent">#00000000</color>
+    <color name="C_Black">#000000</color>
+    <color name="Copyright">#4c4139</color>
+    <color name="MainBackground">#202020</color>
+    <color name="C_Orange1">#ff7300</color>
+    <color name="C_Orange2">#ffbf6b</color>
+    <color name="C_Orange3">#de6400</color>
+    <color name="player_bg">@color/C_Black</color>
+    <color name="player_bg2">@android:color/transparent</color>
+    <color name="progress_main">#80ff7300</color>
+    <color name="progress_bg">#ff323232</color>
+    <color name="selector_orange">#70ff7300</color>
+</resources>

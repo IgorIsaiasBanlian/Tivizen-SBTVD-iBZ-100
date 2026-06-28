@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListView android:id="@id/list_view" android:fadingEdgeLength="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@drawable/channel_listview_cell_background" android:cacheColorHint="#00000000" android:divider="@android:color/transparent" android:dividerHeight="0.0dp" />
+    <TextView android:textColor="@color/C_White" android:gravity="left|top" android:id="@id/no_device_found_text" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/Small" />
+</LinearLayout>

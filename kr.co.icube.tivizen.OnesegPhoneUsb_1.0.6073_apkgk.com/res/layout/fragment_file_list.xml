@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/controller" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/play_control_panel" android:background="@drawable/bg_controller" android:layout_width="match_parent" android:layout_height="80.0dp" />
+    </FrameLayout>
+    <ListView android:id="@id/list_view" android:background="@drawable/bg_list" android:fadingEdgeLength="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@drawable/channel_listview_cell_background" android:cacheColorHint="#00000000" android:divider="@android:color/transparent" android:dividerHeight="0.0dp" />
+</LinearLayout>

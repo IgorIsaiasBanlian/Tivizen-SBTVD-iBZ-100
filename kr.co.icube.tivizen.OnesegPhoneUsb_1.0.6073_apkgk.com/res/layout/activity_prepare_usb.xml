@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@drawable/splash_gradient" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/image_area" android:paddingBottom="46.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="10.0">
+        <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="6.0">
+            <ImageView android:id="@id/img_splash_usb" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/splash_usb_img" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/img_loading_spinner" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="80.0dp" android:src="@drawable/activity_circle" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="4.0">
+            <ImageView android:id="@id/img_splash_logo" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/splash_usb_logo" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="46.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/Copyright" android:layout_gravity="center" android:id="@id/lbl_copyright" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Copyright (c) 2012 icube Corp. All Rights Reserved." />
+        <ImageView android:layout_gravity="center" android:background="@drawable/splash_light" android:layout_width="match_parent" android:layout_height="30.0dp" />
+    </LinearLayout>
+</FrameLayout>

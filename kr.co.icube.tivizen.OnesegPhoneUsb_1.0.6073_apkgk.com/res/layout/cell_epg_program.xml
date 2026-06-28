@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kr.co.icube.tivizen.DvbtEuPhoneWifi.listview.CheckableLinearLayout android:orientation="vertical" android:background="#000000" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/date_index_layout" android:background="@android:color/transparent" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/C_Gray3" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/date_index" android:background="@drawable/index" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1 Jul | Mon" style="@style/EpgItemSplitter" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:paddingLeft="20.0dp" android:paddingTop="13.0dp" android:paddingRight="20.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/C_Orange1" android:layout_gravity="center_vertical" android:id="@id/program_datetime" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:30" style="@style/EpgItemTime" />
+            <TextView android:textColor="@color/C_Gray1" android:layout_gravity="center_vertical" android:id="@id/program_title" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Weatherview" android:layout_weight="1.0" style="@style/EpgItemProgramName" />
+        </LinearLayout>
+        <LinearLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/C_Gray3" android:layout_gravity="center_vertical" android:id="@id/program_description" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Detailed weather forecast. [5]" android:lineSpacingExtra="5.0dp" style="@style/EpgItemSynopsis" />
+        </LinearLayout>
+    </LinearLayout>
+</kr.co.icube.tivizen.DvbtEuPhoneWifi.listview.CheckableLinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="#000000" android:background="#efefef" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SAT>IP" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/satip_connection_failed" style="?android:attr/textAppearanceSmall" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/satip_no_wifi_device_detected" style="?android:attr/textAppearanceSmall" />
+    <TextView android:textColor="#000000" android:background="#efefef" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="V7" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/v7_connection_failed" style="?android:attr/textAppearanceSmall" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/v7_no_wifi_device_detected" style="?android:attr/textAppearanceSmall" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/v7_msg_ap_sending_chmode" style="?android:attr/textAppearanceSmall" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/v7_msg_ap_almost_done" style="?android:attr/textAppearanceSmall" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/v7_msg_ap_not_available" style="?android:attr/textAppearanceSmall" />
+</LinearLayout>

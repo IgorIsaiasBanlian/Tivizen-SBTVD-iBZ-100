@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/topbar" android:background="@drawable/dlg_top" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/C_Orange1" android:layout_gravity="center_vertical" android:id="@id/text_title" android:background="@android:color/transparent" android:paddingTop="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/F27" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/dlg_middle" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:id="@id/text_message" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/F22" />
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_marginTop="16.0dp" android:progressDrawable="@drawable/progress_bar" style="?android:attr/progressBarStyleHorizontal" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/C_Gray2" android:gravity="right" android:id="@id/lbl_progress_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/dlg_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72.0dp">
+        <Button android:textColor="@drawable/submit_button_text_selector" android:gravity="center" android:id="@id/btn_submit" android:background="@drawable/submit_button_selector" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/caption_ok" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dlg_btn_line" />
+        <Button android:textColor="@drawable/submit_button_text_selector" android:gravity="center" android:id="@id/btn_cancel" android:background="@drawable/submit_button_selector" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/caption_cancel" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

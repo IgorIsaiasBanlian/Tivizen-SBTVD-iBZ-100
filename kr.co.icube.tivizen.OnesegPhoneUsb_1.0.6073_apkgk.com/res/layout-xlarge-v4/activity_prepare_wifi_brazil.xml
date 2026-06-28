@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#ff282828" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/splash_light" android:scaleType="fitXY" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="36.0dp" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center|bottom" android:longClickable="false" android:layout_width="292.0dp" android:layout_height="224.0dp" android:src="@drawable/splash_wifi_img" android:scaleType="center" />
+            <ImageView android:layout_gravity="center|bottom" android:id="@id/img_loading_spinner" android:longClickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/splash_activity_circle" android:scaleType="center" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginBottom="36.0dp" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/splash_wifi_logo_brazil" android:scaleType="center" />
+            <TextView android:textColor="@color/C_White" android:gravity="center_horizontal" android:layout_gravity="bottom" android:id="@id/connecting" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="55.0dp" android:text="Connecting to ..." android:shadowColor="@color/C_Black" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="1.0" style="?android:attr/textAppearanceMedium" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff66564c" android:gravity="center" android:layout_gravity="center|bottom" android:layout_width="wrap_content" android:layout_height="24.0dp" android:text="Copyright © 2012 icube Corp. All Rights Reserved" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

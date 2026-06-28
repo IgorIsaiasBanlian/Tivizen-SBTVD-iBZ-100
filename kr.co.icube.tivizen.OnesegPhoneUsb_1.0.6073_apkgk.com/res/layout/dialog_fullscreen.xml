@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/topbar" android:background="@drawable/dlg_top" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/topbar_btn_back" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dialog_back_button" />
+        <TextView android:textColor="@color/C_Orange1" android:layout_gravity="center_vertical" android:id="@id/title" android:background="@android:color/transparent" android:paddingLeft="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <RelativeLayout android:orientation="horizontal" android:background="@drawable/dlg_middle" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <FrameLayout android:id="@id/content_view" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="148.0dp" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/dlg_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72.0dp">
+        <Button android:textColor="@drawable/submit_button_text_selector" android:gravity="center" android:id="@id/btn_submit" android:background="@drawable/submit_button_selector" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/caption_ok" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dlg_btn_line" />
+        <Button android:textColor="@drawable/submit_button_text_selector" android:gravity="center" android:id="@id/btn_cancel" android:background="@drawable/submit_button_selector" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/caption_cancel" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dlg_btn_line" />
+        <Button android:textColor="@drawable/submit_button_text_selector" android:gravity="center" android:id="@id/btn_go_record_fileList" android:background="@drawable/submit_button_selector" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/caption_file" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

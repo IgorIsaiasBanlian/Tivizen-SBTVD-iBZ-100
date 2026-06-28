@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qaa">Audio original</string>
+    <string name="caption_done">@string/uid_caption_done_es</string>
+    <string name="caption_edit">@string/uid_caption_edit_es</string>
+    <string name="caption_connect">@string/uid_caption_connect_es</string>
+    <string name="caption_channel_scan">@string/uid_caption_channel_scan_es</string>
+    <string name="caption_auto_scan">@string/uid_caption_auto_scan_es</string>
+    <string name="caption_ok">@string/uid_caption_ok_es</string>
+    <string name="caption_delete">@string/uid_caption_delete_es</string>
+    <string name="caption_stop">@string/uid_caption_stop_es</string>
+    <string name="caption_cancel">@string/uid_caption_cancel_es</string>
+    <string name="caption_option">@string/uid_caption_option_es</string>
+    <string name="caption_tv">@string/uid_caption_tv_es</string>
+    <string name="caption_radio">@string/uid_caption_radio_es</string>
+    <string name="caption_file">@string/uid_caption_file_es</string>
+    <string name="caption_about">@string/uid_caption_about_es</string>
+    <string name="caption_exit_app">@string/uid_caption_exit_app_es</string>
+    <string name="caption_edit_done">@string/uid_caption_edit_done_es</string>
+    <string name="caption_fail_ch_edit">@string/uid_caption_fail_ch_edit_es</string>
+    <string name="caption_show_hide">@string/uid_caption_show_hide_es</string>
+    <string name="caption_delete_files">@string/uid_caption_delete_files_es</string>
+    <string name="message_ch_edit_failed">@string/uid_message_ch_edit_failed_es</string>
+    <string name="message_query_exit_app">@string/uid_message_query_exit_app_es</string>
+    <string name="message_not_supported_device">@string/uid_message_not_supported_device_es</string>
+    <string name="caption_scan_done">@string/uid_caption_scan_done_es</string>
+    <string name="message_scanning_channels">@string/uid_message_scanning_channels_es</string>
+    <string name="message_stopscan">@string/uid_message_stopscan_es</string>
+    <string name="message_no_channel_scaned">@string/uid_message_no_channel_scaned_es</string>
+    <string name="message_cancel_scan">@string/uid_message_cancel_scan_es</string>
+    <string name="caption_no_signal_2">@string/uid_caption_no_signal_2_es</string>
+    <string name="caption_usb_mode">@string/uid_caption_usb_mode_es</string>
+    <string name="caption_auto_rotate">@string/uid_caption_auto_rotate_es</string>
+    <string name="caption_auto_rotate_on">@string/uid_caption_auto_rotate_on_es</string>
+    <string name="caption_auto_rotate_off">@string/uid_caption_auto_rotate_off_es</string>
+    <string name="caption_background_play">@string/uid_caption_background_play_es</string>
+    <string name="caption_background_play_on">@string/uid_caption_background_play_on_es</string>
+    <string name="caption_background_play_off">@string/uid_caption_background_play_off_es</string>
+    <string name="caption_firmware">@string/uid_caption_firmware_es</string>
+    <string name="caption_app_ver">@string/uid_caption_app_ver_es</string>
+    <string name="caption_choose_device">@string/uid_caption_choose_device_es</string>
+    <string name="caption_cannot_find_acc">@string/uid_caption_cannot_find_acc_es</string>
+    <string name="message_wifi_acc_connection_failed">@string/uid_message_wifi_acc_connection_failed_es</string>
+    <string name="message_turnon_acc_again">@string/uid_message_turnon_acc_again_es</string>
+    <string name="message_connect_acc_again">@string/uid_message_connect_acc_again_es</string>
+    <string name="caption_acc_in_use">@string/uid_caption_acc_in_use_es</string>
+    <string name="message_acc_in_use">@string/uid_message_acc_in_use_es</string>
+    <string name="caption_minute">@string/uid_caption_minute_es</string>
+    <string name="caption_second">@string/uid_caption_second_es</string>
+    <string name="caption_firmware_update">@string/uid_caption_firmware_update_es</string>
+    <string name="message_firmware_update_started">@string/uid_message_firmware_update_started_es</string>
+    <string name="message_not_enough_acc_batt">@string/uid_message_not_enough_acc_batt_es</string>
+    <string name="caption_firmware_update_failed">@string/uid_caption_firmware_update_failed_es</string>
+    <string name="message_restart_app_reboot_acc">@string/uid_message_restart_app_reboot_acc_es</string>
+    <string name="caption_firmware_updating">@string/uid_caption_firmware_updating_es</string>
+    <string name="message_firmware_updating">@string/uid_message_firmware_updating_es</string>
+    <string name="message_firmware_updating_no_batt">@string/uid_message_firmware_updating_no_batt_es</string>
+    <string name="caption_firmware_update_done">@string/uid_caption_firmware_update_done_es</string>
+    <string name="message_restart_app">@string/uid_message_restart_app_es</string>
+    <string name="caption_record">@string/uid_caption_record_es</string>
+    <string name="caption_record_list">@string/uid_caption_record_list_es</string>
+    <string name="message_stop_record">@string/uid_message_stop_record_es</string>
+    <string name="caption_record_failed">@string/uid_caption_record_failed_es</string>
+    <string name="message_record_over_10sec">@string/uid_message_record_over_10sec_es</string>
+    <string name="caption_stop_record">@string/uid_caption_stop_record_es</string>
+    <string name="message_record_stopped_signal_disp_dur_2">@string/uid_message_record_stopped_signal_disp_dur_2_es</string>
+    <string name="message_record_stopped_signal_2">@string/uid_message_record_stopped_signal_2_es</string>
+    <string name="message_record_failed_signal_min_dur_2">@string/uid_message_record_failed_signal_min_dur_2_es</string>
+    <string name="caption_insufficient_storage">@string/uid_caption_insufficient_storage_es</string>
+    <string name="message_record_stopped_storage">@string/uid_message_record_stopped_storage_es</string>
+    <string name="message_record_failed_storage_min_dur">@string/uid_message_record_failed_storage_min_dur_es</string>
+    <string name="message_record_failed_storage">@string/uid_message_record_failed_storage_es</string>
+    <string name="message_record_stopped_filesize">@string/uid_message_record_stopped_filesize_es</string>
+    <string name="caption_select_country">@string/uid_caption_select_country_es</string>
+    <string name="caption_select_transponder">@string/uid_caption_select_transponder_es</string>
+    <string name="caption_turnon_wifi">@string/uid_caption_turnon_wifi_es</string>
+    <string name="message_turnon_wifi">@string/uid_message_turnon_wifi_es</string>
+    <string name="caption_channel_found">@string/uid_caption_channel_found_es</string>
+    <string name="caption_bluetooth">@string/uid_caption_bluetooth_es</string>
+    <string name="message_bluetooth_warn">@string/uid_message_bluetooth_warn_es</string>
+    <string name="caption_donot_show_again">@string/uid_caption_donot_show_again_es</string>
+    <string name="caption_hd_channel">@string/uid_caption_hd_channel_es</string>
+    <string name="message_hd_channel_warn">@string/uid_message_hd_channel_warn_es</string>
+    <string name="caption_refresh">@string/uid_caption_refresh_es</string>
+    <string name="caption_auto_poweroff">@string/uid_caption_auto_poweroff_es</string>
+    <string name="caption_acc_poweroff">@string/uid_caption_acc_poweroff_es</string>
+    <string name="message_acc_poweroff">@string/uid_message_acc_poweroff_es</string>
+    <string name="caption_poweroff">@string/uid_caption_poweroff_es</string>
+    <string name="caption_notice">@string/uid_caption_notice_es</string>
+    <string name="message_device_not_found">@string/uid_message_device_not_found_es</string>
+    <string name="message_tivizen_connection_failed">@string/uid_message_tivizen_connection_failed_es</string>
+    <string name="message_device_incompatibility">@string/uid_message_device_incompatibility_es</string>
+    <string name="caption_australia">@string/uid_caption_australia_es</string>
+    <string name="caption_austria">@string/uid_caption_austria_es</string>
+    <string name="caption_belgium">@string/uid_caption_belgium_es</string>
+    <string name="caption_britain">@string/uid_caption_britain_es</string>
+    <string name="caption_bulgaria">@string/uid_caption_bulgaria_es</string>
+    <string name="caption_croatia">@string/uid_caption_croatia_es</string>
+    <string name="caption_czech">@string/uid_caption_czech_es</string>
+    <string name="caption_denmark">@string/uid_caption_denmark_es</string>
+    <string name="caption_finland">@string/uid_caption_finland_es</string>
+    <string name="caption_france">@string/uid_caption_france_es</string>
+    <string name="caption_germany">@string/uid_caption_germany_es</string>
+    <string name="caption_greece">@string/uid_caption_greece_es</string>
+    <string name="caption_hungary">@string/uid_caption_hungary_es</string>
+    <string name="caption_israel">@string/uid_caption_israel_es</string>
+    <string name="caption_italy">@string/uid_caption_italy_es</string>
+    <string name="caption_netherlands">@string/uid_caption_netherlands_es</string>
+    <string name="caption_newzealand">@string/uid_caption_newzealand_es</string>
+    <string name="caption_norway">@string/uid_caption_norway_es</string>
+    <string name="caption_poland">@string/uid_caption_poland_es</string>
+    <string name="caption_portugal">@string/uid_caption_portugal_es</string>
+    <string name="caption_rumania">@string/uid_caption_rumania_es</string>
+    <string name="caption_russia">@string/uid_caption_russia_es</string>
+    <string name="caption_singapore">@string/uid_caption_singapore_es</string>
+    <string name="caption_spain">@string/uid_caption_spain_es</string>
+    <string name="caption_sweden">@string/uid_caption_sweden_es</string>
+    <string name="caption_switzerland">@string/uid_caption_switzerland_es</string>
+    <string name="caption_turkey">@string/uid_caption_turkey_es</string>
+    <string name="caption_taiwan">@string/uid_caption_taiwan_es</string>
+    <string name="caption_ukraine">@string/uid_caption_ukraine_es</string>
+    <string name="caption_worldwide">@string/uid_caption_worldwide_es</string>
+    <string name="caption_week_sun">@string/uid_caption_week_sun_es</string>
+    <string name="caption_week_mon">@string/uid_caption_week_mon_es</string>
+    <string name="caption_week_tue">@string/uid_caption_week_tue_es</string>
+    <string name="caption_week_wed">@string/uid_caption_week_wed_es</string>
+    <string name="caption_week_thu">@string/uid_caption_week_thu_es</string>
+    <string name="caption_week_fri">@string/uid_caption_week_fri_es</string>
+    <string name="caption_week_sat">@string/uid_caption_week_sat_es</string>
+    <string name="caption_month_1">@string/uid_caption_month_1_es</string>
+    <string name="caption_month_2">@string/uid_caption_month_2_es</string>
+    <string name="caption_month_3">@string/uid_caption_month_3_es</string>
+    <string name="caption_month_4">@string/uid_caption_month_4_es</string>
+    <string name="caption_month_5">@string/uid_caption_month_5_es</string>
+    <string name="caption_month_6">@string/uid_caption_month_6_es</string>
+    <string name="caption_month_7">@string/uid_caption_month_7_es</string>
+    <string name="caption_month_8">@string/uid_caption_month_8_es</string>
+    <string name="caption_month_9">@string/uid_caption_month_9_es</string>
+    <string name="caption_month_10">@string/uid_caption_month_10_es</string>
+    <string name="caption_month_11">@string/uid_caption_month_11_es</string>
+    <string name="caption_month_12">@string/uid_caption_month_12_es</string>
+    <string name="caption_5min">@string/uid_caption_5min_es</string>
+    <string name="caption_10min">@string/uid_caption_10min_es</string>
+    <string name="caption_30min">@string/uid_caption_30min_es</string>
+    <string name="caption_60min">@string/uid_caption_60min_es</string>
+    <string name="caption_never">@string/uid_caption_never_es</string>
+    <string name="caption_usbmode_on">@string/uid_caption_usb_mode_on_es</string>
+    <string name="caption_usbmode_off">@string/uid_caption_usb_mode_off_es</string>
+    <string name="caption_subtitle_on">@string/uid_caption_subtitle_on_es</string>
+    <string name="caption_subtitle_off">@string/uid_caption_subtitle_off_es</string>
+    <string name="uid_caption_channels">@string/uid_caption_channels_es</string>
+    <string name="message_take_minutes">@string/uid_message_take_minutes_es</string>
+    <string name="msg_ap_connecting_to">se está conectando a %1$s</string>
+    <string name="msg_ap_title">modo de red hogareña</string>
+    <string name="msg_ap_found">%1$d redes encontrados</string>
+    <string name="msg_ap_enter_pw">Introduzca una contraseña de Wi-Fi para \"%1$s\"</string>
+    <string name="msg_ap_searching">Buscando...</string>
+    <string name="msg_ap_sending_chmode">Configuración de tivizen para utilizar la red hogareña \"%1$s\"</string>
+    <string name="msg_ap_almost_done">"Casi hecho. Para completar la configuración:
+
+1. Cierre la aplicación
+2. Vaya a Configuración > Wi-Fi
+3. Conecte a la red \"%1$s\"
+4. Corra de nuevo la aplicación
+
+Si no está conectado, establezca tivizen a los valores predeterminados de fábrica y comienza de nuevo."</string>
+    <string name="msg_ap_close">Close</string>
+    <string name="msg_ap_invalid_password">Contraseña inválida. Por favor introduzca de nuevo.</string>
+    <string name="msg_ap_title_select_deivce">Seleccione un dispositivo para conectarlo</string>
+    <string name="msg_ap_password">Contraseña</string>
+    <string name="msg_ap_show_password">Mostrar contraseña</string>
+    <string name="msg_chm_select_new_scan">nueva búsqueda de canales</string>
+    <string name="msg_chm_select_prev_scan">seleccionar de resultados anteriores</string>
+    <string name="msg_chm_setname">dar un nombre al resultado de la búsqueda</string>
+    <string name="msg_chm_unknown">desconocido %1$d</string>
+    <string name="msg_chm_channels">%1$d canales</string>
+    <string name="msg_ap_not_available">"Tivizen está ya en el modo de red hogareña. Para volver al modo normal, por favor restablezca tivizen a los valores predeterminados de fábrica:
+
+ 1. Inserte una laña en el orificio de reinicio (RESET).
+ 2. Mantenga pulsado la laña durante 5 segundos.
+ 3. Espere hasta que el led parpadee."</string>
+    <string name="v7_msg_ap_sending_chmode">Configuración de V7 para utilizar la red hogareña \"%1$s\"</string>
+    <string name="v7_msg_ap_almost_done">"Casi hecho. Para completar la configuración:
+
+1. Cierre la aplicación
+2. Vaya a Configuración > Wi-Fi
+3. Conecte a la red \"%1$s\"
+4. Corra de nuevo la aplicación
+
+Si no está conectado, establezca V7 a los valores predeterminados de fábrica y comienza de nuevo."</string>
+    <string name="v7_msg_ap_not_available">"V7 está ya en el modo de red hogareña. Para volver al modo normal, por favor restablezca V7 a los valores predeterminados de fábrica:
+
+ 1. Inserte una laña en el orificio de reinicio (RESET).
+ 2. Mantenga pulsado la laña durante 5 segundos.
+ 3. Espere hasta que el led parpadee."</string>
+    <string name="satip_no_wifi_device_detected">Esta aplicación requiere un receptor SAT-IP. Para usar la aplicación, debe adquirir un dispositivo SAT-IP.</string>
+    <string name="satip_connection_failed">No consigue encontrar el receptor SAT-IP en su red. Por favor, compruebe si el receptor está encendido y conectado a la red. Después reinicie la aplicación.</string>
+    <string name="v7_no_wifi_device_detected">La aplicación requiere el receptor DVB-T V7. Debe adquirir el dispositivo para utilizar la aplicación.</string>
+    <string name="v7_connection_failed">No se encuentra el receptor DVB-T V7. Compruebe si está activado el receptor y reinicie la aplicación.</string>
+</resources>

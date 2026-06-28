@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="F16">
+        <item name="android:textSize">11.0sp</item>
+    </style>
+    <style name="F18">
+        <item name="android:textSize">16.0sp</item>
+    </style>
+    <style name="F18B">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="F20">
+        <item name="android:textSize">17.0sp</item>
+    </style>
+    <style name="F22">
+        <item name="android:textSize">18.0sp</item>
+    </style>
+    <style name="F22B">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="F24">
+        <item name="android:textSize">20.0sp</item>
+    </style>
+    <style name="F26">
+        <item name="android:textSize">21.0sp</item>
+    </style>
+    <style name="F26B">
+        <item name="android:textSize">21.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="F27">
+        <item name="android:textSize">21.0sp</item>
+    </style>
+    <style name="F27B">
+        <item name="android:textSize">17.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="F32">
+        <item name="android:textSize">24.0sp</item>
+    </style>
+    <style name="Micro">
+        <item name="android:textSize">16.0sp</item>
+    </style>
+    <style name="MicroB">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Small">
+        <item name="android:textSize">14.0sp</item>
+    </style>
+    <style name="SmallB">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Medium">
+        <item name="android:textSize">16.0sp</item>
+    </style>
+    <style name="MediumB">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Large">
+        <item name="android:textSize">22.0sp</item>
+    </style>
+    <style name="LargeB">
+        <item name="android:textSize">22.0sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.Dialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:listChoiceIndicatorMultiple">@drawable/btn_check_holo_dark</item>
+        <item name="android:editTextBackground">@drawable/edit_text_holo_dark</item>
+    </style>
+    <style name="Widget.SeekBar" parent="@android:style/Widget.SeekBar">
+        <item name="android:focusable">true</item>
+        <item name="android:maxHeight">1.0dp</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@drawable/progress_bar</item>
+        <item name="android:progressDrawable">@drawable/progress_bar</item>
+        <item name="android:minHeight">1.0dp</item>
+        <item name="android:thumb">@drawable/seekbar_thumb_button</item>
+        <item name="android:thumbOffset">13.0dp</item>
+    </style>
+    <style name="RecordTimeStyle">
+        <item name="android:textSize">20.0sp</item>
+        <item name="android:textColor">@color/C_White</item>
+    </style>
+    <style name="LoadingChannelName">
+        <item name="android:textSize">22.0sp</item>
+    </style>
+    <style name="LoadingProgramName">
+        <item name="android:textSize">16.0sp</item>
+    </style>
+    <style name="EpgItemSplitter">
+        <item name="android:textSize">20.0sp</item>
+    </style>
+    <style name="EpgItemTime">
+        <item name="android:textSize">16.0sp</item>
+    </style>
+    <style name="EpgItemProgramName">
+        <item name="android:textSize">20.0sp</item>
+    </style>
+    <style name="EpgItemSynopsis">
+        <item name="android:textSize">16.0sp</item>
+    </style>
+    <style name="AppThemeDvbtEuWifi" parent="@android:style/Theme.Holo">
+        <item name="android:dropDownListViewStyle">@style/MyDropDownListView</item>
+        <item name="android:listChoiceIndicatorSingle">@drawable/btn_radio_holo_dark</item>
+        <item name="android:listChoiceIndicatorMultiple">@drawable/btn_check_holo_dark</item>
+        <item name="android:actionBarStyle">@style/ActionBarOverlay</item>
+        <item name="android:windowActionBarOverlay">true</item>
+        <item name="android:selectableItemBackground">@drawable/actionbar_item_bg</item>
+        <item name="android:editTextBackground">@drawable/edit_text_holo_dark</item>
+    </style>
+    <style name="ActionBarOverlay" parent="@android:style/Widget.Holo.ActionBar">
+        <item name="android:background">#00000000</item>
+    </style>
+    <style name="MyDropDownListView" parent="@android:style/Widget.Holo.ListView.DropDown">
+        <item name="android:listSelector">@drawable/actionbar_item_bg</item>
+    </style>
+</resources>

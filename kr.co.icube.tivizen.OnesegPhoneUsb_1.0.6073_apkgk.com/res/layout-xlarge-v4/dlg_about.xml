@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/firmwareLine" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/C_Gray1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/caption_firmware" android:layout_alignParentLeft="true" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/C_Gray2" android:id="@id/firmwareVersionValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.1.1" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/appVersionLine" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/C_Gray1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/caption_app_ver" android:layout_alignParentLeft="true" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/C_Gray2" android:id="@id/appVersionValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.1.1" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>

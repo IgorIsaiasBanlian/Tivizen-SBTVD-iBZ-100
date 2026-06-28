@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kr.co.icube.tivizen.DvbtEuPhoneWifi.listview.CheckableLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@android:color/transparent" android:layout_width="@dimen/channel_item_left_margin" android:layout_height="match_parent" />
+    <FrameLayout android:background="@android:color/transparent" android:layout_width="@dimen/file_thumb_width" android:layout_height="match_parent" android:layout_marginLeft="12.0dp" android:layout_marginRight="@dimen/file_thum_rightmargin">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/channel_type" android:background="@android:color/transparent" android:layout_width="@dimen/file_thumb_width" android:layout_height="@dimen/file_thumb_height" android:scaleType="fitXY" />
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/thumbnail_frame" android:background="@android:color/transparent" android:layout_width="@dimen/file_thumb_width" android:layout_height="@dimen/file_thumb_height" android:src="@drawable/thumbnail_frame" />
+    </FrameLayout>
+    <FrameLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:paddingTop="@dimen/file_item_topmargin" android:paddingBottom="@dimen/file_item_bottommargin" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/C_Orange1" android:id="@id/ProgramNameTextView" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sample Program Name" android:singleLine="true" style="@style/Large" />
+            <TextView android:textColor="@color/C_Gray1" android:id="@id/ChannelNameTextView" android:background="@android:color/transparent" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sample Channel Name" android:singleLine="true" style="@style/Small" />
+            <TextView android:textColor="#8c8c8c" android:id="@id/ProgramTimeTextView" android:background="@android:color/transparent" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sample Program Time" android:singleLine="true" style="@style/Micro" />
+        </LinearLayout>
+    </FrameLayout>
+    <View android:background="@null" android:layout_width="@dimen/file_icon_leftmargin" android:layout_height="match_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/watchView" android:background="@android:color/transparent" android:layout_width="@dimen/file_icon_size" android:layout_height="wrap_content" android:src="@drawable/icon_file_not_watched" />
+    <ImageView android:layout_gravity="center" android:id="@id/DeleteImgView" android:background="@android:color/transparent" android:layout_width="@dimen/file_icon_size" android:layout_height="wrap_content" android:src="@drawable/delete_button" />
+</kr.co.icube.tivizen.DvbtEuPhoneWifi.listview.CheckableLinearLayout>

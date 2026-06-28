@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/menuitem_scan" android:title="@string/caption_channel_scan" />
+    <item android:id="@id/menuitem_background_playback" android:title="@string/caption_background_play" android:checkable="true" />
+    <item android:id="@id/menuitem_auto_sleep" android:title="@string/caption_auto_poweroff">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@id/menuitem_auto_sleep_5" android:title="@string/caption_5min" />
+                <item android:id="@id/menuitem_auto_sleep_10" android:title="@string/caption_10min" />
+                <item android:id="@id/menuitem_auto_sleep_30" android:title="@string/caption_30min" />
+                <item android:id="@id/menuitem_auto_sleep_60" android:title="@string/caption_60min" />
+                <item android:id="@id/menuitem_auto_sleep_never" android:title="@string/caption_never" />
+            </group>
+        </menu>
+    </item>
+    <item android:id="@id/menuitem_power_off" android:title="@string/caption_acc_poweroff" />
+    <item android:id="@id/menuitem_main_usb_mode" android:title="@string/caption_usb_mode" android:checkable="true" />
+    <item android:id="@id/menuitem_home_network_mode" android:title="Home Network Mode" />
+    <item android:id="@id/menuitem_about" android:title="@string/caption_about" />
+</menu>

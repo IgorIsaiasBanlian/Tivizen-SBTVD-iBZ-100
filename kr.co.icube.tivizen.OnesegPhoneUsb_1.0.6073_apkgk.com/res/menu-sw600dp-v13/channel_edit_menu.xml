@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/icon_ch_edit_selector" android:id="@id/menuitem_channel_edit" android:showAsAction="always" />
+</menu>

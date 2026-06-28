@@ -1,0 +1,4523 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: gMOP4xIQdw4ekpY9MZWai8zafRw=
+
+Name: res/layout/activity_settings.xml
+SHA1-Digest: S2yeKY+czhmfEDp+tjpOGjsmPs0=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_zoom_on.png
+SHA1-Digest: x1CviodN/ewq9kMAqP43plmd5kc=
+
+Name: anim/push_right_out.xml
+SHA1-Digest: zXgx7kbliWnUzZjYPgMHZ8D4LWg=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_02.png
+SHA1-Digest: 03iCpV828xYyrbVUPY6O1ALy2RU=
+
+Name: res/drawable-hdpi-v4/icon_change_order_ch_t.png
+SHA1-Digest: L6pbvEoUDdaiEfW4PSqDydrTQsU=
+
+Name: res/xml/device_filter_default.xml
+SHA1-Digest: aYwh+4DeIP+u0cArjh+zAQekHXM=
+
+Name: res/drawable-xlarge-v4/icon_aspect_fit_selector.xml
+SHA1-Digest: BAWOF8UG2zumRCnQ1h1ceZfpuFc=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_volume_mute.png
+SHA1-Digest: Jg0Iq8HMlhZX4b3ijPUP+bGcGp0=
+
+Name: res/drawable-xhdpi-v4/options_menu_delete.png
+SHA1-Digest: QxEgGa8z/RYkhRSZaeM9wgCeDwY=
+
+Name: res/drawable-hdpi-v4/btn_aspect_fit.png
+SHA1-Digest: Kwk2y1MPpWsxZYtRRr4XlWjfw1w=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_05.png
+SHA1-Digest: aJ5pm7sVXKwhBdBkczGfgEtCNzU=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_focused_holo_light.pn
+ g
+SHA1-Digest: Ic7cC9QxdXcv4hMdnmJ7fIPNNOQ=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_disabled_holo_light.p
+ ng
+SHA1-Digest: BUgBu/eS8+XrmOFUs4NyTS5gzBQ=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fit_t.png
+SHA1-Digest: 9P74ke5DDtwuSkIHUFXptbi2yv0=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_aspect_fit.png
+SHA1-Digest: 5tqhTiKBQ15diWFZLOjivATOrOo=
+
+Name: res/drawable-hdpi-v4/tab_t.png
+SHA1-Digest: 6Aca01JcEME6HMOD/gdMv7pEsMY=
+
+Name: res/drawable-mdpi-v4/battery_tv_06.png
+SHA1-Digest: pB3DtQ3pG2aZnKq+zh1sjLMpmAg=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_caption_ds.png
+SHA1-Digest: +6W9rkYs7r3duC44SbsxxGjrRmw=
+
+Name: res/drawable-xhdpi-v4/battery_phone_03.png
+SHA1-Digest: nFu9pIuAAuK1RK+HrDqTgA2L6vk=
+
+Name: res/drawable-hdpi-v4/dlg_middle.9.png
+SHA1-Digest: EhYxvx/PclWKhmccTW/Gz7AVgxw=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_focused_holo_light.png
+SHA1-Digest: Kw3R1Bi5G7EVFgNx8sK8yp4Sygk=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_disabled_focused_holo
+ _light.png
+SHA1-Digest: RUxvH4ux+Am1CR7wxQaoZGr3Huk=
+
+Name: res/drawable-hdpi-v4/dlg_btn_back.png
+SHA1-Digest: 6U/VAoXmBZEu1fucfZ+F0YZcgWE=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_08.png
+SHA1-Digest: U8LMnkLGDNJeWyUbquuIslWsArA=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_multiwindow_on.png
+SHA1-Digest: 2i9/iobFkersvvEJoZ90qUhyKwU=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_file_edit.png
+SHA1-Digest: WviPJkdUhpRM8q4bH4MSuEV/SDA=
+
+Name: res/drawable-xhdpi-v4/btn_common.9.png
+SHA1-Digest: Oz6tHvapyk0WSl/ott55/hDvlwE=
+
+Name: res/drawable-xhdpi-v4/battery_tv_07.png
+SHA1-Digest: bKZ800bGtv+oZL9pPWA4ogui2r0=
+
+Name: res/drawable-hdpi-v4/icon_glow_file_watching.png
+SHA1-Digest: 9W1ggVyg/GPtNt/xPgV6fe95ix4=
+
+Name: res/drawable-hdpi-v4/icon_file_watched.png
+SHA1-Digest: VTuikJql7BpUTIysfoqk7eiU4So=
+
+Name: lib/armeabi-v7a/libmgonesegbrzplayer.so
+SHA1-Digest: hUFPtw9Ii+UahfQ4yNdfTZy2VMA=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_aspect_fit_ds.png
+SHA1-Digest: V1CrBz5adb/VGxui0BfsJs5TKXM=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_pressed_holo_light.pn
+ g
+SHA1-Digest: Aye/TNLHUYXgMuPAeiKMZT+1Qtc=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_holo_dark.png
+SHA1-Digest: R/YU5HI98bLJshkdjnnv/N0Jzt8=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_disabled_focused_hol
+ o_dark.png
+SHA1-Digest: 3IYdd9ZU7MnDYtmt3QFE0+QWHfw=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_volume_on_ab.png
+SHA1-Digest: +Q0Tr3mwsFZzzgJ0RoQROlIlhRw=
+
+Name: res/drawable-mdpi-v4/battery_tv_07.png
+SHA1-Digest: eun9jkUTkNVSBGFmgOzEY+640Bk=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_disabled_focused_holo_l
+ ight.png
+SHA1-Digest: at0ZD6jTL4nwbl6cYDFNwny1b+k=
+
+Name: res/drawable-hdpi-v4/icon_volume_mute.png
+SHA1-Digest: Mos0oGkj8DQSEpbjggFm1Mh3o58=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_focused_holo_light.
+ png
+SHA1-Digest: rGMqYYyIBkFbXQNwcfMzWUgiv8M=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_aspect_fit.png
+SHA1-Digest: XJ+NpUFiExU7sroTlNOyYLNWWLY=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_multiwindow_on_d.png
+SHA1-Digest: tAr3EOF4HeYOm6mnDC2C4v+DRps=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_05.png
+SHA1-Digest: UkFcTemQGTc2zCCzk0s5+4vsOvU=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_focused_holo_dark.png
+SHA1-Digest: 4WAftpbEbXCI9dN6acUpTusLvNo=
+
+Name: res/drawable-xhdpi-v4/thumbnail_radio.png
+SHA1-Digest: AiIhn7aLncn7UimJzkaalCqD+AU=
+
+Name: res/drawable-mdpi-v4/btn_fullscreen_t.png
+SHA1-Digest: fg4dxNBFX+Zv0qJ7QFVwSGSzh/0=
+
+Name: res/drawable-hdpi-v4/btn_show_p.png
+SHA1-Digest: kE+HnrEVHkwYQcw1YjnZftMqFnk=
+
+Name: res/drawable-mdpi-v4/tab_t.png
+SHA1-Digest: uVxsQ6fCnkKPv3bj1VJc1y2XlJM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_holo_light.png
+SHA1-Digest: Gm2XkWPAxgwIdNuajAsVFOfhhh4=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_03.png
+SHA1-Digest: 7jtHXdOjow1qhw9AlFAc6524fRk=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_delete_t.png
+SHA1-Digest: eLu8YNABr1nPw+h+10xT9Z4JK8k=
+
+Name: res/drawable-mdpi-v4/btn_zoom_on.png
+SHA1-Digest: Dtd1EZgjvAAWzvXAmbncWFDNv5g=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_disabled_focused_holo_d
+ ark.png
+SHA1-Digest: FhdEYdBXki6Q41k1CpFSVGVCqEs=
+
+Name: res/drawable-xlarge-mdpi-v4/video_radio.png
+SHA1-Digest: HQPfMR1pAekfIYo8mPPFL1bu1Qw=
+
+Name: res/drawable-hdpi-v4/battery_phone_03.png
+SHA1-Digest: RmDhhfx5215gD7U3OkR0VcKL29A=
+
+Name: res/drawable-mdpi-v4/signal_5.png
+SHA1-Digest: ngh9lltasrfJXQNI5rjjiptAyhI=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_disabled_holo_light.p
+ ng
+SHA1-Digest: Ykw6G42w29M45Ol5Acvms6TWH8A=
+
+Name: res/drawable-mdpi-v4/textfield_focused_holo_dark.9.png
+SHA1-Digest: 0ZES3MjIWV97EnVjcp+wA8roxLA=
+
+Name: res/drawable-xhdpi-v4/icon_change_order_ch.png
+SHA1-Digest: XUc+Um2PfaZPEVYgee34ZhPzwE0=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_disabled_holo_light.png
+SHA1-Digest: zgtMrbHkbVcnLKRDx+cytG40wgw=
+
+Name: res/layout/cell_default_checkable.xml
+SHA1-Digest: X9a3SpLgmibM9oybnfstRpdMcFo=
+
+Name: res/drawable-sw600dp-mdpi-v13/launcher_icon_usb.png
+SHA1-Digest: awGrXpovjvX+oNIpznQNtJnw2w4=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_02.png
+SHA1-Digest: HA8tWMQ7+Hb55M+lE2QS+b33THc=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_pressed_holo_dark.png
+SHA1-Digest: 1Hm+6NbkAx0njFehCfLo8zzpUn8=
+
+Name: res/drawable-hdpi-v4/signal_0.png
+SHA1-Digest: XfldObTU0WSKKdtzjF2iSyoJkcc=
+
+Name: res/drawable-hdpi-v4/btn_caption.png
+SHA1-Digest: gz5hSZiJPR9l2zifU+YcdBYjlcI=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_wifi_logo_brazil.png
+SHA1-Digest: JGXgf1+oM5TkrqcanQ3UGmXiTv8=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fill_t.png
+SHA1-Digest: ks7VZowvbZfMIzOo0N+wwgFTeTQ=
+
+Name: res/drawable-xhdpi-v4/signal_1.png
+SHA1-Digest: A4T9n+cJ2V7aKzsEanMmjVu1XqE=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_subtitle.png
+SHA1-Digest: igk8QSrggtJ7T0f9XWQsR/aD7Og=
+
+Name: res/drawable-hdpi-v4/video_tv.png
+SHA1-Digest: KtRUFMUMW+pHLSttCQtJbzNLLMc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_signal_tv_02.png
+SHA1-Digest: miIpfVB+MR3iB/lq/xRJBNZcTJA=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_disabled_holo_dark.pn
+ g
+SHA1-Digest: 4w6ed/4UpNaYmWGJDiKNAjS0a3g=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_disabled_focused_holo
+ _light.png
+SHA1-Digest: 4BWK483mAZxKPEF9nWJc5y5C46E=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_06.png
+SHA1-Digest: 8s1fw84fOW7uWVlEv92OiQINMS4=
+
+Name: res/drawable-mdpi-v4/btn_fullscreen.png
+SHA1-Digest: iKR1nhNg7SSYVnN5xWRVwcQY1Wo=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_pressed_holo_light.p
+ ng
+SHA1-Digest: Xv3tA+48WjtiN0+ycQw0f9XdGUo=
+
+Name: res/drawable/icon_stop.png
+SHA1-Digest: hfHSa8e6wTA++f2BEEksoAIrLU4=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_disabled_holo_light.p
+ ng
+SHA1-Digest: y02TP19Tj4Jh6TmfcmL9JODPTUQ=
+
+Name: res/drawable-xhdpi-v4/status_signal_4.png
+SHA1-Digest: Pi1EhfJPoiQV8MZo+M372VM1Yqc=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_audio_ds.png
+SHA1-Digest: hLS3HE+TjEYBkrutjyKGbQWo7ao=
+
+Name: res/drawable-mdpi-v4/icon_file_tv.png
+SHA1-Digest: n8/IhSq9Zv1jP2oLOV9zraKMk6Q=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_ratio_169.png
+SHA1-Digest: 3y9q7UqLxdnY3LR79kTqg7GL1Cs=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_07.png
+SHA1-Digest: I00Z5h7DaZSNOzb81ZqtTlHir0c=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_ch_edit_ds.png
+SHA1-Digest: EuQoVbAtMSM+Aks+X/zCMSw4LIo=
+
+Name: res/drawable/button_radio.xml
+SHA1-Digest: ZpcVn6XVIe3zRhSKISAYsaF2Gnk=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_01.png
+SHA1-Digest: qEg3Oekl6QOITH/1taS/rG4pemM=
+
+Name: res/drawable-xhdpi-v4/thumb_t.png
+SHA1-Digest: q93tBhuBRGullONwEU2UzgQ34r4=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_04.png
+SHA1-Digest: wZM6xhmaahp9lzFNjMUq3fAVewM=
+
+Name: res/drawable-mdpi-v4/btn_audio_s.png
+SHA1-Digest: YJPzqRU4T1hHJoUrInkKvHNl4eM=
+
+Name: res/drawable-ldpi-v4/icon_change_order_ch.png
+SHA1-Digest: woAwrRI8JfDF0iGc/WtOeAKHubk=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_holo_light.png
+SHA1-Digest: EUpHBFhYRZWP17vytqm8JB+LFKg=
+
+Name: res/drawable-xlarge-xhdpi-v4/video_file.png
+SHA1-Digest: 9Mw7fS2xKtsjpVzKFoTpHEVz+us=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_delete.png
+SHA1-Digest: mHrAYLyHoKZlnypO35QZtN+BNGg=
+
+Name: res/drawable-xhdpi-v4/textfield_default_holo_dark.9.png
+SHA1-Digest: j1Pclk0FhDiuxio6M0NnVJzgQlY=
+
+Name: res/drawable-xlarge-hdpi-v4/thumbnail_radio.png
+SHA1-Digest: F+paULzUqsEZrpaSIuUaol9l5QA=
+
+Name: res/drawable-xhdpi-v4/battery_phone_09.png
+SHA1-Digest: 2LOpSpylP89QryVwfdIFyd0XMG0=
+
+Name: res/layout-sw600dp-v13/activity_prepare_wifi.xml
+SHA1-Digest: aMUexd/yC4hAooMx6No5NYZngzE=
+
+Name: res/drawable-mdpi-v4/battery_tv_01.png
+SHA1-Digest: 5/SlNC95EI1N1NPnl6s9JjMWqFs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_volume_mute.png
+SHA1-Digest: G7PcjO7l3MyVNOJXWIkZRl+Y8uY=
+
+Name: res/drawable/btn_aspect.xml
+SHA1-Digest: 0pAeC0PoWanPlgEfS4grRXENVWk=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_multiwindow_on_t.png
+SHA1-Digest: fCoMv/8XddDZJeHokcj/U3lYeTo=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_pressed_holo_dark.png
+SHA1-Digest: sGojXeVnY+GVS9gJCYxVcr7yfT0=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_04.png
+SHA1-Digest: V0oin1TwXX7QwKkb0lP7siAU/9g=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_file_watched.png
+SHA1-Digest: rcl3W4vBsSupfq6WYiyZZxNYmcs=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_signal_tv_03.png
+SHA1-Digest: z46lOwtPBZrJMhuilkaKr8MjSX4=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_06.png
+SHA1-Digest: 9OxS81zLlEI+kevVOkl4KI38x84=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_rotate_auto.png
+SHA1-Digest: Xy41aKzzCET4ONfnJIi0VaxwSQ4=
+
+Name: res/drawable-xhdpi-v4/signal_4.png
+SHA1-Digest: GUpIrM9El4y12/yw2HvaPIFvFGM=
+
+Name: res/drawable-mdpi-v4/btn_zoom_p.png
+SHA1-Digest: EdAN2LkPzf99RGtNG5oPrFMLA7M=
+
+Name: res/drawable-hdpi-v4/btn_fullscreen_p.png
+SHA1-Digest: LHfGmA91ToR5OQSwSXzh33+L5Qo=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_holo_dark.png
+SHA1-Digest: QAh6XioSiEjoMA8ZUOJ8yMqkjs4=
+
+Name: res/drawable-hdpi-v4/btn_caption_on.png
+SHA1-Digest: dNEDLqGMI6LPaZkTHLWxf1LG9sA=
+
+Name: res/drawable-xhdpi-v4/btn_epg_p.png
+SHA1-Digest: Lh32hj3qphp4NSkJxegDcQ2tMWs=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_05.png
+SHA1-Digest: B4KBfvYvhfXmZJRy6VGoCu75gNM=
+
+Name: res/drawable/icon_pause.png
+SHA1-Digest: cRuVq6tp3+nrSb311ZrP/u+7lQI=
+
+Name: res/drawable-mdpi-v4/radio_btn_t.png
+SHA1-Digest: 4+S+d1U9ZV2Mg/p0Sj76LeqJFQc=
+
+Name: res/menu-sw600dp-v13/channel_edit_menu.xml
+SHA1-Digest: vXgU07pngDfW16xAGImV6YYH7H8=
+
+Name: res/menu-sw600dp-v13/screenmode_menu.xml
+SHA1-Digest: kY0Q2CvshBg8rmMrVAGD/J7fEvA=
+
+Name: res/drawable-xhdpi-v4/btn_return_from_fullscreen_d.png
+SHA1-Digest: ODwXcvmJEdE5awg70tPZssGZq2M=
+
+Name: res/drawable-hdpi-v4/btn_check_off_pressed_holo_dark.png
+SHA1-Digest: k6o+JlP+ua2IspVt9ZUWgGl8yvk=
+
+Name: res/drawable-xhdpi-v4/icon_volume_mute.png
+SHA1-Digest: 9GHmExc+NV/M5Yb8xrP/7Rqi3ds=
+
+Name: res/drawable-hdpi-v4/btn_check_off_disabled_focused_holo_dark.pn
+ g
+SHA1-Digest: 3m9ZI+1mKiZ8Ygipu78DjUF+fC0=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_disabled_focused_holo_
+ light.png
+SHA1-Digest: 3ziixZofD6F6SHMMPeTYvjFZ6gY=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_holo_dark.png
+SHA1-Digest: HWh3T7LTD2Re0gBuDNjWuGdGR7M=
+
+Name: res/drawable-mdpi-v4/icon_file_not_watched.png
+SHA1-Digest: niNrp3/xA0PpSC33ij8zXX3vDi4=
+
+Name: res/drawable-hdpi-v4/btn_back.png
+SHA1-Digest: FHpw40g8ndRCIWjky9RMUDDltGI=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_aspect_fit.png
+SHA1-Digest: wB4axalXaARE6vvX5o2x4uwKfYw=
+
+Name: res/drawable/delete_button.xml
+SHA1-Digest: 2UBOXtZReNqJEQsEXwKJS2486Dg=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_07.png
+SHA1-Digest: jkliIMiVXPxwVOWtJ6J73hFR+x0=
+
+Name: res/drawable/slider_01_t.png
+SHA1-Digest: TM95DE1Tx4Bc/Y05XOE1FmQwl60=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_aspect_fill_ds.png
+SHA1-Digest: R8cz8xgPODZ55NiCY6mbmV/sH5U=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_06.png
+SHA1-Digest: L3xyLegwxk8IUernxI6o8muu584=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_ratio_auto.png
+SHA1-Digest: JjJuWKCkGAmlRX0h2rpsBpd60BA=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_caption_ds.png
+SHA1-Digest: EUX04D53eZzPBPFmOYa845cUEBw=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_disabled_holo_light
+ .png
+SHA1-Digest: YESSgNoZ9QgD5Q/qr+I/blAIakg=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_aspect_fill.png
+SHA1-Digest: InfQQlMP8HcetqkCy/gg6mxboKo=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_10.png
+SHA1-Digest: H2iRmM+m6rbP5I1d4sbr2iJaQPw=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_disabled_holo_dark.pn
+ g
+SHA1-Digest: Z7+IgXOsrkZsJgLxJWkX04ZqOLk=
+
+Name: res/drawable-sw600dp-hdpi-v13/video_radio.png
+SHA1-Digest: YULZ5kO/8ZcmtSPe4Hlglaptedw=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_file_play.png
+SHA1-Digest: 9kpAtZ3tIUfm+t0G3RUHXnjplMM=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: VJnq0hyIwA+lPYy+ZyAvMwFQ+E8=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_ch_edit.png
+SHA1-Digest: zi/PXetgSymiTA75zOYLBLacW0M=
+
+Name: res/layout/cell_default.xml
+SHA1-Digest: mUr4xDdai3iYNCrOICrtrhiehcg=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_multiwindow_on.png
+SHA1-Digest: XDic/Hmc0hFxiu7KdM5OWzuPzYM=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_pressed_holo_dark.png
+SHA1-Digest: trQ4rBZ356MxpdkmwHxjtrv9kqw=
+
+Name: res/drawable-hdpi-v4/launcher_icon_brazil_wifi.png
+SHA1-Digest: N+V0QlB+lMtlLUcDdLExFDPLKso=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_aspect_fill_ds.png
+SHA1-Digest: vGKxIyR8PmEwrFeJ6DwSBAml1ZQ=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_file_not_watched.png
+SHA1-Digest: i4oM44DHEypR7UPK9Tf5qBZA03Q=
+
+Name: res/drawable-mdpi-v4/icon_file_radio.png
+SHA1-Digest: XzeE2uI1WG1k5w32opvLiP6vkL4=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_07.png
+SHA1-Digest: WaM7ah+rNVo43y2zQ8C3r9OL0Ps=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_zoom_off.png
+SHA1-Digest: GvsSHfURu4vNlplOjrZfDRitDwA=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_03.png
+SHA1-Digest: 2rR1o0A8rkqHReFfrVbnafLSBro=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_holo_light.png
+SHA1-Digest: B3A7THIv27q2Ylne2J07Ie8d1zM=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_disabled_holo_light.pn
+ g
+SHA1-Digest: xs68d+UyTlU7vmgLfMEo26wDJ/s=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_08.png
+SHA1-Digest: UqyiHNKeo73P8wPDVkgndPQs0H0=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_pressed_holo_dark.png
+SHA1-Digest: HYvk05MkYNhjbNMG6PT4nJwSdb8=
+
+Name: res/drawable-hdpi-v4/thumbnail_radio.png
+SHA1-Digest: iOnDK22zhhXZNZtzbcKC5telzxk=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_disabled_holo_dark.png
+SHA1-Digest: M3dzfPGMRzx6QHih5i7PF7jjH+w=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_04.png
+SHA1-Digest: YtydIcHBCcQnDXPmJ3qy+GQ38JA=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_disabled_holo_dark.png
+SHA1-Digest: lmRtZ38s54XPaCeRl7zDTR7Daoc=
+
+Name: res/drawable-hdpi-v4/btn_audio.png
+SHA1-Digest: jUpgYndQc3ECslrNadD8OoIXqL0=
+
+Name: res/drawable-hdpi-v4/btn_show.png
+SHA1-Digest: Mts6X31UAfTZiI9uTgOR1V8hxJk=
+
+Name: res/drawable-mdpi-v4/icon_file_watched.png
+SHA1-Digest: SmW7ThF0JOUikae4l3dQBF0g8AQ=
+
+Name: res/drawable-xhdpi-v4/btn_fullscreen_d.png
+SHA1-Digest: VJhHswGX+YaVVFl+j937OHB0tnY=
+
+Name: res/drawable-sw600dp-mdpi-v13/activity_circle.png
+SHA1-Digest: dWC5COcpyKs5X6tjt/0E/y78lqY=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_02.png
+SHA1-Digest: XY6L7zNHXzOnn3B7vpM5a7y7I2U=
+
+Name: res/drawable-mdpi-v4/signal_2.png
+SHA1-Digest: gOQScmWm1U1vdX/h9rLch5dFNhg=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_disabled_focused_hol
+ o_dark.png
+SHA1-Digest: macgyk6XUu+642LtznFH9C2OIZw=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_file_not_watched.png
+SHA1-Digest: DVtLHxwInVxknf6Oc8ZClBmHNFE=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_disabled_holo_dark.pn
+ g
+SHA1-Digest: lARlCJiu2zUDIQzKnC5uRurNu/4=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_02.png
+SHA1-Digest: w1NpxBWIcgMGqvSn2n1GdYXeYEg=
+
+Name: res/drawable-hdpi-v4/btn_delete_p.png
+SHA1-Digest: fhjee/5FTAZBzl4oPO0PGlQQ23U=
+
+Name: res/drawable-hdpi-v4/btn_return_from_fullscreen_p.png
+SHA1-Digest: 3mr/YB7TXpDQsLSB1OU4mijy5N8=
+
+Name: res/drawable-hdpi-v4/btn_play_p.png
+SHA1-Digest: fK45uTSrX/hRIpoN+g6LdPtNPy8=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_07.png
+SHA1-Digest: x/1+TTWAE5P1kP9sqeSPRpudyN8=
+
+Name: res/drawable-hdpi-v4/icon_multiwindow_on_t.png
+SHA1-Digest: RbfLy9ABUgKrl8U5X3wjvueQh1o=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_02.png
+SHA1-Digest: 0OOEICm0cEMxJTLWwdvdObGoPA4=
+
+Name: res/drawable-hdpi-v4/signal_5.png
+SHA1-Digest: kOe5wLjw57Y+7fk1Y16SPUSWh58=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_pressed_holo_dark.png
+SHA1-Digest: Da1nZ8yTF8vIINLzATyZHDYbd3w=
+
+Name: res/drawable-mdpi-v4/launcher_icon_usb.png
+SHA1-Digest: N5LGg1WHnbQgIpalOVo2etQeo7U=
+
+Name: res/drawable-xhdpi-v4/dlg_btn_back.png
+SHA1-Digest: Izbja+p0FdQVrItby88y8EOS670=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_08.png
+SHA1-Digest: 7FHEdnHtUtX4s732h4fOeZjG/UY=
+
+Name: res/drawable-hdpi-v4/btn_audio_t.png
+SHA1-Digest: t/qxzaw0CDyeEF4hCcKC5/dfPtc=
+
+Name: res/drawable-xlarge-hdpi-v4/video_file.png
+SHA1-Digest: WxZwTMC7i0Bcww/p0LPaomR4Qak=
+
+Name: res/drawable-sw600dp-v13/icon_aspect_fit_selector.xml
+SHA1-Digest: RUka8m8kM8g7/o3+mSYw7VAllO4=
+
+Name: res/layout/fragment_file_list.xml
+SHA1-Digest: ccRVNLNR5KeeSJNT67G1qLftj3s=
+
+Name: res/drawable-mdpi-v4/btn_audio_ds.png
+SHA1-Digest: FMR4ouU7EghwzogaC9087Fhsa9M=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_05.png
+SHA1-Digest: 4A4WLHpaCeMgpRFx5iDN7zUKsbo=
+
+Name: res/drawable-sw600dp-v13/btn_check_holo_dark.xml
+SHA1-Digest: 0WHaDOhT5zw8Ak6Qv203Rm2FoQY=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_08.png
+SHA1-Digest: EndpMZ9RughmDofUU2FzUn3vjXw=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_ratio_169.png
+SHA1-Digest: 4BhTgVSMNL5xlQwdBly/U9pylrw=
+
+Name: res/drawable/selector_float_listitem.xml
+SHA1-Digest: a5mCln9c6UARgsblkzEXzafHx4A=
+
+Name: res/drawable-hdpi-v4/radio_btn_p.png
+SHA1-Digest: LDzpAvwC13tgqmm58zTTv8gbmA4=
+
+Name: res/drawable-mdpi-v4/btn_volume_on.png
+SHA1-Digest: QNbVuI9DOlov/8OpZT1AgiSi9s0=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_pressed_holo_light.
+ png
+SHA1-Digest: rbvXq+XiRjNPKNbMx1gJbYNMXwA=
+
+Name: res/drawable-mdpi-v4/btn_check_off_focused_holo_dark.png
+SHA1-Digest: XcCX1gCed29NWKrTj48IVrtcYf4=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_04.png
+SHA1-Digest: VsM4QADB/Aac53reZXtFr52hyaY=
+
+Name: res/drawable-hdpi-v4/btn_caption_ds.png
+SHA1-Digest: 2DeMUeISJuMZ+D2JTtOSvf23cWI=
+
+Name: res/drawable-ldpi-v4/icon_volume_mute.png
+SHA1-Digest: XQrcqydSdh+uqynXmscBTlsC2Ts=
+
+Name: res/drawable-mdpi-v4/thumbnail_frame.png
+SHA1-Digest: ARIFqSS27qG0jzbvrcVH03IAzm0=
+
+Name: lib/armeabi-v7a/libmgone.so
+SHA1-Digest: oKz1OmbsczPiJ+VXBVVtjU1YFl8=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_00.png
+SHA1-Digest: e4NZs8ZPs5HB0syB9V7RM3O+HfM=
+
+Name: res/drawable-mdpi-v4/battery_phone_06.png
+SHA1-Digest: laoelH1EYi/np3pq/V2iSnKeiKc=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_pressed_holo_light.png
+SHA1-Digest: TfIpCP//A2BbiMRKYzW7EdDEaqs=
+
+Name: res/drawable-hdpi-v4/battery_phone_01.png
+SHA1-Digest: wH7565Y88qp/Ys67243vCwKpFRg=
+
+Name: res/drawable-mdpi-v4/thumbnail_radio.png
+SHA1-Digest: 9MOKLrfiAYRX4L8NFc7k70wvKhs=
+
+Name: res/drawable-xlarge-v4/btn_check_holo_dark.xml
+SHA1-Digest: aUwQzYtdlXl5fuzrVlgy1Acz9LA=
+
+Name: res/drawable/default_listview_selector.xml
+SHA1-Digest: HL1FZghKKYUF4/axxu9oUEh9js0=
+
+Name: lib/armeabi-v7a/libmgone_sles.so
+SHA1-Digest: hJs6MYlBoR7ymkLXGE9gUK4Xdl8=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_pressed_holo_light.
+ png
+SHA1-Digest: o7L/49pYvsbdKYaHBAaW10hWBic=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_06.png
+SHA1-Digest: fNIvaW0oc5mDQiSjTWcG3p0pm/4=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_rotate_auto.png
+SHA1-Digest: 3OTD3fGnbraTJvD+DRVArqV+m/M=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: zx2Wb31DsIoICV0Awew3SOrzYtE=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_disabled_focused_hol
+ o_light.png
+SHA1-Digest: 7MFDOT7+PqHPn1YYCPHp9pP1R+c=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_file_play.png
+SHA1-Digest: naSx2vyILeOjZs8t38VxrHwVyvY=
+
+Name: res/layout/dlg_apsearching.xml
+SHA1-Digest: FJgWVX7IAVkj6b9TUojjuIqnfkc=
+
+Name: res/drawable-mdpi-v4/btn_epg.png
+SHA1-Digest: I070QIb8K3VSDQjoEASCImO3dMA=
+
+Name: res/drawable-xhdpi-v4/btn_check_on_disabled_holo_dark.png
+SHA1-Digest: ObvYES1TqxofpL6ejyP/u/DKFxI=
+
+Name: res/drawable-xhdpi-v4/btn_back_t.png
+SHA1-Digest: iyjnKNdAHetxmgisLCZK1JN2ScM=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_01.png
+SHA1-Digest: nwfkgWtvafGrj4cvZWEsJCNmVeQ=
+
+Name: res/drawable-hdpi-v4/btn_epg_p.png
+SHA1-Digest: mwatlx5ZxE8Bw7Sy5SbqJnCNV3g=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_disabled_holo_light.
+ png
+SHA1-Digest: VzSgK/+G36rnegYZ2HS7ygcHzbc=
+
+Name: res/drawable-hdpi-v4/icon_glow_file_play.png
+SHA1-Digest: GtK7EqbgnwA0wh9IK+Hyeg5fwUM=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_06.png
+SHA1-Digest: 2dEOgJJ5kTVK7PHZ+lE9exYQKJ4=
+
+Name: res/drawable-mdpi-v4/battery_tv_05.png
+SHA1-Digest: +cYVicABnt6OoHyOOZZpt5eeS38=
+
+Name: res/drawable-mdpi-v4/options_menu_scan.png
+SHA1-Digest: JOOjXP1Gfcu+PHcnVh9UFsD/fJs=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_03.png
+SHA1-Digest: 5OVE53fIYSH7n3F3W07ItiPfIoo=
+
+Name: res/drawable-hdpi-v4/btn_play.png
+SHA1-Digest: o8eyoLUPWA0/LMp0RJ7BMCG4ZEQ=
+
+Name: res/drawable-sw600dp-mdpi-v13/splash_light.png
+SHA1-Digest: tCDuqeyO0ZXYMQP/WwZ31LjPlZQ=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_disabled_holo_dark.
+ png
+SHA1-Digest: HkXCXxpUaCj13/OHNOmrOJhae7Y=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_holo_light.png
+SHA1-Digest: Rm9l+GJF36kQ22SHXE6ZKxf092c=
+
+Name: res/drawable-mdpi-v4/btn_check_on_focused_holo_dark.png
+SHA1-Digest: A591DaFA67HfVnNiLPC+BiYbvyE=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_04.png
+SHA1-Digest: BTTmjwP9Uz4ry18LWs58AFF88Ys=
+
+Name: drawable-ldpi/ic_launcher.png
+SHA1-Digest: aPNdI+vvsAcfQxULODn7iL164Kg=
+
+Name: res/drawable-hdpi-v4/icon_caption.png
+SHA1-Digest: v2B7AXqSwbehuGMtakm6uvYNiY0=
+
+Name: res/drawable-xhdpi-v4/btn_delete_p.png
+SHA1-Digest: pk5LONwQ3liLfBr3av6Ne+/Il14=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_disabled_holo_dark.png
+SHA1-Digest: KFzRmvQzYQt52yUQ4c2FfXlnkpg=
+
+Name: drawable-mdpi/ic_launcher.png
+SHA1-Digest: njNrlFIkSF3N39q8OXOG0CL13/c=
+
+Name: res/drawable-hdpi-v4/signal_3.png
+SHA1-Digest: zjpdnuPjo2O5914hgk0MtjeRbNM=
+
+Name: res/drawable-hdpi-v4/bg_list_t.9.png
+SHA1-Digest: 1dOkGvs2hmHlUThvTpJwUAJC4xE=
+
+Name: res/drawable-hdpi-v4/radio_btn.png
+SHA1-Digest: LEUGm+nFqRaHdbZ1lgHmr4JH24g=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_disabled_holo_light.
+ png
+SHA1-Digest: 3XxxyuNBUFjjndRiH5qXJPvFwWg=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_disabled_focused_hol
+ o_dark.png
+SHA1-Digest: o3eUYrgW+pXcRlZL7sxWm4hxQgI=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_01.png
+SHA1-Digest: 8lCzAi4apYbGbceZStMZBiyahBs=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_disabled_focused_holo_
+ dark.png
+SHA1-Digest: 91dFxKZkfGBs5jgUOtmxuMHRdAI=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_disabled_holo_light.
+ png
+SHA1-Digest: JDnLivt5bWpvYXjTazQ8l8utZfA=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_ratio_auto.png
+SHA1-Digest: y9oMn7Z/d4HQBrQQodkAhHN9xG4=
+
+Name: res/drawable-xhdpi-v4/textfield_activated_holo_dark.9.png
+SHA1-Digest: HEFtxZFpeZu4IsNSaHW8ZSYbpnw=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_usb_logo_brazil.png
+SHA1-Digest: x042CUD6QjquyXWCMEQsWGTr2EU=
+
+Name: res/anim/push_top_out.xml
+SHA1-Digest: dBRArVJY8V3A/sn9BM0h6/8VbcY=
+
+Name: res/drawable-hdpi-v4/btn_aspect_fit_d.png
+SHA1-Digest: lfE2QjOTzkYqYydVBBv0nfEezJ0=
+
+Name: res/drawable-xhdpi-v4/btn_tv.png
+SHA1-Digest: O547zLNIZBN3q1QAKum5nVvBQIs=
+
+Name: res/drawable-xhdpi-v4/btn_zoom_off.png
+SHA1-Digest: 1i4v1G+ViPV7WTs4Qkfz2KfQdgk=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_09.png
+SHA1-Digest: Up24twD3J+u+uU/N+A6/FhQIp2M=
+
+Name: res/drawable-xlarge-mdpi-v4/launcher_icon_usb.png
+SHA1-Digest: j55VXpTUQ54WOPT+gG/jGn3YhSk=
+
+Name: res/color/text_gray1.xml
+SHA1-Digest: y0i5Tf4r/cUfHcZW+AGfeGYsqCw=
+
+Name: res/drawable-hdpi-v4/btn_aspect_fill.png
+SHA1-Digest: dlr9cX4PNh3OxK9TwbmqTJgWMbs=
+
+Name: res/drawable-mdpi-v4/btn_zoom_off.png
+SHA1-Digest: VpsKnzG4FZQoLLur4SrjDP36j8w=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_zoom_on.png
+SHA1-Digest: 5W2taSNuCXNl9Q3Xynw3gQtKRys=
+
+Name: res/drawable-xhdpi-v4/btn_return_from_fullscreen_p.png
+SHA1-Digest: Q9lLicgbmnC382HKqggRFDKqhu4=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_disabled_focused_holo_
+ light.png
+SHA1-Digest: vVMHWbaKFMmC1cxlR+Lhopv8kGg=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_pressed_holo_light.png
+SHA1-Digest: kYS/2c8emus3D5YUoirJLyr0qTk=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_05.png
+SHA1-Digest: Z08FQ5dV66AdLB65KABSG3WSGX8=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_subtitle.png
+SHA1-Digest: pILLMwCCEwoXwVsVSP+4dXpnp8g=
+
+Name: res/drawable-xhdpi-v4/dlg_btn_back_t.png
+SHA1-Digest: 6o4McHVZ0pmubKxmBQdNJS5Ygq8=
+
+Name: res/layout/activity_prepare_wifi_brazil.xml
+SHA1-Digest: AZx6a9BvbIE6GhL0mS8PRot06So=
+
+Name: res/layout/cell_auto_channel_scan.xml
+SHA1-Digest: jCDneU1zPUPBjN9+4Kgu+9jrx7k=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_signal_tv_02.png
+SHA1-Digest: 6mCgSBCH80ZR+9TvZTThvygwHCI=
+
+Name: res/drawable-hdpi-v4/icon_top.png
+SHA1-Digest: cvq4QrFigdKKFDYs5ibrNhkFg1c=
+
+Name: res/drawable-hdpi-v4/btn_zoom_on.png
+SHA1-Digest: U1ZTZES7Sf9DWfuCOQ53m+rwBY8=
+
+Name: res/drawable-ldpi-v4/icon_hd.png
+SHA1-Digest: OZc+SNQK6HZkL0kfxcons5/c/+A=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_zoom_on.png
+SHA1-Digest: TrWVZRd9WQ4bGngt7Lrob+A7d1c=
+
+Name: res/drawable-mdpi-v4/btn_delete_t.png
+SHA1-Digest: qaqn/8D7kRledwWGTrJG9PORmFk=
+
+Name: res/layout/dlg_progress.xml
+SHA1-Digest: qf9cC9jj723JDiBAWwJNX9+/i3Y=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_signal_tv_00.png
+SHA1-Digest: ZReKlKmtAGptE5erxjBZ8NA9ZZA=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_05.png
+SHA1-Digest: 1VH8Az5quzFFlY/O5ZLlxgT4VTk=
+
+Name: res/drawable-hdpi-v4/icon_multiwindow_on.png
+SHA1-Digest: f4gABrQrwt/H08nYCITV+qusISA=
+
+Name: res/drawable-xhdpi-v4/btn_fullscreen_p.png
+SHA1-Digest: ut6iewN5tafi7nk4BeSw6CxbNoE=
+
+Name: res/drawable-xhdpi-v4/bg_bar.9.png
+SHA1-Digest: 1Ql0jd6kIf8NCdnJxwKGwWJqLx4=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_pressed_holo_dark.pn
+ g
+SHA1-Digest: VwL/yge/siGrYOW4wkO/x3diqZU=
+
+Name: res/anim/slide_left.xml
+SHA1-Digest: tgtwQjMx7C2zi/X3Gb1mA35WVwQ=
+
+Name: res/drawable-mdpi-v4/signal_0.png
+SHA1-Digest: lHPv+UZVNfQs+gyupoIwJb0mTBA=
+
+Name: res/raw/isdbt_rio.inp
+SHA1-Digest: 0d4gKm8FytlvcHMPQIYCtVAgdRk=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_08.png
+SHA1-Digest: +hps9aiOM0ppro8h3+huDpsFsy4=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_file_watching.png
+SHA1-Digest: 6q7Xqie/xQHbA8SlK73InlIMbz4=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_signal_tv_01.png
+SHA1-Digest: dgsbUZfNG0mLOyBi/dahI6bYGYg=
+
+Name: res/drawable/bg_list.9.png
+SHA1-Digest: zbka2t0kqqtQQTtvg6LoDSuFd6g=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_01.png
+SHA1-Digest: 0UUy/AhS3+HqFM9wRwIuMZuF4jc=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_disabled_holo_dark.p
+ ng
+SHA1-Digest: 8b9adX83t/VZIEnwONFN+2nfQUk=
+
+Name: res/layout/dlg_channelscan_name.xml
+SHA1-Digest: +UZAovDqIsKfgQ9xKQWcQ/4Hd0s=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_subtitle.png
+SHA1-Digest: 0EfMQiKXgEmOu5qjBG2b8r2B9lM=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_disabled_focused_holo_l
+ ight.png
+SHA1-Digest: SmHs9NtLBA73HiTRtfNcUEvQxic=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_holo_dark.png
+SHA1-Digest: gRV5PznjmFr9v3rCuFdTpK4hly0=
+
+Name: res/anim/push_right_out.xml
+SHA1-Digest: Db3q5KQWIG62jbCGakZC7tz/PIY=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_signal_tv_00.png
+SHA1-Digest: 7RY6bkDZUQINt+MH7l3CqR0K1pg=
+
+Name: res/drawable-xhdpi-v4/btn_tv_p.png
+SHA1-Digest: xXOlqlgm3SvRZmvmkWZoS7LBTtA=
+
+Name: res/layout/listitem_ap.xml
+SHA1-Digest: 7pXWAFlgHj8nDg1BtyOGU7pm1mg=
+
+Name: res/drawable-hdpi-v4/btn_aspect_fill_p.png
+SHA1-Digest: mRsZvF1RP/fsUQJgQgOyfU7lqGk=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_ratio_43.png
+SHA1-Digest: llAYfnW9psgT7RnCVdLcFitL400=
+
+Name: res/drawable-mdpi-v4/bg_list_t.9.png
+SHA1-Digest: tHbTEZCBk0atoAqujj/LfrEbH8U=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_disabled_holo_light.pn
+ g
+SHA1-Digest: gXLy/73Auvz4D/AOXfZhCOqybfs=
+
+Name: res/drawable-xhdpi-v4/icon_change_order_ch_t.png
+SHA1-Digest: GvC4Y9jZ9zA5RANaQB5kOaSAeqQ=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_09.png
+SHA1-Digest: 1ZkeXVJlfeJkpCg2p+C9dbzs9lk=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_pressed_holo_dark.pn
+ g
+SHA1-Digest: 235kQO2FDdz6DXRpQDQXw8V1N8s=
+
+Name: res/drawable-mdpi-v4/battery_phone_04.png
+SHA1-Digest: 0hbNvVJ67nKnrPNDDwq/FACYQos=
+
+Name: res/drawable-xlarge-xhdpi-v4/launcher_icon_brazil_usb.png
+SHA1-Digest: 8/qQFvBQ9FcjhPGF3FdAhgYb6MA=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_00.png
+SHA1-Digest: muZB9CjAn02bO8K7QyDy43M12oY=
+
+Name: res/drawable/splash_gradient.xml
+SHA1-Digest: O3SHqjZaELPvnb58fsvRKif6jE0=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_file_edit.png
+SHA1-Digest: /K3VP9LyrKHpzBolckH3gz6xz/k=
+
+Name: res/drawable-sw600dp-mdpi-v13/video_file.png
+SHA1-Digest: 3fPV57xP4ZG3RfgEpvyVSSuxpUg=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_audio_ds.png
+SHA1-Digest: y4Nw+ob1GtQss9usg4jsdm/aN10=
+
+Name: res/drawable-xhdpi-v4/radio_btn_p.png
+SHA1-Digest: gItRuqUm0g58SAgumwIfzlRJvDE=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_caption_ds.png
+SHA1-Digest: j7lWMBHqdf2towiN5qCW0AIhdN0=
+
+Name: res/drawable-mdpi-v4/btn_pause_t.png
+SHA1-Digest: 5EZejXc/KMfumLen0wjBiphEYIo=
+
+Name: res/drawable-xhdpi-v4/icon_cc.png
+SHA1-Digest: 91YnUnM5Hco6+PusdIdeF61AP2o=
+
+Name: res/drawable-sw600dp-v13/btn_check_holo_light.xml
+SHA1-Digest: E/WDXVH3Ip7sYZfBSC/mX5V0t/I=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_usb_img.png
+SHA1-Digest: GItY5ofVVRwVx6cN9SUJqBQEt7w=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_06.png
+SHA1-Digest: zPV5j7ZSGwZmkx+kDcixK24gv+M=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_disabled_focused_ho
+ lo_dark.png
+SHA1-Digest: 0EUAtpr8dSRyiIgADRHPw7t3/IA=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_05.png
+SHA1-Digest: fiAlcwBsxcbBBoEwlg5tOTqxciI=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_multiwindow_on.png
+SHA1-Digest: ooJTEpV0+5LRY1xvrxVe7XdvtNk=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_03.png
+SHA1-Digest: wDS8cmvqdQ8MfuipzfUdr0Tks8o=
+
+Name: res/drawable-xhdpi-v4/radio_btn_s.png
+SHA1-Digest: xH88T7aEYwfh2Sfq6DbbCzLqUo8=
+
+Name: res/drawable-sw600dp-v13/delete_button.xml
+SHA1-Digest: nJ6P7gsjiDpHtNfPmtfk8+PpTn8=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_volume_on_ab.png
+SHA1-Digest: RJ8mRerQm+PnW8vmCAlzlRIZj4Y=
+
+Name: res/drawable-xhdpi-v4/video_light.png
+SHA1-Digest: CuLVKftTr605mOm+TLr4soDPF3Q=
+
+Name: res/menu-sw600dp-v13/file_edit_menu.xml
+SHA1-Digest: FP18K2CDuW5rL6cqLdYJ5e/wQNw=
+
+Name: res/menu-xlarge-v4/multiwindow_menu.xml
+SHA1-Digest: xahzvwzkTn45hICwt4i3bDa8Mug=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_disabled_focused_holo
+ _dark.png
+SHA1-Digest: UD/dawSKQIVAlba5nsAiBtLA9rs=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_aspect_fill_ds.png
+SHA1-Digest: Dw8+NGhDh2dGoNGryii3khqVMuk=
+
+Name: res/drawable-sw600dp-hdpi-v13/thumbnail_tv.png
+SHA1-Digest: YOJkUNcJdtziefRhWLZyqXs/r38=
+
+Name: res/drawable-xhdpi-v4/splash_wifi_logo.png
+SHA1-Digest: +lA6TlBrLRN0dV+c/7VIwuzvvUo=
+
+Name: res/layout/fragment_epg_program_list.xml
+SHA1-Digest: VswH+wrE2zf2b4qCECOh9/2Ndb8=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_pressed_holo_light.png
+SHA1-Digest: ++x21b2ajHZSNOBNBbTNGirEy88=
+
+Name: res/drawable-mdpi-v4/battery_phone_08.png
+SHA1-Digest: sBO4/e2sDpPqxvI35dYgOF888XE=
+
+Name: res/drawable-xhdpi-v4/btn_rec_p.png
+SHA1-Digest: 9bv7gzD0/KcuBkpnQ0d8NcPflpo=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_disabled_focused_holo_l
+ ight.png
+SHA1-Digest: laKY3K2/B88C8D0TiLstMzWa7Fg=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_06.png
+SHA1-Digest: 6UZU/xtlZkz1ibthcCpYjJz3jOY=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_file_pause.png
+SHA1-Digest: 082jATpAAR+MfOvRWkwV8RUW0hw=
+
+Name: res/drawable-xhdpi-v4/thumbnail_tv.png
+SHA1-Digest: AkOJiN14GBp/RJma27tlzXBHs5c=
+
+Name: res/layout/fragment_movie_player.xml
+SHA1-Digest: h/spjw7Z2YmOPyxru7HuTC9mN3Y=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_multiwindow_on.png
+SHA1-Digest: yk55hoQUMy9w3y5WgnJ9xNPk1ds=
+
+Name: res/drawable-sw600dp-mdpi-v13/splash_usb_logo.png
+SHA1-Digest: xEm+O1sN3+e8G1yZLxsHDwZmA9M=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_subtitle.png
+SHA1-Digest: eIlDNe/uN5LCN7fPwqSoGLqiurU=
+
+Name: res/drawable-ldpi-v4/btn_zoom_on.png
+SHA1-Digest: D+EcKeg0RRR3PJjnU9q6UUTvwss=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_disabled_focused_ho
+ lo_light.png
+SHA1-Digest: wlZ84djB5oFAJ+t1N7P9o2Q4Rr8=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_focused_holo_dark.png
+SHA1-Digest: dF9lf8SY5Bumu7HaKHCZ0V1jnVg=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_07.png
+SHA1-Digest: hpMU7UMVWhuRw0aril7dRasG+l8=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_rec_02.png
+SHA1-Digest: sTdPIo1e142Ng6sipemphr1CAr4=
+
+Name: res/drawable-sw600dp-xhdpi-v13/activity_circle.png
+SHA1-Digest: 1YhZEPXtSs15Tn7yxO4fciqg8mQ=
+
+Name: res/drawable-ldpi-v4/icon_volume_on.png
+SHA1-Digest: 4FttBFdsnjLU8X2naD+1CzbhG8c=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_rotate_portrait.png
+SHA1-Digest: ol3SlIxr1+uoiBhxSsQZehmAX20=
+
+Name: res/drawable-sw600dp-hdpi-v13/activity_circle.png
+SHA1-Digest: MHEXxOi++S7N0SMPQoc6c2EE5kU=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_disabled_focused_holo
+ _light.png
+SHA1-Digest: Exg61qDojuaKqXwBbhPo+u8cS74=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_file_watched.png
+SHA1-Digest: Dh0B5bAiBGSF0zMtzVNcsxEbs1E=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_audio.png
+SHA1-Digest: gKYWtdoDREcG1UgoaDtjEf48A2A=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_10.png
+SHA1-Digest: gs52vtmM5o1imvdjpxb+lgHE3Ww=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_holo_light.png
+SHA1-Digest: cfRfO++JvGEzYTCchmqf2eq2iJM=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_09.png
+SHA1-Digest: 21D/v/QmsCkp5l54yfhbEEjFFGI=
+
+Name: res/drawable-xhdpi-v4/btn_bar_t.9.png
+SHA1-Digest: nVw2gYEyGD1CXmZz3dc7siDuoRk=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_disabled_focused_holo_l
+ ight.png
+SHA1-Digest: z2/wxje2N0zg00Rvdxe+OOkHEAo=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_07.png
+SHA1-Digest: +Vn96cK942JwtsH2h6z26LF3INM=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_disabled_holo_light.pn
+ g
+SHA1-Digest: a10NYByoCis9VfQO0WIUBVG6ox0=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_ratio_auto.png
+SHA1-Digest: zgUOOc3yQ7Ol3RAbn7Wl2pFJrmo=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_00.png
+SHA1-Digest: NDjSxTl+AO88l/0nksUIMKuuv80=
+
+Name: res/drawable-hdpi-v4/bg_bar.9.png
+SHA1-Digest: oprV5OhhUGK97XSp6eCha3Da0Ek=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_signal_tv_05.png
+SHA1-Digest: cJApN6qCFe1ZL1+gp82pbzb+F6k=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_disabled_holo_dark.pn
+ g
+SHA1-Digest: SC3SaNTeibROModsMZEn1tSeEv0=
+
+Name: res/drawable-hdpi-v4/btn_zoom_p.png
+SHA1-Digest: iRA/0culbMYuxN0kEOqQIXp52Zg=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_disabled_focused_holo_
+ dark.png
+SHA1-Digest: noeJMrPXfRcvvkn49U8AsN15q5c=
+
+Name: res/drawable-hdpi-v4/btn_rec_p.png
+SHA1-Digest: z3W59Zp2wRrVnH7mwCo6xzLrJHg=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_01.png
+SHA1-Digest: OhnYgy6XPYA6Po+5yQ0rG7c4a+E=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_focused_holo_dark.png
+SHA1-Digest: 78GnKbu8+QGrUbah+6H2tooli/o=
+
+Name: res/drawable-hdpi-v4/btn_check_off_holo_dark.png
+SHA1-Digest: fcmnkLNMpriPZHIqmrxlc4yeOE0=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_file_watching.png
+SHA1-Digest: 62BRy0t2t6RMpIWegD5D+pV94ek=
+
+Name: res/drawable-hdpi-v4/btn_stop_p.png
+SHA1-Digest: HAPIfPHMOz2j4Nweacpt4g+nfaw=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_disabled_holo_dark.p
+ ng
+SHA1-Digest: ROVqDh/d86GdZ2UNgK1Wj+jc/5I=
+
+Name: res/drawable-mdpi-v4/textfield_default_holo_dark.9.png
+SHA1-Digest: TFrOiKcWbqpidjwRV8fMPi0pkbg=
+
+Name: res/drawable-hdpi-v4/btn_return_from_fullscreen.png
+SHA1-Digest: MSbI34Ds2oRR9S4/RdSJF/xYSjI=
+
+Name: res/drawable-hdpi-v4/btn.9.png
+SHA1-Digest: +HQ3ArZwlBBpz6x+HGP8cODepTM=
+
+Name: res/drawable-xhdpi-v4/video_file.png
+SHA1-Digest: VhnkBS3/4kcJEVbtHkfTYKaL/hA=
+
+Name: res/drawable-hdpi-v4/btn_top_n.png
+SHA1-Digest: cRPiYQfq/OwzALF1ilPEN+pWiFA=
+
+Name: res/drawable-hdpi-v4/btn_hide.png
+SHA1-Digest: F8Y1lKQQd2qJYGIiLnyFHLTjFh4=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_aspect_fit.png
+SHA1-Digest: 48XIFEDLkyi/amzSqECua+5sBf4=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_audio_s.png
+SHA1-Digest: jj2NFcR1nwljzj30kYVCq/xQkBc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_rotate_auto.png
+SHA1-Digest: cCd2EPfjGrCVOD9Coo9aeOMg0NU=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_signal_tv_00.png
+SHA1-Digest: nx/lNMGZ46VUztpIXb+p6v/z7DE=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_volume_mute.png
+SHA1-Digest: pwHc049s488TqfWBR85sZzjFh+c=
+
+Name: res/layout/dlg_aplist.xml
+SHA1-Digest: YwEdRETiDrQDT3qGaCG//iinc54=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_ch_edit_ds.png
+SHA1-Digest: k0NVNTNHE/eAPi2NNfkEuMD4a7E=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_07.png
+SHA1-Digest: hAITuCLhvc34FoynlQcTzA2+kjU=
+
+Name: res/drawable-hdpi-v4/btn_rec.png
+SHA1-Digest: L/V6yg4tPcEPmYwfJTHXgKnOREM=
+
+Name: res/drawable-mdpi-v4/video_file.png
+SHA1-Digest: d91wPY+25+pMqIipxC+71ksvl5g=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_signal_tv_03.png
+SHA1-Digest: roIiaCt6tF+vw3Q8LUAixOCayCw=
+
+Name: res/drawable-xhdpi-v4/btn_zoom_on.png
+SHA1-Digest: H2AFmx60A4A9hRxikNY96UxIguM=
+
+Name: res/drawable-hdpi-v4/video_light_s.png
+SHA1-Digest: atXGxwZ4RUBFNIXzbfA+cahMppM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_disabled_focused_ho
+ lo_light.png
+SHA1-Digest: STkD3uRwPOLiwKUV1SsdY8B7OpQ=
+
+Name: res/drawable-xhdpi-v4/btn_audio_s.png
+SHA1-Digest: OCastMtJK0JASGCs5B53w1HVA9I=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_pressed_holo_light.pn
+ g
+SHA1-Digest: cnmyKabAuL+E3cIuR0iNtwtzO1U=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_caption.png
+SHA1-Digest: IFFCvl/Pk4n+ioiNdOZtdgeIJv8=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_aspect_fit.png
+SHA1-Digest: ZYb2L1OC3F2lVeUEBM+rPsVsE4E=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_focused_holo_light.pn
+ g
+SHA1-Digest: Y0PPCf0eHfHpGi5p6kJZo9njxuc=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_disabled_focused_holo
+ _light.png
+SHA1-Digest: euGl1HRHhOnQKXD11ID5gJC5/GI=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_aspect_fit_ds.png
+SHA1-Digest: arWqD8UjZ/wDwrEOgmC1zlh8Zew=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_02.png
+SHA1-Digest: zN/TeGghIbXYJtF/ylmoDnKtiJQ=
+
+Name: res/drawable-xhdpi-v4/btn_stop_p.png
+SHA1-Digest: DGy3zwA6RNjH63FCil1pAu5tzak=
+
+Name: res/drawable-xhdpi-v4/icon_subtitle.png
+SHA1-Digest: 05wpROIgcaRoa1JeGP7vwgM3Imc=
+
+Name: res/drawable-hdpi-v4/options_menu_show_hide.png
+SHA1-Digest: oYLkJzo/qYE2ng1GhcTWdgEknP8=
+
+Name: res/drawable-mdpi-v4/icon_change_order_ch_t.png
+SHA1-Digest: QJeh7kI3w2sXsiqSpYBwpuR0RE4=
+
+Name: res/drawable-ldpi-v4/ic_launcher.png
+SHA1-Digest: 3BuibRsHskLgrARecz3XPW26o5c=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_focused_holo_light.pn
+ g
+SHA1-Digest: 8nFFg0DihW1Lchx6bCj7UabCrto=
+
+Name: res/layout-xlarge-v4/component_record.xml
+SHA1-Digest: 52yIdJd5v9y6/fbJcTkYPSw6Huk=
+
+Name: res/drawable-xhdpi-v4/btn_show.png
+SHA1-Digest: I2CGDC4rvIS2Ifsc1Y/8dz60PEw=
+
+Name: res/drawable-hdpi-v4/icon.png
+SHA1-Digest: Q0JejD9hAviA9nWG9CY+wUe24zM=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_zoom_off.png
+SHA1-Digest: J/LLnN6B5ORLFzg4jeO9PrEHoEE=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_ch_edit_ds.png
+SHA1-Digest: +aWV7sWKdlLrPBIux7fQvSndXZw=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_08.png
+SHA1-Digest: I4xOG3dy0Z3mLyCwbRDBApsrMPI=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_rotate_landscape.png
+SHA1-Digest: /wosL0shb5GmPLV+0QZQTYgotYU=
+
+Name: res/drawable-mdpi-v4/radio_btn_d.png
+SHA1-Digest: Nsvgyfv4/8it3wf0n+LeZ9cdh7w=
+
+Name: res/color/text_gray2.xml
+SHA1-Digest: PfYigjTic4gBL5TXt2hO8lyNXVM=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_00.png
+SHA1-Digest: q9B0NQ8Ta8ghmCY3Pzyqex3qp3k=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_pressed_holo_light.pn
+ g
+SHA1-Digest: oFhUxIKv7fKdTrTiUSG2czjKRO0=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_aspect_fill.png
+SHA1-Digest: 0ghzT6qT064U+C/DUtpMYuoOX0A=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_aspect_fit_ds.png
+SHA1-Digest: RJdc91/bmbvnkt+GhMnt3qSsOD4=
+
+Name: res/drawable-xlarge-hdpi-v4/launcher_icon_usb.png
+SHA1-Digest: oRt4zy1l/QYfEgLJihJ9SMJn9jI=
+
+Name: res/drawable-mdpi-v4/battery_phone_09.png
+SHA1-Digest: juhvMddnxAgXUj165FcW8lryGCo=
+
+Name: res/drawable-hdpi-v4/launcher_icon_brazil_usb.png
+SHA1-Digest: k99a73CmTv/K/c+TmT6AYl4tL5M=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_multiwindow_on_t.png
+SHA1-Digest: /rx1kGtBNZvhfxhS6ROKs5QqS9E=
+
+Name: res/drawable/record_start_button.xml
+SHA1-Digest: syCc43PjtKmRv3LPNqN1oD8hQ3Y=
+
+Name: res/drawable-xhdpi-v4/index.9.png
+SHA1-Digest: etP1hrS85FW5NGF0H9/DsHvChOE=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_subtitle.png
+SHA1-Digest: NkDFXAdDTJ4w46GNwaRpQtTJ8BY=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_focused_holo_light.pn
+ g
+SHA1-Digest: P2QZS9U9WSTTT8AJ7E5qLLNFp7A=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_disabled_holo_dark.p
+ ng
+SHA1-Digest: QynpoXNYd3Oz16Jqn4ilHrCgS8g=
+
+Name: res/drawable-mdpi-v4/battery_phone_00.png
+SHA1-Digest: ImS0kGoFXaXERgNYtHMDkNJHjhU=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_aspect_fill_ds.png
+SHA1-Digest: au92t0P4GCnEaglSla/XzyiIJ/U=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_ch_edit_ds.png
+SHA1-Digest: +mJGueBqnaKZ+NfAqT9fpfbyOds=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_caption_ds.png
+SHA1-Digest: WtJNq8c9rSrWdTP3LLei12YcjKg=
+
+Name: res/drawable-hdpi-v4/dlg_top.9.png
+SHA1-Digest: VAm3YKjFpZFEVoPNcpfnZHfvbsI=
+
+Name: res/drawable-xhdpi-v4/thumbnail_frame.png
+SHA1-Digest: sVaecuoYuscBI3gwABuumlvjCMA=
+
+Name: res/drawable-xhdpi-v4/battery_phone_01.png
+SHA1-Digest: pIDNvGPAUUBfJFOCZeMfujWOT6g=
+
+Name: res/drawable/icon_rec_ds.png
+SHA1-Digest: +m5QrPzmh7+UV7/xbrbIdje/xlQ=
+
+Name: res/drawable-mdpi-v4/battery_phone_03.png
+SHA1-Digest: vsVHYGNbIh1NhSaex3aSZhH8FZE=
+
+Name: res/drawable-sw600dp-hdpi-v13/launcher_icon_usb.png
+SHA1-Digest: xYBM/OIqvPZZosp2Ves/MHNtt00=
+
+Name: res/drawable-xhdpi-v4/btn_rec.png
+SHA1-Digest: EnVJ9zZeUxj7D4ZU0aqVkWOic+o=
+
+Name: res/drawable/icon_pause_selector.xml
+SHA1-Digest: T6PKD0otDdH/KKVEfoG+gBwSuPM=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_disabled_focused_holo
+ _dark.png
+SHA1-Digest: e6u1yN2adc3Ih9hJ6Q+bmigReHU=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_disabled_focused_holo_
+ light.png
+SHA1-Digest: aRc0i0QXbRRDSdeZnQoR1Lwl7q8=
+
+Name: res/drawable-hdpi-v4/btn_pause_p.png
+SHA1-Digest: TofYWFWHy6YnLbBz4ymZUthjTPs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/splash_usb_img.png
+SHA1-Digest: b+DmZf0lOIEaqVqH9yGkGDFYo2U=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_00.png
+SHA1-Digest: lbWB4QQoU0MI6qFEomOq3z36E2s=
+
+Name: res/drawable-mdpi-v4/textfield_disabled_holo_dark.9.png
+SHA1-Digest: S9/kosWg5h9hv1LiZgKLrsLUVgE=
+
+Name: res/drawable/epg_status_button.xml
+SHA1-Digest: lZaZAqSu4m4gqW7c97LeLDZx1/Q=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_disabled_holo_light.png
+SHA1-Digest: q5oo59mk81e62hcVcM/t/d61oTs=
+
+Name: res/drawable-xlarge-v4/btn_check_holo_light.xml
+SHA1-Digest: gk/f6JN4S+EN/0a8ntq8IvJZIto=
+
+Name: res/drawable-mdpi-v4/btn_tv_t.png
+SHA1-Digest: FTcr7WQjs4qMDVaspBSErU9q5FU=
+
+Name: res/drawable-hdpi-v4/battery_tv_07.png
+SHA1-Digest: Z2FCggJ7C+SLaHSisgl+JliAFys=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_disabled_holo_dark.pn
+ g
+SHA1-Digest: U7WsKoXWkDp+mm3+E+AFPX6jSdE=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_06.png
+SHA1-Digest: 01FpK6n8cfeLPOFQ+cDej4lC7bY=
+
+Name: res/drawable-hdpi-v4/battery_phone_08.png
+SHA1-Digest: WKYIMAI4gX8GTLmDupA427Vppuo=
+
+Name: res/layout/fragment_navigation.xml
+SHA1-Digest: 1rhdnV8pfEGjddPd0cx97gOGwEk=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_disabled_holo_dark.png
+SHA1-Digest: eBrKi7DoFmfze3xnY9sRrog9j7E=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_01.png
+SHA1-Digest: uuviI1DgR8fCf1t2xDsJMehAj2Y=
+
+Name: res/drawable-mdpi-v4/ic_rec.png
+SHA1-Digest: O1KcgVaDfaC/SLKDhaCIZwpjnWs=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_focused_holo_light.png
+SHA1-Digest: nanuSf2HPjCWV98MTZ0qqZ+cG3c=
+
+Name: res/drawable-mdpi-v4/signal_3.png
+SHA1-Digest: E638MzpfbkI+BBoAxERlGDxXq8A=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_02.png
+SHA1-Digest: 177pYiihAJdUkli+VSQohZ+qkYk=
+
+Name: res/drawable-hdpi-v4/status_signal_5.png
+SHA1-Digest: IAj+aWJ2vI28EjGH6mxXo10HnrM=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_disabled_holo_dark.png
+SHA1-Digest: XyRmZlaaoIFwIUGyMCh2nx7XlB4=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_disabled_holo_dark.png
+SHA1-Digest: 1zwiOmehM/hJ9nT2ifM20k7AUJM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/video_file.png
+SHA1-Digest: YuhHr1NFM8GWjyOJOYnp90dlH6A=
+
+Name: res/drawable/scroll_to_top_button.xml
+SHA1-Digest: E8lqxZ+EdCdv+3EmjXW+QzwZuvw=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_caption_s.png
+SHA1-Digest: Rd1aHJ7BAHBVTmNwo40ZBWpTa28=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_ratio_43.png
+SHA1-Digest: PQd7/1HkfPJMDAuXNdo+8y8yqB0=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_03.png
+SHA1-Digest: p/0BK8VhzqAxF6W8+I//BOWbhd4=
+
+Name: res/drawable-xhdpi-v4/splash_usb_logo.png
+SHA1-Digest: SH7t0qrnAZOCFpjDEmOwDbvYqVQ=
+
+Name: res/drawable-hdpi-v4/btn_check_on_holo_dark.png
+SHA1-Digest: 9f5bcOYrfNEiqeMBcEmOBNWuxWI=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_holo_dark.png
+SHA1-Digest: ZHFZ3sr9iUEPV1HeQU13LD0gY8Y=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_holo_light.png
+SHA1-Digest: dV4l9OZJt2JDF/2NAvsJ+YrmeWA=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_focused_holo_dark.png
+SHA1-Digest: JkA7PdRnB+oCIfbm/RAXUAoNuHI=
+
+Name: res/drawable-hdpi-v4/options_menu_scan_channels.png
+SHA1-Digest: 6oPSXdF+VG/srKMz+2tG6dG10Jw=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_holo_light.png
+SHA1-Digest: 8cQSIvGyh+uf9DhddNP38DBUeQc=
+
+Name: res/layout/activity_prepare_usb.xml
+SHA1-Digest: jS74UK3BEsgdYuVUhzbbhqLYtCA=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_disabled_focused_holo_
+ dark.png
+SHA1-Digest: gzhb1mXAtstmJb4x11bdlSzoHKE=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_08.png
+SHA1-Digest: wQ6P/XOWRW2OPDWun5tkBppfdMo=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_focused_holo_light.pn
+ g
+SHA1-Digest: /ZsoIHE7GMsOKs6dnPZdfa54tws=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_aspect_fit_ds.png
+SHA1-Digest: sIHfbh676R9uGX0P9O+ZGDf73vs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_03.png
+SHA1-Digest: fZDw46u8mRTbSJ+v9oLXjAuV27E=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_disabled_focused_hol
+ o_dark.png
+SHA1-Digest: Ov0Qkqq0J+2AYQHVQWHIazoYsxM=
+
+Name: res/drawable-xhdpi-v4/icon_volume_on.png
+SHA1-Digest: sSFrAEJVEv4vsrUEyFriLpBDWd0=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_05.png
+SHA1-Digest: UERw3/jcUTSoVe5Bv8Se1Jay/lw=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_09.png
+SHA1-Digest: M2mtHeefNCD/o7hQEYB29WW5QXk=
+
+Name: res/drawable-xhdpi-v4/btn_play_p.png
+SHA1-Digest: ioDVrYsN9yQHPzzN5H8brljKStI=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_file_play.png
+SHA1-Digest: Mbjf6yhEcyCveGmZ3w8VlsFEJWY=
+
+Name: res/drawable-mdpi-v4/btn_play_t.png
+SHA1-Digest: sFUY/Bv1W+QAFrxtX5dZoUZwI/I=
+
+Name: res/drawable-mdpi-v4/btn_back_t.png
+SHA1-Digest: UsJyR/BzpzXp2uahLCgTLMTClvc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_disabled_holo_light
+ .png
+SHA1-Digest: MHPjbI8I/ucIZyooBmseKgY36ag=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fit_d.png
+SHA1-Digest: YnaDtwskHiUS6cHAbr8udbrSS4s=
+
+Name: res/menu-xlarge-v4/overflow_menu.xml
+SHA1-Digest: a2/Rm1r2oorcm5Iq+SLHdM9zQvo=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_caption.png
+SHA1-Digest: r7fX0IqPor8TWVbYWzBtXqfjo24=
+
+Name: anim/slide_left.xml
+SHA1-Digest: gXbyQsIJSAeg7bR5uAqqNtHNBmI=
+
+Name: res/drawable-xhdpi-v4/btn_aspect_fit.png
+SHA1-Digest: EzZk+0142C2RfHODa2ZUQY3RKcs=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_07.png
+SHA1-Digest: TVSbnfNHsm7mIPUUhiT5yD1JT3Q=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_pressed_holo_light.p
+ ng
+SHA1-Digest: oHq0YvxS5bMYWruyJBY3It8v2IE=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_focused_holo_dark.png
+SHA1-Digest: 6S5eGlFtu5Na605H9gAYlGDR1ZE=
+
+Name: res/drawable-mdpi-v4/btn_caption_s.png
+SHA1-Digest: uBC/zUZUbojatg9mHZMkgLUvPSE=
+
+Name: res/drawable-hdpi-v4/battery_tv_08.png
+SHA1-Digest: PZbMffQr/sdAMsfZKYjB9cgTeKQ=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_04.png
+SHA1-Digest: v1ntwe9KMDCxf0yE1ly77rwak1Y=
+
+Name: res/drawable-xhdpi-v4/options_menu_settings.png
+SHA1-Digest: 6VUz8w6Q9QOtiA98y5Bs+OoYx4I=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_rotate_landscape.png
+SHA1-Digest: XkRQi5qDR4QHp3+w5VGgIXboBjE=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_focused_holo_dark.png
+SHA1-Digest: C5v874YLav1q1tpeN+FsgcKscjk=
+
+Name: res/drawable-xhdpi-v4/btn_check_off_disabled_holo_dark.png
+SHA1-Digest: Ga6v+TGrLenWW6O/AYU7DGZ62jI=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_focused_holo_dark.pn
+ g
+SHA1-Digest: 3V2uB120QOELaEKpZr2wAlbXxq0=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_focused_holo_dark.pn
+ g
+SHA1-Digest: MhhKCve+WjBCjdo0UjvLsv9J4SQ=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_02.png
+SHA1-Digest: FZWPtRsMgV9XBe88HzF4ch4Op10=
+
+Name: res/drawable-xhdpi-v4/btn_check_off_disabled_focused_holo_dark.p
+ ng
+SHA1-Digest: Ou/3RB7EoyCMArkKU36kdKU8cjk=
+
+Name: res/drawable-mdpi-v4/btn_audio_t.png
+SHA1-Digest: Y39oA+Cnn9kTw75c4RXREK7hzAM=
+
+Name: res/drawable-mdpi-v4/battery_tv_09.png
+SHA1-Digest: nzsOCnNdN45HCpkdjMRtRGQEhZk=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_disabled_focused_hol
+ o_light.png
+SHA1-Digest: BkuEls5tbBV5dKBcwV8pjkzAFwI=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_volume_on_ab.png
+SHA1-Digest: MwirhfwNzgHfH6gTSpTfdjNzIQE=
+
+Name: res/drawable-mdpi-v4/icon.png
+SHA1-Digest: Qmee35Jr7QulJIT7v3AeWaGvXe8=
+
+Name: res/drawable-xhdpi-v4/btn_check_on_disabled_focused_holo_dark.pn
+ g
+SHA1-Digest: RX7PLo5isZhLwJnkSGk5TRwKcUc=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_zoom_off.png
+SHA1-Digest: lOk+KRFgKfR+Xgtw+JZv9Si2hG8=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_disabled_holo_light.pn
+ g
+SHA1-Digest: UcV37sWJAZ0+/ePpj47ZD1sUIpM=
+
+Name: res/drawable-hdpi-v4/bg_controller.9.png
+SHA1-Digest: GxNQPyec7KPJVe+MsiLpneqH/VA=
+
+Name: res/drawable-hdpi-v4/signal_4.png
+SHA1-Digest: LrNcbzIsMH1kyTgL+uUBsdhGeBM=
+
+Name: res/drawable-hdpi-v4/bg_list.9.png
+SHA1-Digest: Bb9wv3M30uHdidbOVfanjz5ngEQ=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_09.png
+SHA1-Digest: Ya6w/kQ2TLD7zMxqR80kGZ/1NkI=
+
+Name: res/drawable-xhdpi-v4/btn_check_off_pressed_holo_dark.png
+SHA1-Digest: sSXkmpQfXW9dSluYxWv43dp9Xgs=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_focused_holo_light.png
+SHA1-Digest: HBBA7HHMgVgZ8yTV/ZH2DvtZlX8=
+
+Name: res/drawable-xhdpi-v4/btn_zoom_p.png
+SHA1-Digest: XhnwdyCUFJJVRkMnjtWc3/LqyLI=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_volume_mute.png
+SHA1-Digest: jMic0CEIkht9AJIpWbjRWFiVzIY=
+
+Name: res/drawable/favorite_button.xml
+SHA1-Digest: /F06dOivKhvnAzY+ztZMOknZFKY=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_02.png
+SHA1-Digest: Sd9rUyzJcvqiJZ68JWFy96ZISJs=
+
+Name: res/drawable-hdpi-v4/btn_delete.png
+SHA1-Digest: z+fwgqtBMnBDLflBLmH0Vy7p3zQ=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_00.png
+SHA1-Digest: 84PfC15y2GrPfr2KC+RVDG1n1JQ=
+
+Name: res/drawable-xhdpi-v4/dlg_btn.9.png
+SHA1-Digest: wUfhntFnzn0OhL8ACPWG7XtUyGE=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_05.png
+SHA1-Digest: wFAZLt3JPQBhijdR48sQgAaaA1U=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_signal_tv_05.png
+SHA1-Digest: SBKoKSKb9wOiV4Isp8Yg8J5Ix+k=
+
+Name: res/layout/activity_device_select.xml
+SHA1-Digest: s/YkNaqYx9saNyBNND/JqYR1Hkk=
+
+Name: res/drawable-xhdpi-v4/btn_show_p.png
+SHA1-Digest: lnmNDWjwKE1seRS2Mri0pfLiufA=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_05.png
+SHA1-Digest: lI5x9lnOp9sCDvYV23YUAAhiqtQ=
+
+Name: res/drawable-hdpi-v4/status_signal_4.png
+SHA1-Digest: 1WwgHOy52vIfP/gHqJfwpqYY+dM=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_signal_tv_05.png
+SHA1-Digest: 1ecGP1EGgHkVQBhe1MikhlhanIM=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_holo_dark.png
+SHA1-Digest: rN0MhBE1LBH7t9ppwyFRKrJJtY0=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_02.png
+SHA1-Digest: pqde82Vr2dAs/mJqJ2qYsuuuo1I=
+
+Name: res/drawable-hdpi-v4/battery_tv_00.png
+SHA1-Digest: /jkddYFv3W9aCH/yLB4BlA+xMo0=
+
+Name: res/drawable-hdpi-v4/icon_subtitle.png
+SHA1-Digest: hGWbnUvTnwKlp9S29R1xYeLTAFU=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_caption.png
+SHA1-Digest: kl8KEPynnBAMAcWnrS5Z2Nyv3zQ=
+
+Name: anim/push_top_in.xml
+SHA1-Digest: Poe8mDdE1ExH/nzZEUy/kt1K8S0=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_signal_tv_04.png
+SHA1-Digest: od10kurx7sfKvcsjRy1XT/EfPNE=
+
+Name: res/drawable-hdpi-v4/icon_file_not_watched.png
+SHA1-Digest: LvXkYJ5GKQEGcwUHyF2f5dx1Mxs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_focused_holo_dark.pn
+ g
+SHA1-Digest: eM0EKHtuC5LbsJM/DQq6cmkrjoE=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_file_watched.png
+SHA1-Digest: 09nAbqYZUPoSNsf5VaRoGVa8hPM=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_pressed_holo_dark.png
+SHA1-Digest: 4PQnKNa1LY0fzXbPcxX6efeiyF4=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_holo_light.png
+SHA1-Digest: 3GC3vaSZAZ+UQ0jiz+uJVCnBy2Q=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_cc.png
+SHA1-Digest: NHE2SOmnrVm6zggvJPcAs78Jg3U=
+
+Name: res/drawable-xlarge-hdpi-v4/video_radio.png
+SHA1-Digest: INghupRmsYCIXEdznd0SfUDc5iA=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_disabled_focused_hol
+ o_dark.png
+SHA1-Digest: +JFr1VaDcUOF9bTPm+vxHDoS/sY=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_10.png
+SHA1-Digest: OeKhJ6bNdL2t9VF1p5muKyvwwwo=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_audio_ds.png
+SHA1-Digest: PqNYGVD5Rb3CNBTbEtzDWvnREtU=
+
+Name: res/drawable/icon_play_ds.png
+SHA1-Digest: YhZtKBHwxRvZPSLPnN3SiI6WFOc=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_pressed_holo_dark.pn
+ g
+SHA1-Digest: DpHF2WYxB9kiPPpWsNqrbadE1YE=
+
+Name: res/drawable-mdpi-v4/icon_volume_on.png
+SHA1-Digest: XpsdiPAmgdVg+jRI+2RucDCN/jU=
+
+Name: res/drawable-hdpi-v4/date_line.png
+SHA1-Digest: FYXAaoFYUJeNFhA1AWU6WKyIryo=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_holo_light.png
+SHA1-Digest: PeBHuBoA1BekYylE9pTBVfF2sXs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_volume_on_ab.png
+SHA1-Digest: RM5XX4EeqzUTfVUMHw6gYeHtp2o=
+
+Name: res/drawable-hdpi-v4/index.9.png
+SHA1-Digest: Nau5BHe39C4IfvfyK56i4CWNO1c=
+
+Name: res/xml/device_filter_androidt2.xml
+SHA1-Digest: ith8rk4VrLGOyXOfs7ruehtuKLk=
+
+Name: res/menu-xlarge-v4/size_mode_menu.xml
+SHA1-Digest: rEEPj4Ylr1z+oJyds97Wmw/zsHU=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_file_not_watched.png
+SHA1-Digest: eTxWdbDWfJDP0rNLItL96SZf+34=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_file_pause.png
+SHA1-Digest: Rvh80yJwOTDO7Jjng9uVhcl0niI=
+
+Name: res/drawable-xlarge-xhdpi-v4/splash_usb_img.png
+SHA1-Digest: /RQ+fVlMCCy8B3smvgLC0c1Wt9M=
+
+Name: res/menu-sw600dp-v13/multiwindow_menu.xml
+SHA1-Digest: 3ip3ZvbOS0X2fchl5tW475eM918=
+
+Name: res/drawable-mdpi-v4/battery_tv_03.png
+SHA1-Digest: wXO8t5YLSSKBMQogjExbY+GrS6w=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_file_edit.png
+SHA1-Digest: izT44KSfO1/zOrSYahLyn9B7o5E=
+
+Name: res/drawable-hdpi-v4/battery_phone_05.png
+SHA1-Digest: 6LBNP0kEZWB0ts0XR2r84oe31PE=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: mXTx4l0vKLnKGyuYnxAR/7X18aA=
+
+Name: res/layout/fragment_settings.xml
+SHA1-Digest: 2DxYmB6OUBXyLrOn3y7pXwh8ZgQ=
+
+Name: res/drawable-mdpi-v4/popup.9.png
+SHA1-Digest: 4CwYf/BQCGQ0YJYpUIZJapW0jm0=
+
+Name: res/drawable-xhdpi-v4/btn_audio_t.png
+SHA1-Digest: ceoOVbyWdWt20OChw0SW9M49u1Q=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_multiwindow_on_d.png
+SHA1-Digest: K46b72s0MNCoQrQEvgIzqeDr+ks=
+
+Name: res/drawable-xlarge-mdpi-v4/thumbnail_tv.png
+SHA1-Digest: GLNHkAWal8RUoHFyIJaJgv7T1JY=
+
+Name: res/drawable-xhdpi-v4/btn_rec_d.png
+SHA1-Digest: dKEZ7YrvSZKfv0I4ZLKJrLhHWpw=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_light.png
+SHA1-Digest: +aOF2/CnWEj6ht11DBTP9K82SXY=
+
+Name: res/drawable/progress_bar.xml
+SHA1-Digest: 0g2E5poERZ1CmLf9GF/S3Vcy50I=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fill.png
+SHA1-Digest: wlDuO7DVtVN/4QjXJgc6rol19Js=
+
+Name: res/drawable-hdpi-v4/bg_main.png
+SHA1-Digest: ZfsdJCl1FReHjlLcjM9rZh+oHSw=
+
+Name: res/drawable-xhdpi-v4/btn_caption_s.png
+SHA1-Digest: rAn2wdKN9V8IVzvWDS0yoEMYl7w=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_disabled_holo_dark.png
+SHA1-Digest: RMY073A0IkF7O8ZESuF6th/IKq8=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_03.png
+SHA1-Digest: iI/X0l4Q/kI6Ye6oruB2UlQuG2Y=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_file_pause.png
+SHA1-Digest: n9MHo5kkMN0MaTS5DN7w6Pgd0+M=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_delete_t.png
+SHA1-Digest: atSvgJ6xbYAnjUA9zo/GcxT92tI=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_audio_s.png
+SHA1-Digest: dp9g+LUZWpQYzaCMalIHai52w2o=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_focused_holo_light.p
+ ng
+SHA1-Digest: 8+MUSoQtdDCdSnhItn9je5iItpE=
+
+Name: res/drawable-mdpi-v4/btn_check_off_disabled_focused_holo_dark.pn
+ g
+SHA1-Digest: KTQAfrH34MU5+1wqG6jZGLZptZ4=
+
+Name: res/layout/test.xml
+SHA1-Digest: adu0MqCDTILM0XTgtLaHBehS+Ks=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_rec_02.png
+SHA1-Digest: icwJGbGUihglBCSf7T2NuUJP0SM=
+
+Name: res/drawable-hdpi-v4/launcher_icon_wifi.png
+SHA1-Digest: 3H4KCue+SNgcWWE8ckW7RuT1fI4=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_01.png
+SHA1-Digest: qGAMbzFm52AR6q9uiMmNSO4UrS0=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_10.png
+SHA1-Digest: RvFjZjegxAxvUOv1RyNChXZv1ew=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_04.png
+SHA1-Digest: nemWnvJ/u+kiAHim3lv3EV6crLI=
+
+Name: res/drawable/slider_01.png
+SHA1-Digest: zwuz0VcGppVePj4/bo5hqFLAIro=
+
+Name: res/drawable-xlarge-mdpi-v4/splash_usb_img.png
+SHA1-Digest: FwU/U9eN9gPdcIhd6ykJbtpVBqc=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_wifi_img.png
+SHA1-Digest: /rDPYHQQ6TlGV4JvilcEfwoHlPE=
+
+Name: res/drawable-hdpi-v4/radio_btn_s.png
+SHA1-Digest: lUR33D1YBT35qpASZwd5ZldUe4U=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_multiwindow_on_t.png
+SHA1-Digest: xT5iOpZU8/amdMNGVsJ8sa6JlvI=
+
+Name: res/drawable-hdpi-v4/btn_zoom_off.png
+SHA1-Digest: tyH9wsbVMELDYKOQI7/JUCU5GTo=
+
+Name: res/drawable/play_button.xml
+SHA1-Digest: LMwjSvsw7sx+qWDGcL4Q3dBAn/o=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_disabled_holo_light.png
+SHA1-Digest: uTw8USvsAxDp4XamlqDGiii60z8=
+
+Name: drawable-hdpi/ic_launcher.png
+SHA1-Digest: V6u9Bmgf0E1vI0AqT5TreuTSuuQ=
+
+Name: res/drawable-hdpi-v4/dlg_btn_back_t.png
+SHA1-Digest: ofaZxIzmA3bcTOk6tqIojuvVsKE=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_holo_dark.png
+SHA1-Digest: u3j+LPIo7sMAkT6F0VG7KnBEquI=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_ratio_169.png
+SHA1-Digest: P1F9FVImDEfchJQtgvCWkfHD7xE=
+
+Name: res/layout-sw600dp-v13/component_record.xml
+SHA1-Digest: utvxd6nOREUGXdN4HD2v2CdyinM=
+
+Name: res/drawable/pause_button.xml
+SHA1-Digest: jZj5rRSElyQdxbd+pRuZpGA/CEw=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_rotate_auto.png
+SHA1-Digest: WY79ANnKShflgwZgfHzBK46wC80=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_00.png
+SHA1-Digest: uLSU8GLUpuMWPUx2YJ0ojZzu0Fk=
+
+Name: res/drawable-hdpi-v4/btn_aspect_fit_p.png
+SHA1-Digest: b8Pzy0PC42mvEWNiEQdr746toWQ=
+
+Name: res/drawable-hdpi-v4/battery_tv_04.png
+SHA1-Digest: YPIF4Av9LWnLWDsvPrZLBKONgqQ=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_disabled_focused_holo
+ _dark.png
+SHA1-Digest: 1gtH1p85Mpyw7FAoihJ0TjgDKOM=
+
+Name: res/drawable/icon_pause_t.png
+SHA1-Digest: xoI5BsgcKIuk5LX32t/XZnymqoQ=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_06.png
+SHA1-Digest: GmT5o1mpT1msYOocFNc3Z3eLhCI=
+
+Name: res/drawable-xhdpi-v4/dlg_btn_touch.png
+SHA1-Digest: gbfBAMarBwfy2ectuPkUuerTDPE=
+
+Name: res/drawable-hdpi-v4/btn_radio.png
+SHA1-Digest: Bgum2un30yaCKyj8cBvD5Iz1734=
+
+Name: res/drawable-xhdpi-v4/battery_phone_06.png
+SHA1-Digest: 4LwTfk8YX5a0T7cdxIT+SKYQWm4=
+
+Name: res/drawable-xhdpi-v4/status_signal_0.png
+SHA1-Digest: DSFnqp6bTsq9GwGz22/tetXmVxE=
+
+Name: res/drawable-xhdpi-v4/battery_tv_01.png
+SHA1-Digest: eEI+SDBeo8My72sJO50vhZe/BBo=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_05.png
+SHA1-Digest: ig7ctBiFr4o4yoEFCHIX7f2oXqQ=
+
+Name: res/drawable-hdpi-v4/options_menu_scan.png
+SHA1-Digest: 0DrifkodeRaXdBMOfD8QXIBkt5M=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_ratio_auto.png
+SHA1-Digest: FSlNp4fMDbal/iiaBbBXkqHAZnI=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_signal_tv_04.png
+SHA1-Digest: 3+v4pIxuN87Aba7m+ShLDkw7dbM=
+
+Name: res/drawable-xhdpi-v4/btn_check_on_holo_dark.png
+SHA1-Digest: dhmKpEkAdv4AkZZW1vX8ps4GA6Y=
+
+Name: res/drawable-sw600dp-xhdpi-v13/launcher_icon_brazil_usb.png
+SHA1-Digest: 7bT/OTjuw6Fw3w4c02EXqY1RxHY=
+
+Name: res/drawable-xhdpi-v4/btn_audio_ds.png
+SHA1-Digest: L9nHU2TGPgOso1FMP23B7+p9KV4=
+
+Name: res/raw/dvb_rio_v7_3_1.inp
+SHA1-Digest: uCncN8w3yRfIaMDN5aZCYUGdIKA=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_04.png
+SHA1-Digest: SkIpC6q1Sp4Hiw3+H3TSAMhZsds=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_pressed_holo_dark.pn
+ g
+SHA1-Digest: 9UHx9CGP7lKne0WokrM2RJj6fjA=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_05.png
+SHA1-Digest: qZK9xN9FvktF8SNNWo+evdt6vAU=
+
+Name: res/drawable-mdpi-v4/thumb_ds.png
+SHA1-Digest: AIH1/4g9Dm7R5wXc+3jqYxaru4s=
+
+Name: values/attrs.xml
+SHA1-Digest: ON32d3w+RsLPgvqfsqfWYnUX27Y=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_signal_tv_02.png
+SHA1-Digest: K5jBPFbTc2eAqLECm3kgppkfqSI=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_rec_02.png
+SHA1-Digest: 1s5/3qbgahwxhgB2rKVWemwMV5I=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_focused_holo_light.pn
+ g
+SHA1-Digest: L0YVZ3nBoflw2mSjjKDm9cG1dRM=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_audio_ds.png
+SHA1-Digest: YgfCYhP6bOZiI6xf9vkfLUB59j4=
+
+Name: res/drawable-hdpi-v4/btn_fullscreen.png
+SHA1-Digest: y8rwcLQ3dYQGn0WrkS248H10KcA=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_04.png
+SHA1-Digest: TzOe28CvBfSYUGIr4LSPA0sgI7s=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_signal_tv_04.png
+SHA1-Digest: EUOQzcZmfW6zivi6jrZe8tq3zKU=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_06.png
+SHA1-Digest: 70/RFGg8g8IGZHPTFkh6mzA0cV4=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_08.png
+SHA1-Digest: N6b7GR8h78S3NPcpZdTbyYNqQlY=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_ch_edit.png
+SHA1-Digest: WRCyN+DAyQjIXY4Z7TfwqNH4Sc4=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_signal_tv_00.png
+SHA1-Digest: iZtMcVpMyHBCD2BX02fPuIetwpU=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_delete.png
+SHA1-Digest: di58wL/I6eCctk1DAh73mhbRvRc=
+
+Name: res/layout/listitem_scanresult.xml
+SHA1-Digest: wNd5FMRN57p8kRr0sIbYvQJ12N4=
+
+Name: res/drawable-hdpi-v4/icon_glow_file_not_watched.png
+SHA1-Digest: +QAX65B6c04becjgUMv4BqsCnv0=
+
+Name: res/layout-xlarge-v4/dlg_about.xml
+SHA1-Digest: 6XWCtA3rIzEd0kfJTtwOqVQsDa8=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_multiwindow_on_d.png
+SHA1-Digest: o5rCHPcaMB2n0jE/ITtvNW7wOtg=
+
+Name: res/drawable-xhdpi-v4/btn_epg_d.png
+SHA1-Digest: /O1iV1iR79Wmz+xG57Qp2oF5sJA=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_wifi_logo.png
+SHA1-Digest: efNXSHt8TkKxlPcyc2IlTeEgJ2U=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_08.png
+SHA1-Digest: MEX+3NcWQOy0UZfBAK+KLvfLd6E=
+
+Name: res/drawable-hdpi-v4/icon_change_order_ch.png
+SHA1-Digest: hl5nyG5qDLmzaYu16dwyc9g/xjE=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_05.png
+SHA1-Digest: MfpHhK1+OxNPqK4p9Fua8zMLz9Y=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_holo_light.png
+SHA1-Digest: t1J9uc/65TPOPYOu7GALWFPiwBA=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fit.png
+SHA1-Digest: t5rLDMWjbSjuvO+OZ0n1ChKfWEk=
+
+Name: res/drawable/icon_play_t.png
+SHA1-Digest: P/flKgIrvZe21dLNIGyrw8llIV0=
+
+Name: res/drawable-mdpi-v4/btn_common_t.9.png
+SHA1-Digest: exm4RZGut8tKS2ZPCKOFEtXfVck=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_disabled_holo_dark.pn
+ g
+SHA1-Digest: cdU8L9pE0kSgI/pTLBxNRX5FefA=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_06.png
+SHA1-Digest: vJtarHs2nQk6udaczhpMX91RZPU=
+
+Name: res/drawable-xhdpi-v4/activity_circle_old.png
+SHA1-Digest: VzfewmE0Vzngte+NynVt1mOCiRQ=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_00.png
+SHA1-Digest: 4vNSTZwEBlo0yX6Wx6/ntDL6bs4=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_caption.png
+SHA1-Digest: 0Fdq8sV5iHgr6L6Iv1N14S7IlFY=
+
+Name: res/drawable-sw600dp-hdpi-v13/video_file.png
+SHA1-Digest: oaonZ5wbGM8ktLHtYGoj3ife/N0=
+
+Name: res/drawable-hdpi-v4/battery_phone_02.png
+SHA1-Digest: mqdd1wXdn2msik00u/cZutJewRo=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_02.png
+SHA1-Digest: 2jl+EqMA9LEZFD3Zbh6gTUdzaB4=
+
+Name: res/drawable-hdpi-v4/btn_epg.png
+SHA1-Digest: jg972mgjq4SuqNvpduOMgnL8Pd0=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_ratio_43.png
+SHA1-Digest: fgLwWtWUhozldAzUu1Rr0F9Kxas=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_focused_holo_dark.pn
+ g
+SHA1-Digest: PTi2IYQx+Q+Va02WlCUBwuX770Y=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_rec_02.png
+SHA1-Digest: mkz8x2SzMRgtb2hHPCze1MOQAFs=
+
+Name: res/drawable-xhdpi-v4/splash_light.png
+SHA1-Digest: QSeLDKZ6ERjUl8zQnW1v6D0FYJk=
+
+Name: res/drawable-xhdpi-v4/battery_tv_04.png
+SHA1-Digest: 869B8m6urERrQx18VKS0LrbE8+k=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_rotate_landscape.png
+SHA1-Digest: xxDLhVl2RDBo0nkwxdxolNv89TY=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_focused_holo_dark.png
+SHA1-Digest: HQ9Nc5V5WYNJPTSREH7h1eSdNu8=
+
+Name: res/drawable-xhdpi-v4/btn_aspect_fill_d.png
+SHA1-Digest: wWMR+TtIfrilz/F/vK33esIpcpM=
+
+Name: res/drawable-hdpi-v4/dlg_btn.9.png
+SHA1-Digest: OQ+oXSyeIrrUUrp8ohm/2DgkTDE=
+
+Name: res/drawable/back_button.xml
+SHA1-Digest: Zr7oySeAbPsZRt+YPkgUBChvVaA=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_aspect_fill.png
+SHA1-Digest: T1n/95C36U0K4n5HKebnbYNUlOs=
+
+Name: res/drawable/icon_stop_t.png
+SHA1-Digest: A+0IGrqqFGpwWNkk864f5jgsuTM=
+
+Name: res/drawable-xlarge-mdpi-v4/splash_usb_logo.png
+SHA1-Digest: wcUaWwdJJ0KDTUfrJ2rvxtoAAmQ=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_disabled_focused_holo_
+ light.png
+SHA1-Digest: 2x7A1WF7I4IoWNWrtuIIArMuwrw=
+
+Name: res/drawable-hdpi-v4/btn_epg_d.png
+SHA1-Digest: 6URKNvxwSdJ/Yz4nb2O4H4H9qEA=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_ratio_43.png
+SHA1-Digest: 1yMFXhxPiUgRNPqCQQ4VsXHa1uY=
+
+Name: res/drawable-xhdpi-v4/battery_tv_02.png
+SHA1-Digest: mnjoW/bzC3A1rpb271m4m98QKbc=
+
+Name: res/drawable-hdpi-v4/dlg_btn_line.png
+SHA1-Digest: rn7fhELkSrTP2GCd2LFgjYPfBgs=
+
+Name: res/layout/fragment_auto_channel_scan.xml
+SHA1-Digest: sVyLE3m6I9S7MIhzFAxgU7egTx0=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_aspect_fill.png
+SHA1-Digest: 4SC5La24TnoBzeuqxXQeShAmXfU=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_file_pause.png
+SHA1-Digest: m0bBVvJnI46InEs1uUyr99Eg2YM=
+
+Name: res/drawable-hdpi-v4/status_signal_0.png
+SHA1-Digest: 03cudSRumEELAWHSvCPnBimvS6I=
+
+Name: res/drawable-sw600dp-mdpi-v13/thumbnail_frame.png
+SHA1-Digest: cn2x5x+BvXBKYCH5A2xE5OTb5yI=
+
+Name: res/drawable-hdpi-v4/btn_stop.png
+SHA1-Digest: koiIDHzBj8AeuMeFo0e2qp+MUT0=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_file_play.png
+SHA1-Digest: Dz3uB31lKIw6/LSsFuA4qpWRXsI=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_04.png
+SHA1-Digest: 6C+5tCzu0xrnVEFwPz6SmFHLSlw=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_rec_02.png
+SHA1-Digest: CrRnfxDHsTBlmIrUx1cf2ewzqsg=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_holo_light.png
+SHA1-Digest: B4wuoQoUy67AUGZ9Gasti6XE6ss=
+
+Name: layout/fragment_tabbar.xml
+SHA1-Digest: 01szmhXANBHGVFWcp5igwlPkApI=
+
+Name: res/drawable-mdpi-v4/battery_tv_10.png
+SHA1-Digest: O3WdPiylUBKO/efAtjLWEK8EEvE=
+
+Name: res/drawable-mdpi-v4/radio_btn.png
+SHA1-Digest: yRCUROKr57yFiCRV2leV/EBBbDU=
+
+Name: lib/armeabi-v7a/libmgone_boot.so
+SHA1-Digest: 0SgpPTjCqlqdGkyvYWg9r8ruxJk=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_caption_ds.png
+SHA1-Digest: 9qCq6IZeyh2AURImZKJzfqUVGk8=
+
+Name: res/drawable-xhdpi-v4/icon_file_play.png
+SHA1-Digest: OixDU1UUZIiGPwPvqUoUyALEzMU=
+
+Name: res/drawable-xhdpi-v4/icon_file_not_watched.png
+SHA1-Digest: QT4tkRTvJpspPVadPHRFiOn/UCY=
+
+Name: res/drawable-mdpi-v4/radio_btn_s.png
+SHA1-Digest: 3pTmmCPBeGgxjiIsInrntFczVAI=
+
+Name: res/drawable-hdpi-v4/btn_caption_s.png
+SHA1-Digest: 3G+z3oHfedltqMJcR8Fk+/D559c=
+
+Name: res/drawable-xlarge-xhdpi-v4/activity_circle.png
+SHA1-Digest: RYwyljV2GehPy5WLtcvxFFCR2oc=
+
+Name: res/drawable-xhdpi-v4/splash_wifi_img.png
+SHA1-Digest: 7t0ZRHH4IwG9XxgipDwQ5NYOMpQ=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_signal_tv_02.png
+SHA1-Digest: EXF62argLJpolpOe2LDwweK5AoU=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_rotate_portrait.png
+SHA1-Digest: Ww/smIU67k5cuF+KwITLibtUfs0=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_01.png
+SHA1-Digest: yQ79ZniYmyvV2FM9MCOQv8+ETHE=
+
+Name: res/layout/fragment_file_epg_description.xml
+SHA1-Digest: 6X0BTb3GC8DbyEufsB4FgbrApOM=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_holo_light.png
+SHA1-Digest: 2DsGSIy0NWHNod/YkdQquA6igxI=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_file_watching.png
+SHA1-Digest: 6Jkcjkb5tiGy/0m8OuC105piwXM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_01.png
+SHA1-Digest: Wt9N7TMrE5vKqKFdymw9N8fF6Ao=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_disabled_holo_light.png
+SHA1-Digest: TwG0CLtNEF2p/kmXL9KbM8nq7IQ=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_10.png
+SHA1-Digest: ZBpFEafCbSlur3QECr+uBugb5Dg=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_10.png
+SHA1-Digest: gSsX9WEVWH0U8S8UkBeO0ukwkz4=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_holo_dark.png
+SHA1-Digest: C2xpZZYRxCqL70YUXu0hFmNCQSg=
+
+Name: res/drawable-xhdpi-v4/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: lCrs/XGPYUSk3aRPgzPg8JuF4fY=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_signal_tv_01.png
+SHA1-Digest: nkVfe/AnwJhJrQdtadHLKS1Kcfk=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_holo_dark.png
+SHA1-Digest: KJiL3z1aYylTXCdoyxPoxi5d6h0=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_zoom_on.png
+SHA1-Digest: E2+8P8ZDutYhM3Vd8t7wfSFiwwA=
+
+Name: res/layout/cell_overlay_channel_name.xml
+SHA1-Digest: rxuhbMkBCQwtMFtxhaa78fYhuB4=
+
+Name: res/drawable-xhdpi-v4/battery_tv_08.png
+SHA1-Digest: z+lTEN2H4RM6x+xmTgV5/J5rqHU=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_10.png
+SHA1-Digest: GL0b5NjzcrAjvSxBlu3hXq4FTdo=
+
+Name: res/drawable-xhdpi-v4/btn_back.png
+SHA1-Digest: CAHxWXr5WuXHOq2dWjcU4qxt2uk=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_rec_02.png
+SHA1-Digest: wHQGe2kKBofv59TjwXFPA8xKmZ4=
+
+Name: res/anim/push_top_in.xml
+SHA1-Digest: 9yDy7u1901YeVgRR5qgAlFgGmVs=
+
+Name: res/drawable-sw600dp-mdpi-v13/video_radio.png
+SHA1-Digest: axhb+ZuzrfqZgK/foqbK51467IM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_disabled_holo_dark.
+ png
+SHA1-Digest: /aL64tpKOIc5rhOtX7HGPadFiUo=
+
+Name: res/drawable-hdpi-v4/splash_usb_img.png
+SHA1-Digest: QzMs8n6gbZDDaLucXvKX9/3B24Y=
+
+Name: res/drawable-xhdpi-v4/date_line.png
+SHA1-Digest: Ux8UwI0xDhVnJAoMkUsCNLgDz8g=
+
+Name: res/drawable-xhdpi-v4/icon_volume_mute_t.png
+SHA1-Digest: 4a+CffNHwKQ/iOjvszzXdzuC2N8=
+
+Name: res/drawable-xlarge-v4/btn_radio_holo_light.xml
+SHA1-Digest: xG7bcDsrsOLqHQWB+MVGNfJ9X8k=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_02.png
+SHA1-Digest: 2zdJcr4eGiYS0blBEFaAxofBY4g=
+
+Name: res/drawable-mdpi-v4/textfield_disabled_focused_holo_dark.9.png
+SHA1-Digest: UOODgTS1wVR06vg2a+0JEklip+0=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_multiwindow_on.png
+SHA1-Digest: rLlI50Qz+EEnvQal7iOfwI24AKA=
+
+Name: res/drawable-hdpi-v4/status_bg.png
+SHA1-Digest: Mpd/V0e/5/sRAWQbrN2zKgPY+yE=
+
+Name: res/drawable-hdpi-v4/btn_rec_d.png
+SHA1-Digest: zLcG9ailF7Jujw43vtyqd2eruX8=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_multiwindow_on_t.png
+SHA1-Digest: 28tRhAY3AAjc7YqC3c5hFJsOwu8=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_pressed_holo_light.png
+SHA1-Digest: 8e8gY6LzbbTx14Ak2j2m1TFoVP8=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_00.png
+SHA1-Digest: 1xKI2UkAlpjpVdJTr15gpThj5nU=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_09.png
+SHA1-Digest: 2ajbETEZU5QixT7VESTrrz9oeyA=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_06.png
+SHA1-Digest: 2Tc1UWGR46Cvevzf3BGLDuJJnUg=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_signal_tv_03.png
+SHA1-Digest: QrS4a53VnLXnIsc9FxA5XS2OsNU=
+
+Name: res/menu-sw600dp-v13/size_mode_menu.xml
+SHA1-Digest: vGEAOniV+ysIXJ4D3ZZtlavtThg=
+
+Name: res/drawable-xhdpi-v4/bg_line.png
+SHA1-Digest: wCWSOC3Yo6ND2J69dkVQ3jyJrkg=
+
+Name: res/drawable-mdpi-v4/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: cmpgzCLMwazQWAr3Z3aO/aSnqK8=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_ch_edit.png
+SHA1-Digest: e8LhPwLNCUD+YmUn5EGqSeXm3wE=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_09.png
+SHA1-Digest: 1imt3AcvS0crzZKC8FKR3gTr+0o=
+
+Name: res/layout/component_record.xml
+SHA1-Digest: mLkVoRz5mwMWcCX8CSsjMQVXcJ4=
+
+Name: res/drawable-sw600dp-xhdpi-v13/thumbnail_tv.png
+SHA1-Digest: EzV2K/O2bLpegfhbOAuqm+Euh/4=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_pressed_holo_dark.png
+SHA1-Digest: B94stNuteNKCHzfOOdiIsOeARt4=
+
+Name: res/drawable-ldpi-v4/icon_volume_on_t.png
+SHA1-Digest: ILvH7xOaiBod3dNlm69lFrJeIag=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_delete.png
+SHA1-Digest: 5mUjrixprPhDqNwiZ4Gmgc65BoU=
+
+Name: res/drawable/seekbar_thumb_button.xml
+SHA1-Digest: T4jSIC9XvkFppHRBw35AGJvqcDk=
+
+Name: res/drawable-xlarge-xhdpi-v4/video_radio.png
+SHA1-Digest: 7VfJ38xYAUHdRX0k66xj6gtRTkw=
+
+Name: res/drawable-xhdpi-v4/splash_usb_logo_brazil.png
+SHA1-Digest: DcPfZm0JFGULoBSKK5dt25X/RD8=
+
+Name: res/drawable-hdpi-v4/btn_check_on_disabled_focused_holo_dark.png
+SHA1-Digest: +8el86faK3ZNypUYK7htEAzfF+U=
+
+Name: res/drawable-hdpi-v4/icon_top_t.png
+SHA1-Digest: sSuyhR14aWIuOreydJLO9+ejnsI=
+
+Name: res/drawable-mdpi-v4/splash_usb_img.png
+SHA1-Digest: ulqZdYIzCXB4UNz+xfK3yNhDcbE=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_rotate_portrait.png
+SHA1-Digest: CAzYNDz8a74nEP48hyVdBRrL10c=
+
+Name: res/drawable-hdpi-v4/btn_tv_p.png
+SHA1-Digest: MmXstc0UpePJFMAO9qO+lbqOPKk=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_pressed_holo_light.p
+ ng
+SHA1-Digest: 6224BGoyak5x+bWgd89QCafNzrU=
+
+Name: res/drawable-xhdpi-v4/btn_aspect_fill_p.png
+SHA1-Digest: ETZ15grbdbbRsaP3K+PogAYnDfQ=
+
+Name: res/layout/activity_channel_scan.xml
+SHA1-Digest: kxR1bPMtnMYLepGxDoLwqfNtuas=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_ch_edit_ds.png
+SHA1-Digest: cUxJiZ0y2TqBqzmQa2vdlygSOEs=
+
+Name: res/drawable-hdpi-v4/splash_light.png
+SHA1-Digest: Jj9lP9nm3H+ZtrTlOPLxBa6P8M8=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_06.png
+SHA1-Digest: 05a0tWJ403nxwSCmkkvjcWMWdWc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_audio_s.png
+SHA1-Digest: 2VAxDAxmwc3jGJwIMiEfyKFaeqs=
+
+Name: res/drawable-mdpi-v4/icon_subtitle.png
+SHA1-Digest: q/jLFHRLDaXBLHRmPOuCv/h/Hiw=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_01.png
+SHA1-Digest: 2otIgI1g2tweV6QrWQ6HaWfxRLg=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_volume_on_ab.png
+SHA1-Digest: YPqpoCaTNeEPo3msgetrK5FU6zs=
+
+Name: res/drawable-xhdpi-v4/radio_btn_d.png
+SHA1-Digest: N4igpGgRUNYS2rZ6+ftXZGFTnKU=
+
+Name: res/drawable-sw600dp-mdpi-v13/splash_usb_img.png
+SHA1-Digest: nT3F+HOqC5DPKEbItqPA3vvvgOk=
+
+Name: res/drawable-hdpi-v4/btn_audio_ds.png
+SHA1-Digest: ELUpfawXZCiTVtronjX5QJUeeyk=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_disabled_focused_holo_
+ dark.png
+SHA1-Digest: TGDXFWMVyv6LtS+mDc1tHNmk3+I=
+
+Name: res/drawable-xlarge-v4/btn_radio_holo_dark.xml
+SHA1-Digest: m0lmdoy6Zo2JsAPikt1x8jrPpo0=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_ch_edit.png
+SHA1-Digest: 9FV4ORxdnxgPdxa4jF9UnDx5RqI=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_caption_s.png
+SHA1-Digest: /UtsMc0sZ8vC3QONygb9jedX1hM=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_focused_holo_light.png
+SHA1-Digest: UZa/Nbog/V0f9y4K9bk7r5thjYI=
+
+Name: res/layout-sw600dp-v13/activity_root_fragment.xml
+SHA1-Digest: hwyaSIb9Dcn4lDFmDB+mXA1GoOU=
+
+Name: res/drawable-hdpi-v4/icon_volume_mute_t.png
+SHA1-Digest: 2gqRlwUBOlg7Xy2OtTPdwl/9ykk=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_disabled_focused_holo
+ _light.png
+SHA1-Digest: Eir91EhH8ZkZCHe6hxBGcKqox5M=
+
+Name: res/layout/dlg_alert.xml
+SHA1-Digest: 0XVYtgHW/pp6RHLsEUyeUiOE/N8=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_holo_dark.png
+SHA1-Digest: IkLxfj6xS6e6x+sEzQmYRkumXhE=
+
+Name: res/layout/fragment_about.xml
+SHA1-Digest: K8Lcxo3EvYa0hZeOwWI8otjZoTc=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_03.png
+SHA1-Digest: eD4LrWA9zItjUbyfeoVaeqMfHlM=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_08.png
+SHA1-Digest: Sn6mYhF4zsZcEqEZHMeDYCLBGGw=
+
+Name: res/drawable-hdpi-v4/btn_caption_t.png
+SHA1-Digest: /e1iKvUD1/h7mJwoTjriAD1DnRg=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_signal_tv_02.png
+SHA1-Digest: nx6CHkR5w6wQSdYHeB0/txa8Rjc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_ratio_43.png
+SHA1-Digest: 1Iz9a093/0CdgZ6Deu52a8F4S54=
+
+Name: res/menu-sw600dp-v13/overflow_menu.xml
+SHA1-Digest: r6H7t4nKKuaLMcGQkCCraO1/ww4=
+
+Name: res/drawable-mdpi-v4/thumb_t.png
+SHA1-Digest: j9uYFu1LL2JQayJxRiT9l5XbOcc=
+
+Name: res/drawable-mdpi-v4/splash_wifi_img.png
+SHA1-Digest: g/gYGQy8YB0ptwJrTNaWzzAWmLs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_focused_holo_light.p
+ ng
+SHA1-Digest: No6D9HbnLnCGRDtFF3tJLXx9nwc=
+
+Name: res/drawable-xhdpi-v4/textfield_disabled_focused_holo_dark.9.png
+SHA1-Digest: OT9iveFXz+fMPslqRjn4Aj3ycpQ=
+
+Name: res/drawable-xhdpi-v4/video_tv.png
+SHA1-Digest: o+Ug0WnweirmUy0Td3uufyTZLOo=
+
+Name: res/drawable-hdpi-v4/icon_file_watching.png
+SHA1-Digest: oC+/ecUvlQ2qN3i2I9gN4z/l+9w=
+
+Name: res/drawable-xhdpi-v4/video_radio.png
+SHA1-Digest: ZtBTKwh98i75oKktAekxQLzMwL4=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_pressed_holo_dark.pn
+ g
+SHA1-Digest: 0+D2lNxD/W8nuXx411mR4u26Uac=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_holo_light.png
+SHA1-Digest: k/w/2qy85gMam0W8vt0Fv6Zbmz0=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_delete_t.png
+SHA1-Digest: ZuWZesx4CAu09CwI6SPmil8byNw=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_focused_holo_dark.png
+SHA1-Digest: GKWDHy+WzV90QtYubnEl+HEfVxs=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_disabled_focused_holo_d
+ ark.png
+SHA1-Digest: JZorRgSyP/HR/RqdZEpqtrHOAhM=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_subtitle.png
+SHA1-Digest: tdSWPnc2QdD3pjQR3c1WJdgiKV8=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_00.png
+SHA1-Digest: GUwdr1l5IYMMe9tnpfzhxEFlntA=
+
+Name: res/drawable-hdpi-v4/battery_tv_06.png
+SHA1-Digest: w2PMdFdlN0u95nnNWinN8kGJd5s=
+
+Name: res/drawable-mdpi-v4/btn_show_t.png
+SHA1-Digest: dMtOBM4o5vXkiK50fW0Nn9gMU4Y=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_focused_holo_light.png
+SHA1-Digest: tfB5uFWpeGoL0GtdnF3Lipm4EEs=
+
+Name: res/drawable-mdpi-v4/btn_fullscreen_ds.png
+SHA1-Digest: c3rT/Ev4SNv6hZuKPMEeszWYPis=
+
+Name: res/layout/activity_prepare_wifi.xml
+SHA1-Digest: 9rWTk877hk1xX4h1Dgm91Zvyk1M=
+
+Name: res/layout-xlarge-v4/activity_prepare_wifi.xml
+SHA1-Digest: /aYhh3Rsx31p7AOGmwQa2CucEns=
+
+Name: res/drawable-hdpi-v4/icon_hd.png
+SHA1-Digest: 6cHHnE/MMueUW8eptwF2RkaK1Wc=
+
+Name: res/drawable-hdpi-v4/btn_radio_p.png
+SHA1-Digest: i0pG/0nj/MDhcssN7n8oZbYmKIM=
+
+Name: res/drawable-xhdpi-v4/signal_2.png
+SHA1-Digest: KCDDczh6mzZ0/mJtKnK6CtX34ec=
+
+Name: res/drawable/icon_play_selector.xml
+SHA1-Digest: JhaREFetHOht+abpxPewgRYR/z8=
+
+Name: res/drawable-xhdpi-v4/dvb_t2_150x42.png
+SHA1-Digest: qf72A6fYdehuNT4+OFCwSRqNImk=
+
+Name: res/drawable-hdpi-v4/battery_phone_10.png
+SHA1-Digest: Tq6vG9IniafVy1G8NQ1Njo2JH9U=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_disabled_holo_dark.p
+ ng
+SHA1-Digest: bCzz+3lb/qY9T9iyrKGBv8XZ5ro=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_06.png
+SHA1-Digest: A/j0mKDtxhs4FCeSODGBU006Rt4=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_pressed_holo_light.png
+SHA1-Digest: BsBiSeQZUdozKeYNposPLFNZros=
+
+Name: res/drawable/channel_listview_cell_background.xml
+SHA1-Digest: XXJewB83fVabucpyjg3DdZEVcxY=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fill_p.png
+SHA1-Digest: dCO7OImyzLNPVt2i79mjBBdzV3M=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_wifi_logo_brazil.png
+SHA1-Digest: UZlqq2KGiFUtOdoAciYjiV48Unk=
+
+Name: res/drawable-mdpi-v4/btn_back.png
+SHA1-Digest: CL/HrhPgirprQL5pHNHbGxintZU=
+
+Name: res/drawable-mdpi-v4/battery_phone_10.png
+SHA1-Digest: ESjLn7Y6izOeqckgb1sz7FDaI5Q=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_10.png
+SHA1-Digest: aVBfrIaLfZDcs+LTBin1XCvyTrs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_disabled_focused_ho
+ lo_dark.png
+SHA1-Digest: TCY3U4iOvv6Xj5/hC6rwWVsppAA=
+
+Name: res/drawable/btn_check_holo_dark.xml
+SHA1-Digest: 9CGdtQcEd8nAY1Hp9QLUjTf4/KI=
+
+Name: res/drawable-xhdpi-v4/btn_return_from_fullscreen.png
+SHA1-Digest: xVIQXp1rtKohl+LQ8BmFGpR7ydc=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_08.png
+SHA1-Digest: dHFMXRXFYzc8GS93bQVKrhycC6c=
+
+Name: res/drawable-xhdpi-v4/dvb_t2_300x84.png
+SHA1-Digest: p/tB+slgPH4Kcom+U1HfCMZwyFA=
+
+Name: res/drawable-mdpi-v4/thumbnail_tv.png
+SHA1-Digest: K9PVYWoJRUce2W34a43AeYW9xXk=
+
+Name: res/layout-sw600dp-v13/activity_prepare_wifi_brazil.xml
+SHA1-Digest: 0foqVQbdV9L04W8SUJKYaiaY4Cc=
+
+Name: res/drawable-xlarge-mdpi-v4/thumbnail_frame.png
+SHA1-Digest: ZZpdlf+X5GJ5w8lbXJ1GXB8t/NA=
+
+Name: res/drawable-mdpi-v4/btn_return_from_fullscreen_t.png
+SHA1-Digest: Yycl1jk9J3VYYhdcRy33i52ANOc=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_03.png
+SHA1-Digest: VBoBZi2X9dTQGEjDK9LLbkzMH1s=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_holo_dark.png
+SHA1-Digest: hMIoSHCd9C02uL0XZ+UIsxHq0xQ=
+
+Name: res/drawable/small_screen_button.xml
+SHA1-Digest: QC2jAuXXklBzyi4EDGiZ8rQ93FU=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_03.png
+SHA1-Digest: p7T8BjkelLLPAUlh7/Skfk2IBds=
+
+Name: res/drawable-mdpi-v4/battery_tv_00.png
+SHA1-Digest: +NTOdvTzkzpFfZSogrB+jFYtwFA=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_aspect_fit_ds.png
+SHA1-Digest: jgKbyuFxMdaE9kZg2dmC9ew3I8Y=
+
+Name: res/xml/device_filter.xml
+SHA1-Digest: SdgE0OK3Tp3FGnqUYRBprjlxalQ=
+
+Name: res/drawable-hdpi-v4/thumbnail_frame.png
+SHA1-Digest: 05YJ8DwA8qvCvEIDE+oP6r0pEBs=
+
+Name: res/drawable-hdpi-v4/textfield_default_holo_dark.9.png
+SHA1-Digest: jc4f7rORFlQiGF6ecWrtprmvkY4=
+
+Name: res/menu-xlarge-v4/channel_edit_menu.xml
+SHA1-Digest: kHTvm4AHUBWKjmSA0BjCtNTa5WM=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_multiwindow_on_t.png
+SHA1-Digest: qdhKbRTKs/MapRtiIYFLNtZxzrE=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_signal_tv_05.png
+SHA1-Digest: LKf4FxbnJ2A4JnSLGgoMrcnT5AE=
+
+Name: res/drawable-xhdpi-v4/icon.png
+SHA1-Digest: kJ4TyNw4KisPo0CR22fqAVViB1w=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_wifi_img.png
+SHA1-Digest: BaocXRolI3EON6ihMxHuepe1WFw=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_pressed_holo_light.png
+SHA1-Digest: j3bWNLLn01g8k0uFPnH6TLcR0aw=
+
+Name: res/drawable-hdpi-v4/video_light.png
+SHA1-Digest: f1iYwfJW7KRwLv1SCCyzlsYgR3w=
+
+Name: res/layout/fragment_tabbar.xml
+SHA1-Digest: 9kO4d+km36E2hqrvRliQ/+c/WNc=
+
+Name: res/drawable/favorite_off_button.xml
+SHA1-Digest: ZbGFcDiKlbnYwu2nIcR99TzJHJ8=
+
+Name: res/drawable-mdpi-v4/icon_volume_mute_t.png
+SHA1-Digest: y4DK0GV7tWFmxdNXvGXspl5aMFw=
+
+Name: res/drawable-mdpi-v4/signal_1.png
+SHA1-Digest: o4DJY0xDyoH9oNmNI7S4z580JR4=
+
+Name: res/drawable-hdpi-v4/video_file.png
+SHA1-Digest: i/ELP41t6RqH+bvuSPzLRXG3tcc=
+
+Name: res/layout/fragment_default_list.xml
+SHA1-Digest: mAKOZfE/ORqYj17ckH9B72CtYkg=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_08.png
+SHA1-Digest: 0VN28IA89pw0PVMMJ3WPuKo26U4=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_rotate_portrait.png
+SHA1-Digest: A7TyuKgNk0yeyNf643qQ/I9ShGs=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_09.png
+SHA1-Digest: uNPjoLdG+ktMkwoj/VgLVMdpX5Q=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_holo_light.png
+SHA1-Digest: XophIaTKZPfptfvSUNDZbS4this=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_caption.png
+SHA1-Digest: tsmtsrViHXQKhS8U+8+2Dq/xr9A=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_03.png
+SHA1-Digest: dTBISlI7916XUZ+x75TUua23VaU=
+
+Name: res/drawable-xhdpi-v4/btn_pause.png
+SHA1-Digest: /FfyE9pO3EOPzIU6bN2IKREUmDg=
+
+Name: res/color/text.xml
+SHA1-Digest: c39h1rgi+6mHR9HJeSt0/zVhQV8=
+
+Name: res/anim/push_right_in.xml
+SHA1-Digest: 1ZB/X8UvNJGKK8bXDNHPZQYTGks=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_holo_dark.png
+SHA1-Digest: r3A1yRKWHWORA1MIx3jP/66UOGA=
+
+Name: res/drawable-mdpi-v4/btn_hide.png
+SHA1-Digest: tsdXeeZ2zQS841zTCZLdskOgniE=
+
+Name: res/drawable-xhdpi-v4/battery_phone_08.png
+SHA1-Digest: mIZvpNoeIKh/5+OyiB9tVx6MOPg=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_wifi_logo.png
+SHA1-Digest: rYTpvrKF4WTMaW0Raif7NbTXj2k=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_04.png
+SHA1-Digest: 6Jp01ndt+b5/tFxuE7hsFnx+Y4I=
+
+Name: res/drawable-xlarge-mdpi-v4/activity_circle.png
+SHA1-Digest: cp2EsUKeo0uhu42Zt85YOh2gJnA=
+
+Name: res/drawable-hdpi-v4/battery_phone_04.png
+SHA1-Digest: V3C0dLTaF+rg45B/ejwQC5KZTYc=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_signal_tv_05.png
+SHA1-Digest: ocjoqPp4dPUxFh0uA+z0sgluv8E=
+
+Name: res/drawable-xhdpi-v4/icon_file_watched.png
+SHA1-Digest: cq5/7DV8YbmMpwq9Citb/LaWuE8=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_pressed_holo_light.png
+SHA1-Digest: Wsqag1WfkLQ3bOg4AM3ePlWzypM=
+
+Name: res/drawable-xlarge-hdpi-v4/thumbnail_tv.png
+SHA1-Digest: UwUzXFDyOoF2xmFO/ISsWNpd24M=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_09.png
+SHA1-Digest: 4FdTETMM+S2zX4HkV2nP3Rd48aQ=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_focused_holo_dark.p
+ ng
+SHA1-Digest: pq8tUWB1/fnsDTGAXvLafg69o4o=
+
+Name: res/drawable-xhdpi-v4/btn_check_on_focused_holo_dark.png
+SHA1-Digest: sKOfGnvaJNioszSrZcD2EaMIBBg=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_disabled_focused_hol
+ o_light.png
+SHA1-Digest: zh2P1vTGJp1nayxSGAMuwW2MSE8=
+
+Name: res/drawable-mdpi-v4/btn_tv.png
+SHA1-Digest: QHSFv75QA8zmqCKBlaNc28Djslo=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_holo_dark.png
+SHA1-Digest: uaZHJoqv1jP/3DCh8h+zpzVB418=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_holo_dark.png
+SHA1-Digest: RHJbtFBByd/zi1dgMFHx9Z1SMFE=
+
+Name: res/drawable-xlarge-v4/delete_button.xml
+SHA1-Digest: h2gVTgXQfloAKAgfCaPL6HHIh90=
+
+Name: res/drawable-mdpi-v4/textfield_activated_holo_dark.9.png
+SHA1-Digest: XIeVdhaFv+P7i5ssN7iQas6T6B4=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_cc.png
+SHA1-Digest: OOpm4gnSire0rUOdmEHOsgAjJkA=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_ch_edit.png
+SHA1-Digest: lbM7GgJFbwm1JLS6I1X7G9Drubc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/launcher_icon_usb.png
+SHA1-Digest: QjpkQ5HlHrligooGH4q1mJ9jcFQ=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_file_watching.png
+SHA1-Digest: W5Y+BHw9/LxMb5F97cQbEqsofBc=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_audio_ds.png
+SHA1-Digest: Vg4aRtcxR8KH7SqSIGi3gcASlr8=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_signal_tv_04.png
+SHA1-Digest: FM/rt/8MzDbIhdJtekoJrwfhekw=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_pressed_holo_dark.png
+SHA1-Digest: zNycY/jA5RTZPzY9VU9sb71N3ng=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_focused_holo_dark.png
+SHA1-Digest: whVCpRWJzpgRIbXFHdPFKu17/Ug=
+
+Name: res/layout/view_file_list_footer.xml
+SHA1-Digest: qVfjGJJUjJsI+Le6bWVpRA5nM9Y=
+
+Name: res/drawable-hdpi-v4/battery_phone_09.png
+SHA1-Digest: 1SUJd1FvF6YU5vpvTFjbP3LUJ/o=
+
+Name: res/drawable-sw600dp-hdpi-v13/thumbnail_frame.png
+SHA1-Digest: BmcGX+Fhw2vtzuYwXGZryOSAP0E=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_aspect_fill_ds.png
+SHA1-Digest: Fx+L1kxOhbMyB4l94Q58g3D6DGU=
+
+Name: res/drawable-mdpi-v4/battery_tv_08.png
+SHA1-Digest: yFoAh2I5UuWKnLFTpJGiL+eT07U=
+
+Name: res/drawable-mdpi-v4/options_menu_settings.png
+SHA1-Digest: hXN32EOKgb89mFIFnDqNXFqWU5s=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_signal_tv_01.png
+SHA1-Digest: hX0GBmDx9gVRk8MTMXGTDOt0r1o=
+
+Name: res/drawable/edit_text_holo_dark.xml
+SHA1-Digest: aI9ES3YyRuAqLrnlErZ112vm3F8=
+
+Name: res/drawable-xhdpi-v4/battery_tv_00.png
+SHA1-Digest: vQVv8pLXpeWUt9GOnOOg88azcRo=
+
+Name: res/drawable-mdpi-v4/btn_radio_t.png
+SHA1-Digest: m+HkSzQDZuhkl7G8ICmj3RF8q3M=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_audio.png
+SHA1-Digest: RU3b1PmT4r3E9Ury0ZUb0sDhJp8=
+
+Name: res/anim/push_left_in.xml
+SHA1-Digest: aXIoJ+q2s7LqbAfripEj4ySaUug=
+
+Name: res/drawable-mdpi-v4/btn_radio.png
+SHA1-Digest: hnar+saC5cbxRTJoGGsQxnqi8E8=
+
+Name: res/drawable-mdpi-v4/btn_volume_mute.png
+SHA1-Digest: gnavvM2tSCGt28rtaGldVSCqI3Y=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_08.png
+SHA1-Digest: NhYznlNOyq4cKV1KBchku0gEiIA=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_pressed_holo_dark.pn
+ g
+SHA1-Digest: wcJCm0k3bmMpoE0wXuoWi6CalRo=
+
+Name: res/drawable-hdpi-v4/textfield_focused_holo_dark.9.png
+SHA1-Digest: ZgU8WYECEtQ9bcf6IBtY+x3tQsg=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_focused_holo_dark.png
+SHA1-Digest: sJ2a+YV0gMfBAB4Nh2SkLE7ub1Q=
+
+Name: res/drawable-xhdpi-v4/icon_file_pause.png
+SHA1-Digest: CiRO3Yfb8VUf0wW9CG6A+Lex+zM=
+
+Name: res/drawable-xlarge-mdpi-v4/splash_light.png
+SHA1-Digest: 1r8OsACqoPB+wglxOq+P/JhBPnU=
+
+Name: res/drawable-xhdpi-v4/battery_phone_00.png
+SHA1-Digest: jzzhA7GTY+1AbMkypQ44oLjSiwY=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_disabled_focused_hol
+ o_light.png
+SHA1-Digest: SPlPGq/4WsklOe80RUDRUKNVkxc=
+
+Name: res/drawable-mdpi-v4/btn_audio.png
+SHA1-Digest: MOWo7ghuh2cGdpHr6oqssE2VYuk=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_pressed_holo_light.png
+SHA1-Digest: G7WTJ2/D3/tHhfKsftweuXpMAOg=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_on_focused_holo_dark.png
+SHA1-Digest: QcxypRNa2qSrsnyWrYAm+2pEigQ=
+
+Name: res/drawable/full_screen_button.xml
+SHA1-Digest: eItf/j0xz8DYFGgdR9yH2wBxhyk=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_00.png
+SHA1-Digest: 7BBH+iBqK1Zyc+o2yhhzwyIAbUA=
+
+Name: res/drawable-xhdpi-v4/btn_caption.png
+SHA1-Digest: LDxd7MYFRDRyNpVbIJ253QlHhak=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_rotate_landscape.png
+SHA1-Digest: p8gN+jMccLrBjDHaqQBGDQglx94=
+
+Name: res/drawable-hdpi-v4/icon_volume_on_t.png
+SHA1-Digest: megR/GKMgm6UOjkC7d2U7uf48Ys=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_05.png
+SHA1-Digest: Mi2ubtRjBkXfAptx/p+jU1wnuQQ=
+
+Name: res/drawable/overlay_radio_button.xml
+SHA1-Digest: EbN73alooJBJbuG5PXfMoilPXtA=
+
+Name: res/drawable-mdpi-v4/icon_change_order_ch.png
+SHA1-Digest: IaYv2IYyd1/GXbg9msxLY3ooNx8=
+
+Name: res/drawable-hdpi-v4/signal_2.png
+SHA1-Digest: WmhMjg3U5krcnKB3R+sEfVTgHPo=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_rotate_portrait.png
+SHA1-Digest: hap08Oj5Q4gPCAMqZmIB0IeMPGQ=
+
+Name: res/drawable-xhdpi-v4/battery_tv_06.png
+SHA1-Digest: mp8PO3T4olEqXHUNwdkCdR+W1LY=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_holo_light.png
+SHA1-Digest: admGVcVrzhtLdSs9IiGGV2etyPY=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_01.png
+SHA1-Digest: jqs8FMtfmVTxu4Epzoujg4WwVPA=
+
+Name: res/menu-sw600dp-v13/caption_menu.xml
+SHA1-Digest: A2SiCkZ95UdAXxy9vVcEJlD4JR0=
+
+Name: res/drawable-xhdpi-v4/battery_phone_04.png
+SHA1-Digest: qpR01AY6DQf8a9UA/x2uUEmSCNE=
+
+Name: res/drawable-mdpi-v4/icon_file_pause.png
+SHA1-Digest: 8UyXcyglPpespfyBUwfZeg8u3Ws=
+
+Name: res/layout-sw600dp-v13/dlg_about.xml
+SHA1-Digest: JmHR5Rsko32tj3585xh/3s9cX5s=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fit_ds.png
+SHA1-Digest: QHAoaHDfBij0L60tfUdsaRvYT34=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_07.png
+SHA1-Digest: UkgshMBBYDFSnBd23dbifNmDSL8=
+
+Name: res/drawable-hdpi-v4/thumb_t.png
+SHA1-Digest: EGVIPqcBfyid5rZLfIPLtJoPkn8=
+
+Name: res/drawable-hdpi-v4/splash_wifi_logo.png
+SHA1-Digest: Z8imP4XyvP281OX20OELSCdzL1c=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_disabled_focused_holo_d
+ ark.png
+SHA1-Digest: XJYTOTUb0mz79eby+yIJtKK/dOQ=
+
+Name: res/drawable-mdpi-v4/splash_wifi_logo.png
+SHA1-Digest: B4jCFKITOXmWLf4892oUfGNeMzM=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_00.png
+SHA1-Digest: taDCGAF+YaWiY/PN46n9EsiQXFc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_caption_s.png
+SHA1-Digest: azZlwcsq0eAMSsxcIgSYHW2yDgM=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_06.png
+SHA1-Digest: bvprxrTa4ViY+MPbK6fK3LKuVQI=
+
+Name: res/drawable-hdpi-v4/splash_usb_logo.png
+SHA1-Digest: BzXCp2HS44YQDUSAcJeZBBooU54=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_02.png
+SHA1-Digest: TfrvakbCUOFrZjSpIw6ZNH2KjXY=
+
+Name: res/drawable-xhdpi-v4/btn_hide.png
+SHA1-Digest: 16P3B0x31bm0iZQFMcDqfPQfoIc=
+
+Name: res/drawable-xhdpi-v4/battery_tv_09.png
+SHA1-Digest: V1FbpFMBTl9KtkAt3YQ0jHEvEBY=
+
+Name: res/drawable-hdpi-v4/battery_phone_00.png
+SHA1-Digest: JsUe/LPLuiceHGjGdzxCvfuMxJM=
+
+Name: res/drawable/volume_mute_button.xml
+SHA1-Digest: d4E4R8BhtfMJQ0A2sY6KDsM462M=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_aspect_fit_ds.png
+SHA1-Digest: UYnLAE3BSWTOR5Ktq9dcFhAWoiE=
+
+Name: res/drawable-xhdpi-v4/tab_t.png
+SHA1-Digest: plxdhSedMGhQP9zdNBrzXuCTPd0=
+
+Name: AndroidManifest.xml
+SHA1-Digest: n6wJ/tzTQUqxiR89VQsZoFWk9a8=
+
+Name: res/drawable-xhdpi-v4/btn_delete.png
+SHA1-Digest: tMelGIa43fV8MRI+Bl1yILPGHjw=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_disabled_focused_holo_
+ light.png
+SHA1-Digest: /XJG3tqtdpO0OI9PdcsvR8MOUHk=
+
+Name: res/drawable-xhdpi-v4/activity_circle.png
+SHA1-Digest: jCgl5BEHxSwxnjFqnezH9hjd/Ko=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_focused_holo_dark.pn
+ g
+SHA1-Digest: R0J+E2b3nVsL/6B4xdibR8KhbVU=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_ratio_auto.png
+SHA1-Digest: MvKTRLmVUh+6ILFXCZz2LlYntRI=
+
+Name: res/drawable-hdpi-v4/battery_tv_10.png
+SHA1-Digest: ZhzbE/abbNYkWM6FxkXU8xt8fw4=
+
+Name: res/drawable-sw600dp-v13/btn_radio_holo_light.xml
+SHA1-Digest: OJMljs0OpGGM5zMj2L/0nolMrEA=
+
+Name: res/drawable-hdpi-v4/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: Wqz6Onxqnvq7ToZqrrEvssS8JRY=
+
+Name: res/drawable-mdpi-v4/activity_circle.png
+SHA1-Digest: YXHzBf76EWUOma47V/AjH0YOc1k=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_cc.png
+SHA1-Digest: RiRZM7tJG6CURb1evZTUUuah28M=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_aspect_fit.png
+SHA1-Digest: Gg6dEGiqgppyQ0TZuBvM/F/Wp2E=
+
+Name: res/drawable-xhdpi-v4/btn_aspect_fit_p.png
+SHA1-Digest: pAEoTB6N/fSHvXZs0VQ3YlPwjEw=
+
+Name: res/drawable-mdpi-v4/btn_check_off_disabled_holo_dark.png
+SHA1-Digest: GskoPf1lZSMwb+J1w0wUeioMTS4=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_04.png
+SHA1-Digest: U6pc1dHzL0JW1avHh4iywR8L2Ng=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_08.png
+SHA1-Digest: 7hZ3srv69rD7e7MXiZIObY9yJPk=
+
+Name: values/styles.xml
+SHA1-Digest: EjM57cQANcJGQ74gIxbPHdBqFcw=
+
+Name: res/drawable-xhdpi-v4/radio_btn_s_p.png
+SHA1-Digest: jhLfk/tOP5z3rEqWLI/xQg5oGYk=
+
+Name: res/drawable-hdpi-v4/btn_return_from_fullscreen_d.png
+SHA1-Digest: 9EjH2fWZ4kgDLTgAetoy4PENa8g=
+
+Name: res/drawable-hdpi-v4/battery_phone_06.png
+SHA1-Digest: PnX4HQ3Ch3pwXNWLQrn6xGcW18A=
+
+Name: res/drawable-xhdpi-v4/bg_list_t.9.png
+SHA1-Digest: 5kw8e0QBYod/3QnbCwmTSBd2N24=
+
+Name: res/drawable-mdpi-v4/btn_epg_t.png
+SHA1-Digest: jrwr/BcvzNY9/yUL1bZ6xV8Mb+M=
+
+Name: res/drawable-xlarge-xhdpi-v4/thumbnail_tv.png
+SHA1-Digest: 3TfAyrgYuyZp1rKCfLWGwEkxQ6c=
+
+Name: res/drawable/dlg_bg_list.9.png
+SHA1-Digest: VasPcHrUXkJ/CmzTXDfo3hIwBYQ=
+
+Name: classes.dex
+SHA1-Digest: Hbv7s+Hhc8lCENWa8B7CweKBF48=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_holo_dark.png
+SHA1-Digest: S39J/Fv3EyGKlVYOY9Mfk6YmghY=
+
+Name: res/drawable-hdpi-v4/dlg_btn_touch.png
+SHA1-Digest: Jt0jB2Zduai4BbPefQ9PQYwfSyw=
+
+Name: res/drawable-mdpi-v4/btn_return_from_fullscreen_ds.png
+SHA1-Digest: pwTkZB/zRm8JOOsiIkfRjlWuyJg=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_00.png
+SHA1-Digest: S+dX8naDYUYZPcjcqx13pEpTpOo=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_07.png
+SHA1-Digest: bn9iYIpL3q0+4gnwzQsyUrssIME=
+
+Name: res/drawable-mdpi-v4/video_radio.png
+SHA1-Digest: eemZ55vXlZQQMHeU9K7yzbJziFA=
+
+Name: res/drawable-hdpi-v4/splash_gradient.png
+SHA1-Digest: KY+B3eNHm/iUKrRCyeIJ+6gDUto=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_focused_holo_dark.png
+SHA1-Digest: 3RGVZ5RF4S+fm4RGsXET/5NWZ2g=
+
+Name: res/drawable-sw600dp-hdpi-v13/launcher_icon_brazil_usb.png
+SHA1-Digest: 44xYr7YqvCtLB7BTBnHHJxUyFlk=
+
+Name: res/drawable-sw600dp-v13/btn_radio_holo_dark.xml
+SHA1-Digest: Qr5jue/kaA7/4RNZGKMVXEXBffk=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_file_watched.png
+SHA1-Digest: 8NPJa9xCl6sxXfGzafbGiETDJ78=
+
+Name: lib/armeabi-v7a/libbrengine.so
+SHA1-Digest: pNrzvYUZ2iztZiLrZ1jnQw+QbbM=
+
+Name: res/drawable-mdpi-v4/video_tv.png
+SHA1-Digest: 8dmfaZBPliq6WFYYW8CmJ5HBmsI=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_file_edit.png
+SHA1-Digest: RyfJb9vBLqL7nDyhcyGkKPbzHfg=
+
+Name: res/anim/clockwise_rotation.xml
+SHA1-Digest: hbzwMqon5EhWLV3ulXb+0mIQwxo=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_pressed_holo_light.p
+ ng
+SHA1-Digest: eGBrSDbkY8foXajVwenrepFNMoo=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_05.png
+SHA1-Digest: /YAJzpP2qXLmV9YMn+JM36tHUoc=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_01.png
+SHA1-Digest: ajFMWqlu2kqe3lsQpcnXBrQgAho=
+
+Name: res/drawable-hdpi-v4/status_signal_1.png
+SHA1-Digest: cxj4CKFa905g5SJOUJ0saXR6Udo=
+
+Name: res/menu-sw600dp-v13/volume_bar_menu.xml
+SHA1-Digest: rwSrUzXQIIx7fwfnV9zoVMN+WM0=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_disabled_holo_light.p
+ ng
+SHA1-Digest: Fnz8qRDMCSoHGNumFUJi4vKtUG0=
+
+Name: res/drawable-hdpi-v4/dlg_list_line.png
+SHA1-Digest: mU/K6NAeIL24CChQ5eiJ6hNG78Y=
+
+Name: res/drawable-hdpi-v4/btn_caption_off.png
+SHA1-Digest: StWNUnF3D4GU/JjT0cgPpieriNk=
+
+Name: res/drawable-xhdpi-v4/btn_radio_p.png
+SHA1-Digest: mcI5sT5KFT1uNlt0Fd6TM7Ho1Uc=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_file_not_watched.png
+SHA1-Digest: Snphq4l8tYhz+JrUUhQK8Vz4cxQ=
+
+Name: res/layout-xlarge-v4/fragment_iplate.xml
+SHA1-Digest: ygLftnJiVBFJiB1kK86fEZUf9rU=
+
+Name: res/drawable-sw600dp-xhdpi-v13/thumbnail_frame.png
+SHA1-Digest: Tx68ZC+eJzR5WHHaiXepOA8tGrY=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_02.png
+SHA1-Digest: Y8bYwzXY5L5NJ1GBaahk1V8+jxY=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_10.png
+SHA1-Digest: xd58T/wWDVgdv/eLHwMW6EDzJI8=
+
+Name: res/drawable-hdpi-v4/btn_tv.png
+SHA1-Digest: CtB9A8KkLuXUm0uFHd0t7nEFf84=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_rotate_auto.png
+SHA1-Digest: KJ4xAj7rKWTIQWE6kRVfwS91itk=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_03.png
+SHA1-Digest: bJM9gVegZj48q2unPepItYEzqm8=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_pressed_holo_light.png
+SHA1-Digest: SQFs67BD0EzCwZ3EgKXXY5axFs4=
+
+Name: res/drawable/caption_on_button.xml
+SHA1-Digest: kMcX+YmDkKbaorIw8YxtelUe8E0=
+
+Name: res/drawable-xhdpi-v4/btn_aspect_fill.png
+SHA1-Digest: PnVjJZ+o/CI184KvGI35DZecTOk=
+
+Name: res/drawable/icon_play.png
+SHA1-Digest: wn21NIEqmk5xEFgOOLBdQn8RVqU=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_audio_s.png
+SHA1-Digest: TjtukKOOQKV3VSEhiUD3F6tV2sQ=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_00.png
+SHA1-Digest: dPUsNi/XNcyivuifT+DK53TTvXg=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_focused_holo_dark.pn
+ g
+SHA1-Digest: HN55LhxzJxBiHEPFdu7cmUA3kPk=
+
+Name: res/drawable-xhdpi-v4/ic_rec.png
+SHA1-Digest: AjhqB0GPlGTFkIWxSf4dtQ3vAfk=
+
+Name: res/drawable-xhdpi-v4/dlg_top.9.png
+SHA1-Digest: L9WEcGihhw8jmMLaNwBCsUmLz/s=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_focused_holo_light.png
+SHA1-Digest: GIUr4ybBeBe0HJsmk3HaXPENGZc=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_zoom_off.png
+SHA1-Digest: Gc9Wmz1f5yojQjT8tjW3r25wF0c=
+
+Name: res/drawable-hdpi-v4/battery_tv_02.png
+SHA1-Digest: Flezcn8CzVJuma+MbaOkgv0DRQE=
+
+Name: res/drawable-mdpi-v4/splash_light.png
+SHA1-Digest: gW3DLn4n1o9Ej4ndUlpvsmuLsNY=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_03.png
+SHA1-Digest: /DkzLU0tU4PubvMrXb8K3RXz+w0=
+
+Name: res/drawable-xhdpi-v4/btn_caption_t.png
+SHA1-Digest: e2nxtea9TOsdGtwO6YngUEv/h/k=
+
+Name: res/drawable-mdpi-v4/bg_line.png
+SHA1-Digest: IarbcE28piGQWkPBswNeQw/rQqo=
+
+Name: res/drawable-mdpi-v4/btn_delete.png
+SHA1-Digest: CxCqVArWZUuMz+7ABTmBfQkPTy0=
+
+Name: res/drawable-hdpi-v4/splash_line.png
+SHA1-Digest: mHNz7HBkOxvBra8DJtCrCYMSPoY=
+
+Name: res/drawable-hdpi-v4/btn_aspect_fill_d.png
+SHA1-Digest: KxnBbHhWcjBDzzzoxW5NqqiIwHM=
+
+Name: res/drawable-mdpi-v4/icon_volume_mute.png
+SHA1-Digest: iPlbGu8WXDQiZ/rPLhzmopxMt6U=
+
+Name: res/drawable-mdpi-v4/splash_usb_logo.png
+SHA1-Digest: qUqb7vAB+OXMzUmj9Z0dML78WHg=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_02.png
+SHA1-Digest: j0fTLm8zeKSYAo4A+h53yW669vs=
+
+Name: res/drawable-sw600dp-xhdpi-v13/thumbnail_radio.png
+SHA1-Digest: LxFN5kxieQLam3CuWcz/XVtUnig=
+
+Name: res/drawable-hdpi-v4/textfield_activated_holo_dark.9.png
+SHA1-Digest: jQJBl/m3CV1caQ+F1JrLfbuJEUU=
+
+Name: res/drawable-xhdpi-v4/icon_volume_on_t.png
+SHA1-Digest: SEg/nrKjZuuZ35y0AxZ/HuNO8oc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_signal_tv_04.png
+SHA1-Digest: BR9cGor6uyqnxN3g3tqfFflY0QQ=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_10.png
+SHA1-Digest: Mmo+1Am2HammWRdaL8vdIKbCdXY=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_file_not_watched.png
+SHA1-Digest: nn74Haw/onK7QbfqXkDpkULtCP8=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_zoom_on.png
+SHA1-Digest: vKWZN2rExcrWzmeIKzSztfJFSkc=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_holo_light.png
+SHA1-Digest: HlE7gMI+8X4xhJVb/q/3AmpXxUg=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_delete_t.png
+SHA1-Digest: XiE4mZQ2/iDB0ZtE35+1x9o8p9I=
+
+Name: res/layout/cell_channel.xml
+SHA1-Digest: uvUXpQoryqp5X7HragKc5BBl2NM=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_focused_holo_dark.png
+SHA1-Digest: CGJeUD4l5CRdWbXzHSIP+OKud+4=
+
+Name: res/drawable-hdpi-v4/btn_common.9.png
+SHA1-Digest: c6iUpxhv6IrNqAtyd2hPXSkYRBY=
+
+Name: res/layout/cell_epg_program.xml
+SHA1-Digest: Zt9bANNn62nEMwbrTXagXIH3aJQ=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_05.png
+SHA1-Digest: YTH3dlMIk/RETjACWYkvj9ohW/o=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_07.png
+SHA1-Digest: GJA+XReFBUMtl/9vUlLqLkHNXOI=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_pressed_holo_dark.png
+SHA1-Digest: 6LchVGDoJ8dXxxG3qK539Sqt2LY=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_08.png
+SHA1-Digest: iqUTMfLOD3MXMq2/FxoZRL4LCPk=
+
+Name: res/drawable-xhdpi-v4/splash_wifi_logo_brazil.png
+SHA1-Digest: awahUTOr2qkkuel5LTBkliXpg/4=
+
+Name: res/drawable-ldpi-v4/btn_zoom_off.png
+SHA1-Digest: urpsh9O9b6sgqO8VdiMQHWc5wow=
+
+Name: res/drawable-hdpi-v4/btn_audio_s.png
+SHA1-Digest: dsZp+hmssM7Vu8A6uhhc9lSsw8Y=
+
+Name: res/drawable-hdpi-v4/thumbnail_tv.png
+SHA1-Digest: 9L3KaG0c46hfByJ0dlvl6LP8yAg=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_audio_ds.png
+SHA1-Digest: X/5yAQnOhRenkSiEkJn2VbchG4g=
+
+Name: res/drawable-xhdpi-v4/icon_hd.png
+SHA1-Digest: 9MK7j7JeEfcAWXo1iebb9zLsF5M=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_focused_holo_light.p
+ ng
+SHA1-Digest: 0QxpNCt8LdqxD42VMrykDQysQNo=
+
+Name: res/drawable-mdpi-v4/btn_rec.png
+SHA1-Digest: vaR8HnycaI+m6KnqnrK2+/1Rxvk=
+
+Name: res/drawable-xhdpi-v4/btn_caption_ds.png
+SHA1-Digest: cE2v5bf3Nx+NCXTBAieOrZHb6R0=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_10.png
+SHA1-Digest: bm8ic4CYXkTei+j/JMtJ9oiC+C0=
+
+Name: res/drawable/iplate_program_progressbar.xml
+SHA1-Digest: DgRhgE0yJRV8HW39pGpHY5w9csc=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_04.png
+SHA1-Digest: kiRg4LXv1CMRBJfmPY4brcxAvmk=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_focused_holo_light.png
+SHA1-Digest: a88I+rWd7PlJnfUBRWEfsSdSVMw=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_disabled_holo_light.
+ png
+SHA1-Digest: YCvNaP9oXPgpPZRaGPYevFlo3H8=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_holo_light.png
+SHA1-Digest: Q0s1zwdvJnn4y7WhY6sCaAgzMpE=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_multiwindow_on_d.png
+SHA1-Digest: 2lWBILUFopiwFZfMciE2T0/54Vs=
+
+Name: res/drawable-hdpi-v4/btn_top.png
+SHA1-Digest: 04lRkV+FZMPpEE+Y4x07jvW0TGA=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_aspect_fill.png
+SHA1-Digest: Dbnj5tWw8RtLOUCa2yGbW2bFN9E=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_volume_mute.png
+SHA1-Digest: AHZT+H053eJhYduXctMQWMfzQmQ=
+
+Name: res/drawable-mdpi-v4/bg_bar.9.png
+SHA1-Digest: 9+N3hqtToGYItMTkWo37wYk+A50=
+
+Name: res/drawable-xhdpi-v4/battery_tv_03.png
+SHA1-Digest: bs3/2qEV0ioXTCSNAb7BV639hw0=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_caption_s.png
+SHA1-Digest: 6RTe4bD7J/Yf0WBpnFwCxmi5ICU=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_signal_tv_02.png
+SHA1-Digest: ka0yFXWv3/ZhAtzi5veujK0q4FQ=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_focused_holo_dark.png
+SHA1-Digest: iiPvSA7wx4l8su3TrDTlMjBHVfY=
+
+Name: res/drawable-mdpi-v4/battery_phone_07.png
+SHA1-Digest: ONyQcPQGcJm++BfpqQZecz/anSY=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_multiwindow_on_t.png
+SHA1-Digest: Rfm6BNbcYNHtObanQqbD5UojE5I=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_00.png
+SHA1-Digest: fPbHNcrYwduO+bzxREBxdEOz7Wg=
+
+Name: res/drawable-hdpi-v4/radio_btn_d.png
+SHA1-Digest: R436vwwYcVjyiFdCc75/F8rlZ2w=
+
+Name: res/drawable-xhdpi-v4/btn_bar.9.png
+SHA1-Digest: S3A0Z6UlHwG9mhzebuewskngDm0=
+
+Name: res/drawable-mdpi-v4/btn_play.png
+SHA1-Digest: G5752fvYExvfcFznmNjkYuwNRtQ=
+
+Name: res/drawable-xhdpi-v4/status_signal_1.png
+SHA1-Digest: YqjA2SbDIJrK9CDago6WULZETr8=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_holo_dark.png
+SHA1-Digest: CTao29CEv9a5LOMomTqnGv1of7U=
+
+Name: res/drawable-xhdpi-v4/battery_phone_05.png
+SHA1-Digest: pg0Po36XMTclVYuRvNAs43IqwD4=
+
+Name: res/drawable-xhdpi-v4/dlg_middle.9.png
+SHA1-Digest: 7LvgTErHl7ww99gnddoRAGvFNRc=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_disabled_focused_holo
+ _dark.png
+SHA1-Digest: 9gBPW8pFBBTYMaZRR3GnqBgWiH0=
+
+Name: res/layout/listitem_searched_device.xml
+SHA1-Digest: BN/Oq5odbuI4MJX7t6Thdf3sf5M=
+
+Name: layout/fragment_navigation.xml
+SHA1-Digest: Sox7jkA7mBY/gMtmBdiwDtNLEak=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_off_focused_holo_light.png
+SHA1-Digest: AfguSK1lk+d87CcJp+a2idOCGDo=
+
+Name: res/layout/dlg_channelscan_select.xml
+SHA1-Digest: 4WsNENRgBHWh4pR6fevgMbps1sY=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_pressed_holo_dark.p
+ ng
+SHA1-Digest: Jb3y+UGV4GnTDHIxTMtARWrcYcY=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_disabled_holo_dark.png
+SHA1-Digest: oB9l47A5Z51Q/FjF54VSqzcDeFI=
+
+Name: res/drawable-hdpi-v4/btn_common_p.9.png
+SHA1-Digest: dhtwz/Fruo53TaDvclUwygEnCD0=
+
+Name: res/drawable-hdpi-v4/btn_fullscreen_d.png
+SHA1-Digest: f/svtGH7gKCSs0ZZ8rUG7GDU1zQ=
+
+Name: res/drawable/overlay_tv_button.xml
+SHA1-Digest: 2G1jD0+jm5Pidr2YgPrWJRRkBkg=
+
+Name: res/drawable-hdpi-v4/textfield_disabled_focused_holo_dark.9.png
+SHA1-Digest: 9LoY9B1ARCPhNMpUZwnQNO3JIVc=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_ch_edit_ds.png
+SHA1-Digest: tkgvQHgnaqlHW9UNGyns/ezZtpc=
+
+Name: res/drawable-xlarge-hdpi-v4/thumbnail_frame.png
+SHA1-Digest: rixpZCP+eLTxrIsMUBzHWpZQZ20=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_on_disabled_holo_dark.png
+SHA1-Digest: o84buOeJM7i4uo2BEd/XM3bnSwA=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_07.png
+SHA1-Digest: w5ptYhm2EJN+s0+j32zJMNyYxQg=
+
+Name: res/layout-xlarge-v4/activity_root_fragment.xml
+SHA1-Digest: 88TUazVLiXNCezeQCMJu9sSHAUQ=
+
+Name: res/layout/view_pager_fragment.xml
+SHA1-Digest: 9zhMEkgQeqjK7uut4DU6Hzb4ZNQ=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_01.png
+SHA1-Digest: AStlenoMAeqt1KwYZ9aDZNN6KVE=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_audio.png
+SHA1-Digest: JVU/2XT1/t9Na/PNeVdmaYcKyY0=
+
+Name: anim/slide_right.xml
+SHA1-Digest: 4G8VxecUpLYi27EmaSgtbu//Lcg=
+
+Name: res/layout/cell_file.xml
+SHA1-Digest: Bx62At6xOu6ev/H9mv9wvMtGcfU=
+
+Name: res/drawable-hdpi-v4/icon_multiwindow_on_d.png
+SHA1-Digest: zhtMlP4ZG4ZIxZOfaKbng2+4Pg8=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_pressed_holo_light.pn
+ g
+SHA1-Digest: y+mufSPpEDUZJuHnJ6uVhlTezTs=
+
+Name: res/drawable-xhdpi-v4/status_signal_2.png
+SHA1-Digest: JILLC/paNQ6bxi4FTLGJxXUvHbI=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_10.png
+SHA1-Digest: 5+ohW7drbhme9a+VPItTQSWfbe0=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_10.png
+SHA1-Digest: /xnXJP0RBczW7SK/jlqCwWIZGHo=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_multiwindow_on_d.png
+SHA1-Digest: 4fqzE+nVXZRbhT8nN6poUhi8g1g=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: ZFmPyhasPoY4qQiJwMGZmZudZoY=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fill_ds.png
+SHA1-Digest: 0X0jfMx3tQ1FNJGXUrzldYz0j74=
+
+Name: res/drawable-xhdpi-v4/thumb.png
+SHA1-Digest: u4IU+kdgfl+hTmz+MkjmNS4EtHk=
+
+Name: res/drawable/icon_stop_selector.xml
+SHA1-Digest: onT0AppaSGWVAvS/V1LqFWRTc7A=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_file_play.png
+SHA1-Digest: 6d1BsDAcX8Y/IvVTGNYY/AVHFh0=
+
+Name: res/layout/cell_file_rec.xml
+SHA1-Digest: A17P8kBgQ48yPdmjK9pIxDCrrlc=
+
+Name: res/drawable-xlarge-v4/icon_ch_edit_selector.xml
+SHA1-Digest: slZq0CpvrCVBSxylZgy0QelL38k=
+
+Name: res/drawable/caption_off_button.xml
+SHA1-Digest: vZ1Qsb9JJAFNF/LX4ABPq8fjtl0=
+
+Name: res/layout/fragment_channel_list.xml
+SHA1-Digest: lvF3EteH41pFflrTJvxvRBvpvww=
+
+Name: res/drawable-hdpi-v4/btn_check_off_disabled_holo_dark.png
+SHA1-Digest: W1SzursrIwa8ZNu4EbGZEi016i8=
+
+Name: res/drawable-xhdpi-v4/btn_fullscreen.png
+SHA1-Digest: AYycaUj5381g+pEA649fsyh92B0=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_holo_dark.png
+SHA1-Digest: vQjEcYtyTROt6ioWV2q5weUNFx4=
+
+Name: res/drawable-mdpi-v4/battery_phone_01.png
+SHA1-Digest: Rs7nMUrXVrhOu3djwBryoonsGB8=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_focused_holo_light.p
+ ng
+SHA1-Digest: SW8MSGPNA7vNzJPx6TjXuvJGhmI=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_zoom_off.png
+SHA1-Digest: RwSOC52DlJrW0f2TifBO5KZa/+8=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_signal_tv_01.png
+SHA1-Digest: DXpMIIZ52gqWN8xKwB/ndgykcp8=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_usb_logo.png
+SHA1-Digest: /PUOSt8noDAy/s2duDq/39uhnok=
+
+Name: res/drawable-hdpi-v4/signal_1.png
+SHA1-Digest: N2MtoAzDzuZdFXYnP7OGt5JqHWY=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_10.png
+SHA1-Digest: DE4TI+iAyDVcqTz2Py/+gztyRqU=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: h8v4d+2q8AJ4/0uZ8J2o882rOMM=
+
+Name: res/drawable-mdpi-v4/icon_volume_on_t.png
+SHA1-Digest: b1jbVyEErJGdifQJZGX/pJ2iyjg=
+
+Name: res/drawable-sw600dp-hdpi-v13/thumbnail_radio.png
+SHA1-Digest: lkcam9k57ei59j6araaqC8DMtr4=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_multiwindow_on_d.png
+SHA1-Digest: kAD22wiX71kqDk5vnthIVtCydas=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_focused_holo_light.p
+ ng
+SHA1-Digest: l3ifmeXn4N+0IAlezspydhY0vAo=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_holo_light.png
+SHA1-Digest: h13AhpW29JdZOQ/tEDWY5J4nbMU=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_08.png
+SHA1-Digest: 8ELWAavlzA+CI8WWBwjNM3A4UAM=
+
+Name: res/drawable-xlarge-hdpi-v4/activity_circle.png
+SHA1-Digest: rjuGzhllAYHJ3Nyep1tBaqTSg+U=
+
+Name: res/drawable/button_bar.xml
+SHA1-Digest: 9D/LvbxfuZnskdvrXsERBaHA3cQ=
+
+Name: res/layout-xlarge-v4/activity_prepare_wifi_brazil.xml
+SHA1-Digest: o8Wa/8VVSszmlFLv2KH2rglp7XQ=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_aspect_fill.png
+SHA1-Digest: FwEOVil/jIrmYe2bkLfxJQ6M55w=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_05.png
+SHA1-Digest: BM8ZEXJlSyKxEs1sn6/KEAFTW8s=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_volume_mute.png
+SHA1-Digest: PY3g7qVsh6KYS9CQl/1PGwIfrEc=
+
+Name: res/drawable-xhdpi-v4/dlg_list_line.png
+SHA1-Digest: OI7TeO6Pm6+A6cuVdi13AlOFCDw=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_pressed_holo_light.pn
+ g
+SHA1-Digest: nMcBW/h9ehNBLTaPqPeA7O/CKww=
+
+Name: res/drawable-xlarge-hdpi-v4/launcher_icon_brazil_usb.png
+SHA1-Digest: XykXW/hu/4rrN7uT/cP7MvnOB9o=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_radio_off_disabled_holo_light.pn
+ g
+SHA1-Digest: UKh5dA49vcEv2v2JhARMxM8exNg=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_07.png
+SHA1-Digest: aguKBP9spLM9ddaGy2xpHlX1Wag=
+
+Name: res/drawable/button_zoom.xml
+SHA1-Digest: m0TOK1vxj9NvOoW82fVRXWoonTs=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_holo_dark.png
+SHA1-Digest: mPF3zv5EHjt9Su5FTCgudx7hmAI=
+
+Name: res/drawable-xhdpi-v4/battery_phone_07.png
+SHA1-Digest: 1xgtxL4QPR9K5F8m9rTfHj9QOv4=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_caption_s.png
+SHA1-Digest: tAen7uyTWC1+NaTOSD2QEdfXXqs=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_05.png
+SHA1-Digest: zcnuL9UNt5BdLUM9+RfdxZE2rNw=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_01.png
+SHA1-Digest: 7a3W45U/qgmhrzxMd+wor3VnlT4=
+
+Name: res/drawable-xhdpi-v4/splash_usb_img.png
+SHA1-Digest: wQRhNHTer68EoY5gMCyvuq7oLh4=
+
+Name: res/drawable-mdpi-v4/btn_epg_ds.png
+SHA1-Digest: 8m3sZpVB6HHvobS+4UwWPFwcXcU=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_08.png
+SHA1-Digest: yg9CWHkzl0a1jTujns3dt11OgAQ=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_disabled_holo_dark.p
+ ng
+SHA1-Digest: GHPQW8GlLI1qVrx1UgmPP+5NRNA=
+
+Name: res/drawable-mdpi-v4/btn_show.png
+SHA1-Digest: 7ixjmcSpTog0XZouzqFDqdT5etI=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_delete.png
+SHA1-Digest: yhVXAfPm8D07ysZmILgcdz6c2qM=
+
+Name: res/drawable-xhdpi-v4/btn_aspect_fit_d.png
+SHA1-Digest: jyws/3pnwfuQgHi3bgbJ9+lnVxk=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_disabled_holo_dark.png
+SHA1-Digest: W85yChBy/U8P1dbYNi3rqsAv6aw=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_audio.png
+SHA1-Digest: Z83/Tn/tCPQ6j3XZ2Kt0BbeNmvQ=
+
+Name: res/drawable-hdpi-v4/btn_check_on_focused_holo_dark.png
+SHA1-Digest: 0irs3MS7feXyioRAf1gIDQdM91U=
+
+Name: res/drawable-xhdpi-v4/btn_play.png
+SHA1-Digest: wVEltsIb8QHbyTxQJljDGo5WA+0=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_rotate_landscape.png
+SHA1-Digest: SvFtQ2fizV4MC+Rzfqn7EfL7sao=
+
+Name: res/drawable-hdpi-v4/icon_file_pause.png
+SHA1-Digest: RVxE4BDEHbYIpdqofwB7Zzp+Z8M=
+
+Name: res/drawable-hdpi-v4/btn_check_off_focused_holo_dark.png
+SHA1-Digest: jpZKusK/AaNaHaOVmZn4LRRnDh0=
+
+Name: res/drawable-xlarge-xhdpi-v4/splash_light.png
+SHA1-Digest: oRKbR7+UexPU74aD9FBdSoK30CQ=
+
+Name: res/drawable-hdpi-v4/options_menu_delete.png
+SHA1-Digest: aa2tPDqgWYqJBuoE1/IgZk2Dim0=
+
+Name: res/drawable/favorite_on_button.xml
+SHA1-Digest: ulFDdf4r0et3JLllHRDoprIhqFI=
+
+Name: res/drawable/slider_01_selector.xml
+SHA1-Digest: BDiq5rJwyx9rHgLHlv9rlNZ0NOA=
+
+Name: anim/push_right_in.xml
+SHA1-Digest: NFZrC0mUQi9cBsSz39ZUOJjBzxs=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_delete_t.png
+SHA1-Digest: 5qS6M60O5DU8ZsPhqrZ24DKufIM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_file_pause.png
+SHA1-Digest: NgaXmqwzss++mLG8QlqX/qRp8aU=
+
+Name: res/drawable-ldpi-v4/btn_zoom_p.png
+SHA1-Digest: Fn12l9MammzeuPhDgl9u/so6XOU=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_disabled_focused_holo
+ _dark.png
+SHA1-Digest: 5SH+SziUnbRa5+6xQ6OxRfBZDJk=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fill_d.png
+SHA1-Digest: LAlN9dCS5aNMiBxi+FpnTyelypQ=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_07.png
+SHA1-Digest: Bs9X9jPPMm7Qpg3CmaDPsG+OdDM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/splash_usb_logo.png
+SHA1-Digest: niiHctNE+Oz6DyK2JXuhMzjnyes=
+
+Name: res/menu-xlarge-v4/file_edit_menu.xml
+SHA1-Digest: Ah37/xhENUFIz7B4tg7VB/1POuk=
+
+Name: res/drawable-mdpi-v4/btn_check_off_pressed_holo_dark.png
+SHA1-Digest: sr0JDqsigGPFB2H5DflGrUK7y5s=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_signal_tv_03.png
+SHA1-Digest: e0NQmdaHjB2FgUyhHxaWXfXRipY=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_holo_dark.png
+SHA1-Digest: VW8cfHrr7pc+zeoAF6UOKRKwx7I=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_03.png
+SHA1-Digest: /zjoOK1N6GUBbSDGG0HIfpPgrJE=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_pressed_holo_light.p
+ ng
+SHA1-Digest: SUbpopNNdAQKqms2JBtSehNyFWo=
+
+Name: res/drawable-mdpi-v4/btn_stop.png
+SHA1-Digest: R/xGQ/pQK9VCe9JqjimcI5/9rw0=
+
+Name: res/drawable-xhdpi-v4/dlg_btn_line.png
+SHA1-Digest: TGYDwycTxxYqBWc7NH5eoik3Yk0=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_focused_holo_light.png
+SHA1-Digest: NS3QFhcOsIbzLKfmdZirea9veeI=
+
+Name: res/drawable-xhdpi-v4/btn_check_off_focused_holo_dark.png
+SHA1-Digest: v8vaeyDngd/sn0mfgQ3wPwXtnUU=
+
+Name: res/drawable-xhdpi-v4/battery_tv_10.png
+SHA1-Digest: QXU2ccx1e851rlm11TfqmJO7w1s=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_signal_tv_03.png
+SHA1-Digest: qbkO5nt7i4i4iIodGyneC11zedA=
+
+Name: res/drawable-xlarge-v4/icon_screen_fill_selector.xml
+SHA1-Digest: CwjSqjibJs9RpN7I9z7k2NtL8dI=
+
+Name: res/drawable-hdpi-v4/bg_line.png
+SHA1-Digest: WLSdo4rVwLJObkH4Uy4xV8LvbDY=
+
+Name: res/drawable-ldpi-v4/icon_volume_mute_t.png
+SHA1-Digest: VlaX/gV11jzL53MeQxpNR/fs3cw=
+
+Name: res/drawable-mdpi-v4/btn_aspect_fit_p.png
+SHA1-Digest: Zu8ogug+tROGZGx6oSRIwz7XuFQ=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_09.png
+SHA1-Digest: XBBAT9CyfmJYKbW1aWSXaGivkl0=
+
+Name: res/drawable-xhdpi-v4/btn_audio.png
+SHA1-Digest: Wf/+yX4JObTRZE7TUbBgFkjSOek=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_caption_ds.png
+SHA1-Digest: i5WwgyNZlzYfrkJEdoeMYEdAzt8=
+
+Name: res/drawable-mdpi-v4/options_menu_delete.png
+SHA1-Digest: 3HoytCRh+ysjdVlnbcb8SiA4v00=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_audio_s.png
+SHA1-Digest: tRSGejr9irADRjge8UoDE9mNdbc=
+
+Name: res/drawable-xlarge-xhdpi-v4/splash_usb_logo.png
+SHA1-Digest: Wr4dxr3uZ6DWVM3q7CPeo6g+Vac=
+
+Name: res/drawable-mdpi-v4/btn_pause.png
+SHA1-Digest: CC6JcxYHxWuQomixfhCIz4lcR4E=
+
+Name: res/menu-xlarge-v4/multiaudiomode_menu.xml
+SHA1-Digest: +sJUUYWHbfLe8rVpIz/EAr8Z8r0=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_04.png
+SHA1-Digest: N4C7r2ZuGCT8UP0j/Mowi3xpwDg=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_09.png
+SHA1-Digest: BxctN9XBeMx6Vz9ob2+tF5Os6Mk=
+
+Name: res/drawable-xhdpi-v4/battery_phone_charge_07.png
+SHA1-Digest: 4xlyksRr3w+283nvMknuU50uHZE=
+
+Name: anim/push_left_in.xml
+SHA1-Digest: yyFxOATQu6P6lpnATOUROLYbnyM=
+
+Name: res/drawable-xhdpi-v4/textfield_disabled_holo_dark.9.png
+SHA1-Digest: icNJZsO7VoZptVK+9k9aCIhbiwI=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_light.png
+SHA1-Digest: jkUJBJ4lFkEF9eQPQqE37m4IU1E=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_09.png
+SHA1-Digest: foEtEJpxLmnh4mCqMVJLDWYBYRY=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_09.png
+SHA1-Digest: Idt9DJAUplN4HuJfEWk9OwUccIs=
+
+Name: res/layout/activity_prepare_usb_brazil.xml
+SHA1-Digest: 8jw7bmsKWi6jrwDLvqr9YtlAHEk=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_00.png
+SHA1-Digest: RyyBhTyQdOGapULxhT4UoOYf2Ns=
+
+Name: res/drawable-xhdpi-v4/options_menu_caption.png
+SHA1-Digest: 06vboP/TCpNup3OSzzjQNbLsZl4=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_holo_dark.png
+SHA1-Digest: dmmlTRVvLNJLyArf0oWdqxdnaCI=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_rotate_auto.png
+SHA1-Digest: 0NEoST4z0ETsNvX1Bk4CVgN4IcM=
+
+Name: res/drawable-hdpi-v4/btn_pause.png
+SHA1-Digest: W/8QYiES0Tl3bfiJDxnULz6vmcA=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_volume_on_ab.png
+SHA1-Digest: /FFKhY0+PcYFI+JVaPzf4mom3T4=
+
+Name: res/drawable-hdpi-v4/activity_circle.png
+SHA1-Digest: A/O/sFpErKNQGWuLgckSjCsiigI=
+
+Name: res/drawable-mdpi-v4/icon_file_play.png
+SHA1-Digest: BDdFuTvQxKT+v48YehGglR6B0tg=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_on_focused_holo_light.png
+SHA1-Digest: xMBmenUJkgDt17pRrP+Xa3jIhlg=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_disabled_holo_light.pn
+ g
+SHA1-Digest: 0sMpixdQ0HViMbZiDvF+mVNgGYw=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_zoom_off.png
+SHA1-Digest: e6g2yt0J0P6fFTkqM4zAdXaPenI=
+
+Name: res/drawable-xhdpi-v4/btn_stop.png
+SHA1-Digest: +40gbA/lc84o3q2oDc7+HwspAfA=
+
+Name: res/drawable-mdpi-v4/btn_return_from_fullscreen.png
+SHA1-Digest: qVZ6tmWRXJNFd6nwIpD6euLLsC4=
+
+Name: res/drawable-xhdpi-v4/status_signal_5.png
+SHA1-Digest: vA5DCtmu6mxS/1NWRboC+7CIQ+Q=
+
+Name: res/menu-sw600dp-v13/multiaudiomode_menu.xml
+SHA1-Digest: aWa2KmsbwKsCxj7HsG2VkHMUitQ=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_03.png
+SHA1-Digest: c3Hd5VxQVKG+9zjW4f0vHNxkWls=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_06.png
+SHA1-Digest: S9h6h585GMHeicy9/IGRcs6BEX0=
+
+Name: res/drawable-sw600dp-xhdpi-v13/icon_cc.png
+SHA1-Digest: k6P02jnGv4aMadUeMRz+u4cna2A=
+
+Name: res/drawable-hdpi-v4/radio_btn_s_p.png
+SHA1-Digest: EQ9aSOX/fXqX3H1yftFqFv5lWdc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_holo_dark.png
+SHA1-Digest: O+LSnu6z6ftqAUf5rxrPw3VDjrY=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_aspect_fill_ds.png
+SHA1-Digest: eMsoi3zR/APv+DwT00EZbI6kK6A=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_disabled_focused_holo
+ _dark.png
+SHA1-Digest: UJm1xhSHXE7crMcyBm6k8EcFk3Y=
+
+Name: res/drawable-mdpi-v4/btn_stop_t.png
+SHA1-Digest: eb/Wlk/rGlzW1UhjTb5zrx/6AWE=
+
+Name: res/drawable-mdpi-v4/btn_caption_ds.png
+SHA1-Digest: 0R1/y7SQBVVi/IulPIBlhJU7LiU=
+
+Name: res/drawable-mdpi-v4/btn_return_from_fullscreen_d.png
+SHA1-Digest: 5VedgfeMauv428oFbJWdT3aoepQ=
+
+Name: res/drawable/btn_multiaudio.xml
+SHA1-Digest: e5seBVj+dWvJF1v+FUkiKjnDM30=
+
+Name: res/drawable-xlarge-mdpi-v4/thumbnail_radio.png
+SHA1-Digest: MfFS6dXjsHF7Odrpd/4n6QY527s=
+
+Name: res/drawable-mdpi-v4/btn_caption_t.png
+SHA1-Digest: XEz2w/WNiLl2pjAmGrjuzMSTHAw=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_09.png
+SHA1-Digest: Imo0dBWfxCjqejl9rZ/pxGlAI/k=
+
+Name: res/drawable-xhdpi-v4/battery_tv_05.png
+SHA1-Digest: KXj+48uZ3nE+24wVAgqAk55aHzI=
+
+Name: res/drawable-mdpi-v4/btn_change_order_ch.png
+SHA1-Digest: fLcfWb2AElh+ICrFpzQg7+IxdEM=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_10.png
+SHA1-Digest: JjSlft0t5ArFOwlQrgB36KYb0VU=
+
+Name: res/drawable-mdpi-v4/btn_change_order_ch_t.png
+SHA1-Digest: iFLNyVavflCQmWs0/CMYQfqd1eo=
+
+Name: res/drawable-sw600dp-mdpi-v13/thumbnail_radio.png
+SHA1-Digest: Rxboy4Fa3j505ZbKIZhwQ3vBz08=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_charge_04.png
+SHA1-Digest: EiiPTGO2HWYV3m959pSiK3PJ/Gg=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_09.png
+SHA1-Digest: SqNXnLdSZ57am9p4u+m+tDMgnWM=
+
+Name: res/drawable-hdpi-v4/btn_back_t.png
+SHA1-Digest: nl8rzKsNoxiZoiOjed0wiQB2G6o=
+
+Name: res/drawable-mdpi-v4/icon_lock.png
+SHA1-Digest: sVzYmvskH9xtt76/i4HjRWKO/SA=
+
+Name: res/drawable/multiwindow_on_button.xml
+SHA1-Digest: qbwFhlXHVQRIBID0c/ReXN2J2H0=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_01.png
+SHA1-Digest: VsRtat4wHv4Y27KKCn+Ft4XtiRE=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_off_pressed_holo_dark.p
+ ng
+SHA1-Digest: FI9yEGoXIyh8XJ9RSwpVMwrLbNY=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_04.png
+SHA1-Digest: TiarWJV71UN/9pB+RzVqcBg9FKw=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_radio_off_disabled_focused_holo_
+ dark.png
+SHA1-Digest: yRqUIuFAE78aiGbadGBg9fX0ras=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_disabled_holo_light.p
+ ng
+SHA1-Digest: sBJEcglRwb+0m1r9HwtavxrBgro=
+
+Name: res/drawable/volume_on_button.xml
+SHA1-Digest: CfE8jq7B7133ltpkhXS/VTTxFA8=
+
+Name: res/anim/slide_right.xml
+SHA1-Digest: c3NiEwsS+OBitWlyq7avkunXO1E=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_01.png
+SHA1-Digest: ctVlmAzKnCgRPKSnt0pOv92bZzg=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_off_disabled_focused_hol
+ o_light.png
+SHA1-Digest: WH12P2WuRMhUUIVmXDPEu5xyZXs=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_file_not_watched.png
+SHA1-Digest: 0D2rZyIzN52Dq8dWccS8nWjXXmw=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_disabled_focused_hol
+ o_light.png
+SHA1-Digest: k8OUnz4mrE4bllsOmKDFAZrA3O8=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_off_disabled_holo_light.
+ png
+SHA1-Digest: Li7TDMuAUhzxouNeMgjd3NYwBJw=
+
+Name: res/drawable-hdpi-v4/thumb.png
+SHA1-Digest: om7hHbuxyodcpcoEwyg4rdOQoi4=
+
+Name: res/drawable-mdpi-v4/btn_caption.png
+SHA1-Digest: 8dRRd29wJG0Zn4WSRDAO+/am/wo=
+
+Name: res/drawable-mdpi-v4/bg_list.9.png
+SHA1-Digest: Fl+/J6BFHoEUdRWRllz1o5ApkBs=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_file_edit.png
+SHA1-Digest: LHkx5pUI2qQCf3j3B5VOgOFKRBQ=
+
+Name: res/drawable-hdpi-v4/btn_check_on_disabled_holo_dark.png
+SHA1-Digest: ee/mrPI1jiABtWY8S7An6VH7IYI=
+
+Name: res/drawable-hdpi-v4/status_signal_3.png
+SHA1-Digest: cnbw28FGVv6Ulb5K9oBCeCmG6jw=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_disabled_holo_light.p
+ ng
+SHA1-Digest: HauMqSaF1WjibPRpESytGQxvyp8=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_radio_on_holo_light.png
+SHA1-Digest: Wk1vlan9qJFcLpJADR31/StOdEg=
+
+Name: res/drawable-hdpi-v4/icon_glow_file_pause.png
+SHA1-Digest: MhCMnCNhlPUpM1BFvt/hz8SHsIM=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_10.png
+SHA1-Digest: 6n/z0RHf3CITwFvDvMK9iqvOgtg=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_02.png
+SHA1-Digest: 7ofK/HA3q2FKJwpVVbbne5shUiw=
+
+Name: res/drawable-mdpi-v4/btn_rec_t.png
+SHA1-Digest: nPR57g4iWDI0c+Wk/t49J6hLRXY=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_08.png
+SHA1-Digest: 0ZVmYJ5mT79mHv3lktfh/IsG/s8=
+
+Name: res/drawable-sw600dp-v13/icon_ch_edit_selector.xml
+SHA1-Digest: fo22JkCWhwdNn6MZMHHtAz8CLyI=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_on_holo_light.png
+SHA1-Digest: EYn8gA/wKcA5XRrFfqFxWP0Bopg=
+
+Name: res/layout/dialog_fullscreen.xml
+SHA1-Digest: rjSjEFpOBc3zWwtt2WYD6+WTQWY=
+
+Name: res/drawable-hdpi-v4/battery_tv_03.png
+SHA1-Digest: 5X3VKQ2S60tJwY5upUHJHA4o4n0=
+
+Name: res/drawable-mdpi-v4/icon_hd.png
+SHA1-Digest: L7NZ/sr9o3wmguwcQj9HEajdwh4=
+
+Name: res/drawable-hdpi-v4/icon_cc.png
+SHA1-Digest: h+VvA0qJ01mhybam5e0XhnwCzik=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_cc.png
+SHA1-Digest: eXmfuuRonuPE2GEItxAUEsB6VRs=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_rotate_landscape.png
+SHA1-Digest: bJ7rCHj1ipp8h9UNgL5SEqcfdiw=
+
+Name: res/drawable-mdpi-v4/btn_check_off_holo_dark.png
+SHA1-Digest: XeKZ4Zj002QG/omtORjdmtQ3roE=
+
+Name: res/drawable-mdpi-v4/battery_tv_04.png
+SHA1-Digest: Sez0LIs48J6hULhvAg0tIBz62d4=
+
+Name: res/drawable/tab_touch.xml
+SHA1-Digest: O2wDgor7Wuesq8f/yqdj3BPPZ4Y=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_signal_tv_01.png
+SHA1-Digest: uRW5Lobcn5nIHFKYH7hoakxadtY=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_cc.png
+SHA1-Digest: VulNqAwOZXw/ZEllz2iVC8en3Kg=
+
+Name: res/layout/dlg_appassword.xml
+SHA1-Digest: wc4ksVkWcH1hBZByOdEFbp3TIXA=
+
+Name: res/drawable-xhdpi-v4/status_signal_3.png
+SHA1-Digest: Dsy92vm7lOX0D+mTUXe0iaC6Iyk=
+
+Name: res/drawable-xhdpi-v4/battery_phone_02.png
+SHA1-Digest: b54B7n1tRsOu/IzO1cJnrpM15yE=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_disabled_focused_holo_
+ dark.png
+SHA1-Digest: V1hsNh5Jk8Dh3QeaSQSemSMjeOs=
+
+Name: res/drawable-hdpi-v4/icon_file_play.png
+SHA1-Digest: t6pBOemoDsVQsoX9EJi7oPJTsQI=
+
+Name: res/drawable-hdpi-v4/status_signal_2.png
+SHA1-Digest: NqKV6sbx52aA2gC3lBliN7DfjXY=
+
+Name: res/drawable-sw600dp-mdpi-v13/notify_battery_tv_charge_10.png
+SHA1-Digest: y6tbsLfTqdJzrjpVmEKG9jIl27Q=
+
+Name: res/menu-xlarge-v4/screenmode_menu.xml
+SHA1-Digest: KYO1a3utm52RrEQkFoOsieX9OJg=
+
+Name: res/drawable-xhdpi-v4/btn_common_p.9.png
+SHA1-Digest: PxvDNRHjNF/M5ezNcqNQxXW0BhY=
+
+Name: res/drawable-mdpi-v4/battery_tv_charge_03.png
+SHA1-Digest: ddAC6hLCCcJFsrY2bYRqjoFIFZ0=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_01.png
+SHA1-Digest: g6jcXTy/WOSGuGxfwkjzO6T67gs=
+
+Name: lib/armeabi-v7a/libmgone_neon.so
+SHA1-Digest: TYQBMGKZeVD5f3PhfG7X0PhO/wc=
+
+Name: res/layout/listitem_multilang_radio.xml
+SHA1-Digest: BIydtiiIiZk1b98FVeHSzb3WK0E=
+
+Name: res/drawable-hdpi-v4/battery_phone_charge_07.png
+SHA1-Digest: irNiyc3cICcAwUulGn4BPPXkLwg=
+
+Name: res/drawable-mdpi-v4/battery_tv_02.png
+SHA1-Digest: QyM1H8a3E2llwPV7FWxaXuX7jYI=
+
+Name: res/drawable-hdpi-v4/battery_tv_01.png
+SHA1-Digest: q4EFJx1hJObnRRyyl3YfNArCj+w=
+
+Name: res/drawable-mdpi-v4/btn_volume_on_t.png
+SHA1-Digest: QrlKSU8/5wKmlLwpOPcMumxJh+I=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_focused_holo_light.p
+ ng
+SHA1-Digest: v3/CX4GqhiXA6Edt+YsJ9uudqRQ=
+
+Name: res/drawable-mdpi-v4/btn_check_on_disabled_holo_dark.png
+SHA1-Digest: dRu7/FcipWXrZRTSnqil0mcUEgc=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: cneiA/cNNvud3UD+ZV8TeJmc42M=
+
+Name: anim/push_top_out.xml
+SHA1-Digest: v+8et4Lwim22qR69opzWrmnIzVs=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_00.png
+SHA1-Digest: e/Xf4VJ2mQj5DbehGSnbY97TbXM=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_disabled_focused_holo
+ _light.png
+SHA1-Digest: OgvIHqvGI25Eu1+YuzfMaXGfijY=
+
+Name: res/drawable-sw600dp-hdpi-v13/splash_activity_circle.png
+SHA1-Digest: 8kkMOBjMuRNgNXzf+MSBI83px0g=
+
+Name: res/drawable-xhdpi-v4/battery_phone_10.png
+SHA1-Digest: VyTZdHy4ffc+9+Yaj+NRuO0J8W4=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_pressed_holo_light.png
+SHA1-Digest: c71CE0iwQ5r6/trDQPH9+tt0hZc=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_charge_02.png
+SHA1-Digest: a3zeyHTBTqIRj9mFIWZaXtQt/t4=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_focused_holo_light.
+ png
+SHA1-Digest: fGefuPKG0hRKej5h833sbWRYMS4=
+
+Name: res/drawable-hdpi-v4/ic_rec.png
+SHA1-Digest: 87wg7nKfSBVYp//HsqrtY65VTpI=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_caption_s.png
+SHA1-Digest: GlAfpeXF4jJ39V5pMQERypyrUPQ=
+
+Name: res/drawable/icon_rec.png
+SHA1-Digest: SYBeaRdee9LO6gQYwkZxgYz7UTU=
+
+Name: res/drawable/actionbar_item_bg.xml
+SHA1-Digest: cHpvURumez1xkF+7aPinW+xncyY=
+
+Name: res/drawable-xhdpi-v4/bg_list.9.png
+SHA1-Digest: VoI0g9ElRAHAPBLShKFK0DYO5PM=
+
+Name: res/drawable-xhdpi-v4/radio_btn.png
+SHA1-Digest: J7eJ64BSmMgsspqK3Hoo2gN5AWk=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_audio_s.png
+SHA1-Digest: qnQMqpLbAyIWMBUHwi9nGbPM7Vk=
+
+Name: res/drawable-xhdpi-v4/options_menu_show_hide.png
+SHA1-Digest: eTOHtpuX2zTRov9mn5bBPo9Oafs=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_audio.png
+SHA1-Digest: E1ISLd7d0CjKHYhyDH3MFPkV6B0=
+
+Name: resources.arsc
+SHA1-Digest: J4P7SkZ4OOLDCvV4oGH2SCw1XGA=
+
+Name: res/drawable-hdpi-v4/battery_phone_07.png
+SHA1-Digest: 1gstJMSauRWzXUNA7qBRnEf2TD0=
+
+Name: res/drawable-mdpi-v4/btn_check_on_disabled_focused_holo_dark.png
+SHA1-Digest: I+/BGDQEIAj8pLfVGmCVYuGixJ0=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_07.png
+SHA1-Digest: LxAZhUe6B5IcunvpC2GRmCWR5wk=
+
+Name: res/drawable-xhdpi-v4/battery_tv_charge_09.png
+SHA1-Digest: 38uoT4bFUVneHg5XdM4nV/HxrPo=
+
+Name: res/drawable/submit_button_selector.xml
+SHA1-Digest: lVJqA1stv60PdlKg2IGVfvQV30k=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_on_holo_light.png
+SHA1-Digest: jck9BgNKrz8QRetTexJwzz5ZCFk=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_holo_light.png
+SHA1-Digest: 3f0gVfjYQofoRea7OhyNSY7yMSQ=
+
+Name: res/drawable-mdpi-v4/popup_line.png
+SHA1-Digest: Kv3L1WDDiyNCqxYt6ep4In6Elbw=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_disabled_focused_hol
+ o_dark.png
+SHA1-Digest: oqB9NiNsqRsxHgVLpJruLf5e6zs=
+
+Name: res/drawable-mdpi-v4/thumb.png
+SHA1-Digest: onjuBazlJyHQueZBqj7xWCOg12k=
+
+Name: res/drawable-hdpi-v4/options_menu_caption.png
+SHA1-Digest: gg0XPflITpBzIvcbt139s27iZlA=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_audio.png
+SHA1-Digest: 1wbKaIEB6RjAUqTJ7aP5+Z/xFCs=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_file_watching.png
+SHA1-Digest: 78YxcKu+Wc7YnGJdLuM/U34P75A=
+
+Name: values/themes.xml
+SHA1-Digest: 9ucO7V+oKBcnBYsXWbFlrmUH9yY=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_delete.png
+SHA1-Digest: L3u4B0E0oH+8x5kNncF16CS+fxU=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_03.png
+SHA1-Digest: ABHU8tmz1MJFmUE3Oq/inqLN3Sg=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_check_off_disabled_holo_dark.p
+ ng
+SHA1-Digest: RlHfIp5r6SOWeHXnJRnu6ej28Og=
+
+Name: res/drawable-hdpi-v4/battery_tv_09.png
+SHA1-Digest: jQ6R3QT70ttoCFDMLgTtGFG8GdI=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_on_pressed_holo_light.p
+ ng
+SHA1-Digest: MkZQ20ulcneo+ZZkQiMz10gd2fM=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_signal_tv_05.png
+SHA1-Digest: rhlp3KN7LjLafiNB2sLqWPfjoiU=
+
+Name: res/drawable-mdpi-v4/btn_check_on_holo_dark.png
+SHA1-Digest: kKG9fYWXAD0jGIkfIuvqh0D0ti4=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_holo_dark.png
+SHA1-Digest: NfEc2tsW7b3vL1/fNIDsAPbKjRQ=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_03.png
+SHA1-Digest: Kip8koCR42EYU2x8lSw9PeOAXa0=
+
+Name: res/drawable-xhdpi-v4/signal_5.png
+SHA1-Digest: lVeTsY3rCJqAow4J+s1sEEFkN6M=
+
+Name: res/drawable-xlarge-mdpi-v4/video_file.png
+SHA1-Digest: mw8XQgPs5Krq5qYzOATcFXAzGQA=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_holo_light.png
+SHA1-Digest: 8pKOCh1AlO6wFbPtgdIr34bq3pI=
+
+Name: res/drawable-xhdpi-v4/btn_pause_p.png
+SHA1-Digest: rTzh8GMVowiHRWCB87XIBDE3qLk=
+
+Name: res/drawable/submit_button_text_selector.xml
+SHA1-Digest: CVpijwFcWhRORammY8DB2gRjWOI=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_06.png
+SHA1-Digest: tvFMbEeeeiPULN29+Nty0N5wT24=
+
+Name: res/drawable-hdpi-v4/splash_wifi_img.png
+SHA1-Digest: BBuhTogpy7bNmRzq7sL7ahX0LVg=
+
+Name: res/drawable/record_stop_button.xml
+SHA1-Digest: XIxTdqe34hEztSp4SutTivDwMoo=
+
+Name: res/drawable-sw600dp-xhdpi-v13/splash_light.png
+SHA1-Digest: rr5CC2eZWErSrKIkodHUgiTdq/c=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_file_watched.png
+SHA1-Digest: c5iQ9HYrup2E/4P0qVr7wKZ2vDc=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_usb_img.png
+SHA1-Digest: RvOla0XN7DGdGh3Yn1NdIAZJFbQ=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_off_pressed_holo_light.pn
+ g
+SHA1-Digest: tEQWrXKhxkKNNYjhb4kjhjf9NzQ=
+
+Name: res/drawable-mdpi-v4/battery_phone_02.png
+SHA1-Digest: 6BnIIcT7tFwWW7r0D3KFyWipu1M=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_signal_tv_00.png
+SHA1-Digest: JAYXx3XfVWJbu3KjGdWlz/pBdkc=
+
+Name: res/drawable-sw600dp-v13/icon_screen_fill_selector.xml
+SHA1-Digest: YVo8CvTAwVXZa07pkBulEZRRaZY=
+
+Name: res/drawable-xhdpi-v4/launcher_icon_usb.png
+SHA1-Digest: NwHLGHLFnotyOaLZeWt8kQjCsgY=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_check_off_disabled_holo_light.
+ png
+SHA1-Digest: VpiGXTv3tBlGE3fSz2XvTjKUyY8=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_ratio_169.png
+SHA1-Digest: hGubzDsWla79nS7EtZGZ7RN5fLQ=
+
+Name: res/layout/activity_root_fragment.xml
+SHA1-Digest: aSl3E+XgkvwTiu4wg/VkUpjQ2bw=
+
+Name: res/drawable-hdpi-v4/icon_top_now.png
+SHA1-Digest: iEV9tLdCpxPdmdkj0DIojbzHk+E=
+
+Name: res/drawable-hdpi-v4/battery_tv_charge_07.png
+SHA1-Digest: X7DRpgyZYHO/9ZT2WsTfGp5d33Y=
+
+Name: res/drawable-sw600dp-xhdpi-v13/notify_battery_tv_10.png
+SHA1-Digest: s43KgySvMYVsd2yU03DiTqHv5gM=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_caption.png
+SHA1-Digest: GAZv6CHVvgjwTTSEsfVwOIDeMmA=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_04.png
+SHA1-Digest: tAVxNMwYyy9GpugxDk0DIBXPds0=
+
+Name: res/drawable-sw600dp-xhdpi-v13/btn_check_off_focused_holo_dark.p
+ ng
+SHA1-Digest: +NUnALohRkSbfbXAtiPVD7Vkx50=
+
+Name: res/drawable-xhdpi-v4/btn_check_off_holo_dark.png
+SHA1-Digest: SPFpn9Rk8DrPBF5l11e1iYCfjho=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_rotate_portrait.png
+SHA1-Digest: fXJaTlR2Lz0uR3NUKehGeDDNyZE=
+
+Name: res/drawable/icon_rec_t.png
+SHA1-Digest: CB52jTlspjup8sSYGDlnRZnL1UM=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_ratio_169.png
+SHA1-Digest: 0SUscRdljCJKizs7Iqo3hh8UuYA=
+
+Name: res/drawable-hdpi-v4/battery_tv_05.png
+SHA1-Digest: dL8ZkwB8mZlnToH7oQyHo7hCLss=
+
+Name: res/drawable-hdpi-v4/launcher_icon_usb.png
+SHA1-Digest: eCElFbayg0D6Ty2DQqC6vbQ5u3w=
+
+Name: res/drawable-mdpi-v4/options_menu_show_hide.png
+SHA1-Digest: DtyLqmv3OWaCGA8cI/sdHPMJAT8=
+
+Name: res/drawable-sw600dp-hdpi-v13/btn_radio_on_holo_dark.png
+SHA1-Digest: kFzFkXr2WW4lRoIOWd1eBPHqqCc=
+
+Name: res/drawable-mdpi-v4/battery_phone_05.png
+SHA1-Digest: LHpCLASZ2IO6NlQYp8XmDn1YhJU=
+
+Name: res/drawable-hdpi-v4/btn_caption_h.png
+SHA1-Digest: OkH4PKq/gFRru8N3gXdXIMYiXM0=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_file_watching.png
+SHA1-Digest: jaL8b2XXEzTKxJK+6IWoNR8tUxc=
+
+Name: res/anim/push_left_out.xml
+SHA1-Digest: tz26pBDcOCVhkNHLPfXSoVyH6AQ=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_file_pause.png
+SHA1-Digest: KaS6xalcD0tIFj9ZqoXk+XA+bfU=
+
+Name: res/drawable-mdpi-v4/battery_phone_charge_04.png
+SHA1-Digest: CkGn2zAIAoLUQNlV14qvrfzsPhg=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_battery_tv_charge_02.png
+SHA1-Digest: EYHtdEscm87WhdcmQ2CDo7q0ZQs=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_disabled_focused_holo_d
+ ark.png
+SHA1-Digest: Ew2zdxw9Jphg5trKYPg7FcZ3utY=
+
+Name: res/drawable-sw600dp-mdpi-v13/icon_ratio_169.png
+SHA1-Digest: z/NzaDXyH6mhAD4r6hVfQOooT1U=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_activity_circle.png
+SHA1-Digest: eP9ch632fIHt9P27/dy0pdKdNLk=
+
+Name: anim/push_left_out.xml
+SHA1-Digest: /LNOBN+YlnnA2JpIP2M9A8tlpP4=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_file_play.png
+SHA1-Digest: qxxLzVOAoTQkrdyBWNDzjYFO9YI=
+
+Name: res/drawable-hdpi-v4/video_radio.png
+SHA1-Digest: 7Ca5cdmpVkp9QiTCLad5nFg/2bg=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_signal_tv_03.png
+SHA1-Digest: B0YuIdCXQ4jiqCuTk8Ttcm6GW2M=
+
+Name: res/drawable/reorder_button.xml
+SHA1-Digest: i/f9gZh7a4GemiIQlgHqq/i7xWY=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_battery_tv_charge_09.png
+SHA1-Digest: 1WA69VW89ynUEUyK4nlfJHhPBI8=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_radio_on_focused_holo_dark.png
+SHA1-Digest: 3YYh186lAOtkiNd24sd3X+G8NU8=
+
+Name: res/drawable-xlarge-hdpi-v4/btn_check_off_disabled_focused_holo_
+ light.png
+SHA1-Digest: uw1bziZPUdt8m3io1TGGOgAWFEU=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_pressed_holo_dark.png
+SHA1-Digest: +plRJyMXdFti18rDE6jca4qT+zU=
+
+Name: res/drawable-xlarge-xhdpi-v4/thumbnail_radio.png
+SHA1-Digest: 6LQTvgxGITHEuNujTxM3iDoLDhc=
+
+Name: res/drawable-xhdpi-v4/btn_epg.png
+SHA1-Digest: Wb7GQRToNEN4FedGtLM27v77rbE=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_delete_t.png
+SHA1-Digest: uxKEvhp/nr7igFlr5pSzqgYbGLo=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_ratio_43.png
+SHA1-Digest: eVZrko7DGMt/2c4oHhFiFyeUXP0=
+
+Name: values/strings.xml
+SHA1-Digest: LUrdM2VD/2Xe2RwndhEDTw4L5d8=
+
+Name: res/drawable-xhdpi-v4/signal_0.png
+SHA1-Digest: aEdac5FlMN4hOL2B7976ajmScDY=
+
+Name: res/drawable-xlarge-mdpi-v4/icon_ch_edit.png
+SHA1-Digest: /8puWk3rgQhFvnNzxtpS+m7oHy0=
+
+Name: res/drawable-mdpi-v4/btn_rec_ds.png
+SHA1-Digest: ChbjeaZ1vZ10sdqz6eKMSC+WCaE=
+
+Name: res/drawable-xhdpi-v4/textfield_focused_holo_dark.9.png
+SHA1-Digest: yZzv9GiZ9/N8/oqzTCDlFE9fRQE=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_00.png
+SHA1-Digest: IsGijDApOVbu82HuqGgVeXoeX1w=
+
+Name: res/drawable-xlarge-xhdpi-v4/launcher_icon_usb.png
+SHA1-Digest: P0ebxZxsprUaRT1soRx27nEaC/w=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_holo_light.png
+SHA1-Digest: Qpuo2soQTBFwPAg9M8C5LvPWwNo=
+
+Name: res/drawable-ldpi-v4/icon_change_order_ch_t.png
+SHA1-Digest: mNFDIfMsO/Yky3sj9TICjDtLCc8=
+
+Name: res/drawable-xhdpi-v4/options_menu_scan.png
+SHA1-Digest: b5KYoH1WK85Q4RYpbUr7I4ZDIBY=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_usb_logo.png
+SHA1-Digest: IVI+qVfJxATl18KYaKJwd+9kclA=
+
+Name: res/drawable-sw600dp-mdpi-v13/btn_radio_on_holo_dark.png
+SHA1-Digest: v3B00XTUEJrG8WY+Y39tm3+PDIc=
+
+Name: res/drawable-hdpi-v4/icon_volume_on.png
+SHA1-Digest: wWM4DptcsQNBh3AD71F+mwAdx2U=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_01.png
+SHA1-Digest: DSjxAg/MrvBoNudlsYXanzns3pk=
+
+Name: res/drawable/icon_rec_selector.xml
+SHA1-Digest: YulMxWI1Y/pzMum+L18c2qu7I10=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_off_pressed_holo_dark.png
+SHA1-Digest: TEU2aHL6BsRb4OZ0vqtCDBB7sAY=
+
+Name: res/menu-xlarge-v4/caption_menu.xml
+SHA1-Digest: tR5zA971BpJO6HEopnweViui4Lw=
+
+Name: res/drawable-sw600dp-xhdpi-v13/video_radio.png
+SHA1-Digest: blt0XVrYVKmnFvDropwdQ2UV/mI=
+
+Name: res/drawable-hdpi-v4/options_menu_settings.png
+SHA1-Digest: 1Qnz6MThM1vxeSfNFCgUCWPP9j8=
+
+Name: res/drawable/dialog_back_button.xml
+SHA1-Digest: YUX3Hq4jaxO8gNpYUOVIyX9w/ac=
+
+Name: res/drawable-xlarge-hdpi-v4/icon_file_edit.png
+SHA1-Digest: FAex/gjZaWd6qoY0zkASu3buiIw=
+
+Name: res/drawable-xlarge-xhdpi-v4/btn_check_on_pressed_holo_dark.png
+SHA1-Digest: eM+o+cyKcx+H5PYdEtEp2VEbtmw=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_signal_tv_00.png
+SHA1-Digest: hfW2G/p4JteSEZkseGsTfnOc4us=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_ratio_auto.png
+SHA1-Digest: 5De5oNN2a7bfdhIECH3zq1auZ8s=
+
+Name: res/drawable-hdpi-v4/options_menu_toggle_caption.png
+SHA1-Digest: AjZ5gReiZCWpq1WuMcgIwCP7tr0=
+
+Name: res/drawable-mdpi-v4/icon_cc.png
+SHA1-Digest: Zy57Q7JsTy7QbfZUMbj4BgriMIA=
+
+Name: res/drawable-xlarge-hdpi-v4/splash_usb_logo_brazil.png
+SHA1-Digest: TtLnQUAUS/tP5m6n5enQw4SMO74=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_file_watched.png
+SHA1-Digest: l6deVw2eLQrLDdgEWi+AfJ6xmE8=
+
+Name: res/drawable-mdpi-v4/btn_volume_mute_t.png
+SHA1-Digest: QzhfSIuMOCde43/qTXmiyvmGnjs=
+
+Name: res/drawable-xlarge-mdpi-v4/notify_signal_tv_01.png
+SHA1-Digest: jAmUgLzP8Vnjb4vqn9xTsH9ecJk=
+
+Name: res/layout/dlg_apchmode.xml
+SHA1-Digest: RGMaNS3iWBzf0/Uk608zdpddKUs=
+
+Name: res/layout-sw600dp-v13/fragment_iplate.xml
+SHA1-Digest: sB8t7SvuXigbwhqmrM7VLNhledQ=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_delete.png
+SHA1-Digest: 2GvDB/BlkRKvlryl4s2Rd0VvNMQ=
+
+Name: res/drawable-xhdpi-v4/btn_radio.png
+SHA1-Digest: AyyhLuYDpKuLMzMrB7mFt9VghHs=
+
+Name: anim/clockwise_rotation.xml
+SHA1-Digest: bIpTevpVup7QnhUiuhTOrb/WQEA=
+
+Name: res/drawable-sw600dp-mdpi-v13/thumbnail_tv.png
+SHA1-Digest: jmp3/uCy7XeSzvw3inZP0Q8jUoQ=
+
+Name: res/drawable-sw600dp-hdpi-v13/icon_zoom_on.png
+SHA1-Digest: fOboRMfSbe4lz9XJwS0Y6PezhkA=
+
+Name: res/drawable-xlarge-mdpi-v4/btn_check_on_focused_holo_dark.png
+SHA1-Digest: 2goC03FowO9eSWNoRmlB4G7k55Q=
+
+Name: res/drawable-xlarge-xhdpi-v4/thumbnail_frame.png
+SHA1-Digest: D3zgYutXEzoT9TBj2qxLsmtAM80=
+
+Name: res/drawable-sw600dp-hdpi-v13/notify_signal_tv_04.png
+SHA1-Digest: tuFU3FSibQP6x2v5TUd71XlWiL8=
+
+Name: res/drawable-hdpi-v4/textfield_disabled_holo_dark.9.png
+SHA1-Digest: je5zoWa4Tl6D3ELLJvTNnNcJU3I=
+
+Name: res/drawable-xlarge-hdpi-v4/notify_battery_tv_charge_09.png
+SHA1-Digest: Xp8iAYYKCuJz1+aHHp0CzEOQH1w=
+
+Name: res/drawable-mdpi-v4/btn_common.9.png
+SHA1-Digest: dI5gQo3hd10IRtyq7PbcfhWQVnQ=
+
+Name: res/drawable-mdpi-v4/signal_4.png
+SHA1-Digest: G8zJKe14n9CFEYQaAGk3tAcCbOs=
+
+Name: res/drawable-xhdpi-v4/signal_3.png
+SHA1-Digest: lqgBBVjPFePKG3YrfG5DKlgGg10=
+
+Name: res/menu-xlarge-v4/volume_bar_menu.xml
+SHA1-Digest: U5altI6yf5w1TSzwpf/zj+0st8Y=
+
+Name: res/drawable-xlarge-xhdpi-v4/notify_battery_tv_06.png
+SHA1-Digest: 0aOE58e5k0mlFGLMiQt2uuM5SAU=
+
+Name: res/drawable-xlarge-xhdpi-v4/icon_multiwindow_on.png
+SHA1-Digest: vuRHb/FJ8EAGFzeJgnU6atTiur4=
+

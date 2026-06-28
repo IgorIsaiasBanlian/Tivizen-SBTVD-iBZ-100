@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/menu_screenmode" android:showAsAction="always">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@id/menuitem_screenmode_landscape" android:title="@string/caption_landscape" />
+                <item android:id="@id/menuitem_screenmode_portrait" android:title="@string/caption_portrait" />
+                <item android:id="@id/menuitem_screenmode_auto" android:title="@string/caption_auto" />
+            </group>
+        </menu>
+    </item>
+</menu>

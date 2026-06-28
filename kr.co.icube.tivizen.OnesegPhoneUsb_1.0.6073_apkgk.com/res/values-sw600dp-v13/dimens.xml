@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="channel_item_left_margin">0.0dp</dimen>
+    <dimen name="file_thum_rightmargin">10.0dp</dimen>
+    <dimen name="file_thumb_width">88.0dp</dimen>
+    <dimen name="file_thumb_height">66.0dp</dimen>
+    <dimen name="file_icon_size">48.0dp</dimen>
+    <dimen name="file_icon_leftmargin">20.0dp</dimen>
+    <dimen name="file_item_topmargin">5.0dp</dimen>
+    <dimen name="file_item_bottommargin">5.0dp</dimen>
+    <dimen name="file_glow_icon_width">28.0dp</dimen>
+    <dimen name="file_glow_icon_height">28.0dp</dimen>
+</resources>

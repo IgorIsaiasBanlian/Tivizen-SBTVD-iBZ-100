@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:id="@id/controller" android:background="@drawable/bg_controller" android:layout_width="match_parent" android:layout_height="80.0dp">
+        <ImageButton android:id="@id/btn_back" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/back_button" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <ImageButton android:id="@id/btn_scroll_to_top" android:background="@android:color/transparent" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/scroll_to_top_button" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/topbar" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/btn_scroll_to_top" android:layout_toRightOf="@id/btn_back" android:layout_centerVertical="true">
+            <TextView android:textColor="@color/C_Orange1" android:gravity="center" android:id="@id/program_title" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="BBBBB" style="@style/F26B" />
+            <TextView android:textColor="@color/C_Gray5" android:gravity="center" android:layout_gravity="center" android:id="@id/channel_title" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HHH" style="@style/F20" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ScrollView android:paddingLeft="20.0dp" android:paddingTop="13.0dp" android:paddingRight="20.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textColor="@color/C_Gray3" android:layout_gravity="top" android:id="@id/program_description" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="5.0dp" style="@style/EpgItemSynopsis" />
+    </ScrollView>
+</LinearLayout>

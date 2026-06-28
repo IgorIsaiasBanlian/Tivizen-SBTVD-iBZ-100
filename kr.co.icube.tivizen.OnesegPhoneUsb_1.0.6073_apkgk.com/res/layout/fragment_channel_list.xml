@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="48.0dp">
+        <LinearLayout android:orientation="horizontal" android:id="@id/edit_ok_cancel_area" android:background="@android:color/transparent" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textColor="@color/C_Gray1" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/channel_edit_ok_text" android:background="@drawable/button_bar" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/caption_ok" android:layout_weight="1.0" style="@style/Small" />
+            <TextView android:textColor="@color/C_Gray1" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/channel_edit_cancel_text" android:background="@drawable/button_bar" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/caption_cancel" android:layout_weight="1.0" style="@style/Small" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/file_edit_complete_area" android:background="@android:color/transparent" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textColor="@color/C_Gray1" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/file_edit_complete_text" android:background="@drawable/button_bar" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/caption_edit_done" style="@style/Small" />
+        </LinearLayout>
+        <RelativeLayout android:gravity="center" android:id="@id/controller_file_only" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textColor="@color/C_Gray2" android:gravity="center|bottom" android:id="@id/txt_file_recored_only" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="42.0dp" style="@style/F27B" />
+            <ImageView android:id="@id/file_select_tab_background_recored_only" android:background="@color/C_Orange1" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_below="@id/txt_file_recored_only" />
+            <ImageView android:background="@color/C_Orange1" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_below="@id/file_select_tab_background_recored_only" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/controller" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:weightSum="1.0">
+            <RelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@id/tv_tab" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="48.0dp" android:layout_weight="0.333">
+                <TextView android:textColor="@color/C_Gray2" android:gravity="center" android:id="@id/txt_tv" android:background="@drawable/tab_touch" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="6.0dp" style="@style/F27B" />
+                <ImageView android:id="@id/tv_basic_background" android:background="@color/C_Orange1" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_alignParentBottom="true" />
+                <ImageView android:id="@id/tv_select_tab_background" android:background="@color/C_Orange1" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_above="@id/tv_basic_background" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@id/radio_tab" android:layout_width="0.0dp" android:layout_height="48.0dp" android:layout_weight="0.333">
+                <TextView android:textColor="@color/C_Gray2" android:gravity="center" android:id="@id/txt_radio" android:background="@drawable/tab_touch" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="6.0dp" style="@style/F27B" />
+                <ImageView android:id="@id/radio_basic_background" android:background="@color/C_Orange1" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_alignParentBottom="true" />
+                <ImageView android:id="@id/radio_select_tab_background" android:background="@color/C_Orange1" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_above="@id/radio_basic_background" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@id/file_tab" android:layout_width="0.0dp" android:layout_height="48.0dp" android:layout_weight="0.333">
+                <TextView android:textColor="@color/C_Gray2" android:gravity="center" android:id="@id/txt_file" android:background="@drawable/tab_touch" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="6.0dp" style="@style/F27B" />
+                <ImageView android:id="@id/file_basic_background" android:background="@color/C_Orange1" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_alignParentBottom="true" />
+                <ImageView android:id="@id/file_select_tab_background" android:background="@color/C_Orange1" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_above="@id/file_basic_background" />
+            </RelativeLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <kr.co.icube.tivizen.DvbtEuPhoneWifi.ui.ReorderableListView android:id="@id/list_view" android:fadingEdgeLength="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="12.0dp" android:listSelector="@drawable/channel_listview_cell_background" android:cacheColorHint="#00000000" android:divider="@android:color/transparent" android:dividerHeight="0.0dp" />
+</LinearLayout>

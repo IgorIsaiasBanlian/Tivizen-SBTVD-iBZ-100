@@ -1,0 +1,2415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">tivizen</string>
+    <string name="app_name_v7">V7 DVB-T</string>
+    <string name="app_name_dvbc">tivizen</string>
+    <string name="app_name_androidt2">tivizenT2</string>
+    <string name="firmware_file_name_icube_wifi">firmware_icube_wifi</string>
+    <string name="firmware_version_icube_wifi">2.1.571</string>
+    <string name="app_name_for_google">Tivizen DVB-T Wi-Fi</string>
+    <string name="app_name_dvbc_for_google">Tivizen DVB-C Wi-Fi</string>
+    <string name="app_name_v7_for_google">V7 DVB-T Tuner</string>
+    <string name="app_name_brazil_for_google">tivizen SBTVD Wi-Fi</string>
+    <string name="properties_broadcast_standard">DVB-T</string>
+    <string name="properties_broadcast_standard_dvbc">DVB-C</string>
+    <string name="properties_broadcast_standard_sbtvd">SBTVD</string>
+    <string name="qaa">Original Audio</string>
+    <string name="united_string_filename">D:\\Tivizen\\Document\\String\\Jabulani_String_20130724.xlsm</string>
+    <string name="uid_caption_channel_scan_ko">채널 스캔</string>
+    <string name="uid_caption_channel_scan_ja">チャンネルスキャン</string>
+    <string name="uid_caption_channel_scan_en">Scan Channels</string>
+    <string name="uid_caption_channel_scan_de">Kanalsuchlauf</string>
+    <string name="uid_caption_channel_scan_it">Esegui scansione canali</string>
+    <string name="uid_caption_channel_scan_fr">Rechercher les chaînes</string>
+    <string name="uid_caption_channel_scan_pl">Wyszukaj kanały</string>
+    <string name="uid_caption_channel_scan_pt">Verificar canais</string>
+    <string name="uid_caption_channel_scan_es">Verificar canales</string>
+    <string name="uid_caption_channel_scan_zh_TW">掃描頻道</string>
+    <string name="uid_caption_channel_found_ko">스캔한 채널</string>
+    <string name="uid_caption_channel_found_ja">チャンネル数</string>
+    <string name="uid_caption_channel_found_en">Channels found</string>
+    <string name="uid_caption_channel_found_de">Gefundene Kanäle</string>
+    <string name="uid_caption_channel_found_it">Canali trovati</string>
+    <string name="uid_caption_channel_found_fr">Chaînes trouvées</string>
+    <string name="uid_caption_channel_found_pl">Znalezione kanały</string>
+    <string name="uid_caption_channel_found_pt">Canais encontrados</string>
+    <string name="uid_caption_channel_found_es">Canales encontrados</string>
+    <string name="uid_caption_channel_found_zh_TW">找到的頻道</string>
+    <string name="uid_caption_scan_method_ko">채널 스캔 방법</string>
+    <string name="uid_caption_scan_method_ja">現在チャネルスキャン方法</string>
+    <string name="uid_caption_scan_method_en">Channel Scanning Method</string>
+    <string name="uid_caption_scan_method_de">Kanalabtastverfahren</string>
+    <string name="uid_caption_scan_method_it">Modalità scansione canali</string>
+    <string name="uid_caption_scan_method_fr">Méthode de recherche des chaînes</string>
+    <string name="uid_caption_scan_method_pl">Metoda wyszukiwania kanałów</string>
+    <string name="uid_caption_scan_method_pt">Método de verificação de canais</string>
+    <string name="uid_caption_scan_method_es">Metodo de verificación de canales</string>
+    <string name="uid_caption_scan_method_zh_TW">頻道掃描方式</string>
+    <string name="uid_caption_scan_ko">스캔</string>
+    <string name="uid_caption_scan_ja">スキャン</string>
+    <string name="uid_caption_scan_en">Scan</string>
+    <string name="uid_caption_scan_de">Suchlauf</string>
+    <string name="uid_caption_scan_it">Esegui scansione</string>
+    <string name="uid_caption_scan_fr">Rechercher</string>
+    <string name="uid_caption_scan_pl">Wyszukaj</string>
+    <string name="uid_caption_scan_pt">Verificar</string>
+    <string name="uid_caption_scan_es">Verificar</string>
+    <string name="uid_caption_scan_zh_TW">掃描</string>
+    <string name="uid_caption_select_country_ko">국가 선택</string>
+    <string name="uid_caption_select_country_en">Select the Country</string>
+    <string name="uid_caption_select_country_de">Land auswählen</string>
+    <string name="uid_caption_select_country_it">Seleziona la nazione</string>
+    <string name="uid_caption_select_country_fr">Sélection du pays</string>
+    <string name="uid_caption_select_country_pl">Wybór kraju</string>
+    <string name="uid_caption_select_country_pt">Selecione o país</string>
+    <string name="uid_caption_select_country_es">Seleccione el país</string>
+    <string name="uid_caption_select_country_zh_TW">選擇國家/地區</string>
+    <string name="uid_caption_select_transponder_ko">트랜스폰더 선택</string>
+    <string name="uid_caption_select_transponder_en">Select the transponder</string>
+    <string name="uid_caption_select_transponder_de">Transponder auswählen</string>
+    <string name="uid_caption_select_transponder_it">Seleziona la transponder</string>
+    <string name="uid_caption_select_transponder_fr">Sélection du transpondeur</string>
+    <string name="uid_caption_select_transponder_pl">Wybór transponder</string>
+    <string name="uid_caption_select_transponder_pt">Selecione o transponder</string>
+    <string name="uid_caption_select_transponder_es">Seleccione el transpondedor</string>
+    <string name="uid_caption_select_transponder_zh_TW">選擇脈沖轉發器</string>
+    <string name="uid_caption_auto_ko">자동</string>
+    <string name="uid_caption_auto_ja">自動</string>
+    <string name="uid_caption_auto_en">Auto</string>
+    <string name="uid_caption_auto_de">Auto</string>
+    <string name="uid_caption_auto_it">Automatica</string>
+    <string name="uid_caption_auto_fr">Automatique</string>
+    <string name="uid_caption_auto_pl">Automatycznie</string>
+    <string name="uid_caption_auto_pt">Auto.</string>
+    <string name="uid_caption_auto_es">Auto.</string>
+    <string name="uid_caption_auto_zh_TW">自動</string>
+    <string name="uid_caption_manual_ko">수동</string>
+    <string name="uid_caption_manual_ja">手動</string>
+    <string name="uid_caption_manual_en">Manual</string>
+    <string name="uid_caption_manual_de">Manuell</string>
+    <string name="uid_caption_manual_it">Manuale</string>
+    <string name="uid_caption_manual_fr">Manuelle</string>
+    <string name="uid_caption_manual_pl">Ręcznie</string>
+    <string name="uid_caption_manual_pt">Manual</string>
+    <string name="uid_caption_manual_es">Manual</string>
+    <string name="uid_caption_manual_zh_TW">手動</string>
+    <string name="uid_caption_auto_scan_ko">자동 채널 스캔</string>
+    <string name="uid_caption_auto_scan_ja">自動チャンネルスキャン</string>
+    <string name="uid_caption_auto_scan_en">Auto Channel Scan</string>
+    <string name="uid_caption_auto_scan_de">Automatischer Kanalsuchlauf</string>
+    <string name="uid_caption_auto_scan_it">Scansione canali automatica</string>
+    <string name="uid_caption_auto_scan_fr">Recherche automatique des chaînes</string>
+    <string name="uid_caption_auto_scan_pl">Automatyczne wyszukiwanie kanałów</string>
+    <string name="uid_caption_auto_scan_pt">Verificação auto. de canais</string>
+    <string name="uid_caption_auto_scan_es">Verificación auto. de canales</string>
+    <string name="uid_caption_auto_scan_zh_TW">自動頻道掃描</string>
+    <string name="uid_caption_ok_ko">확인</string>
+    <string name="uid_caption_ok_ja">OK</string>
+    <string name="uid_caption_ok_en">OK</string>
+    <string name="uid_caption_ok_de">OK</string>
+    <string name="uid_caption_ok_it">OK</string>
+    <string name="uid_caption_ok_fr">OK</string>
+    <string name="uid_caption_ok_pl">OK</string>
+    <string name="uid_caption_ok_pt">OK</string>
+    <string name="uid_caption_ok_es">OK</string>
+    <string name="uid_caption_ok_zh_TW">OK</string>
+    <string name="uid_caption_stop_ko">정지</string>
+    <string name="uid_caption_stop_ja">終了</string>
+    <string name="uid_caption_stop_en">Stop</string>
+    <string name="uid_caption_stop_de">Schließen</string>
+    <string name="uid_caption_stop_it">Chiudi</string>
+    <string name="uid_caption_stop_fr">Arrêter</string>
+    <string name="uid_caption_stop_pl">Zamknij</string>
+    <string name="uid_caption_stop_pt">Parar</string>
+    <string name="uid_caption_stop_es">Parar</string>
+    <string name="uid_caption_stop_zh_TW">關閉</string>
+    <string name="uid_caption_cancel_ko">취소</string>
+    <string name="uid_caption_cancel_ja">キャンセル</string>
+    <string name="uid_caption_cancel_en">Cancel</string>
+    <string name="uid_caption_cancel_de">Abbrechen</string>
+    <string name="uid_caption_cancel_it">Annulla</string>
+    <string name="uid_caption_cancel_fr">Annuler</string>
+    <string name="uid_caption_cancel_pl">Anuluj</string>
+    <string name="uid_caption_cancel_pt">Cancelar</string>
+    <string name="uid_caption_cancel_es">Cancelar</string>
+    <string name="uid_caption_cancel_zh_TW">取消</string>
+    <string name="uid_caption_scan_done_ko">채널 스캔 완료</string>
+    <string name="uid_caption_scan_done_ja">チャンネルスキャン完了</string>
+    <string name="uid_caption_scan_done_en">Scan Completed</string>
+    <string name="uid_caption_scan_done_de">Suchlauf abgeschlossen</string>
+    <string name="uid_caption_scan_done_it">Scansione completata</string>
+    <string name="uid_caption_scan_done_fr">Recherche terminée</string>
+    <string name="uid_caption_scan_done_pl">Wyszukiwanie zakończone</string>
+    <string name="uid_caption_scan_done_pt">Verificação concluída</string>
+    <string name="uid_caption_scan_done_es">Verificación finalizada</string>
+    <string name="uid_caption_scan_done_zh_TW">掃描已完成</string>
+    <string name="uid_message_take_minutes_ko">이 작업은 수 분 이상 소요될 수 있습니다.</string>
+    <string name="uid_message_take_minutes_ja">この作業には数分かかることがあります。</string>
+    <string name="uid_message_take_minutes_en">This process may take a few minutes.</string>
+    <string name="uid_message_take_minutes_de">Dieser Vorgang kann einige Minuten dauern.</string>
+    <string name="uid_message_take_minutes_it">Questo processo potrebbe richiedere alcuni minuti.</string>
+    <string name="uid_message_take_minutes_fr">Ce processus peut prendre quelques minutes.</string>
+    <string name="uid_message_take_minutes_pl">Operacja może potrwać kilka minut.</string>
+    <string name="uid_message_take_minutes_pt">Esse processo pode levar alguns minutos.</string>
+    <string name="uid_message_take_minutes_es">Este proceso puede llevar algunos minutos.</string>
+    <string name="uid_message_take_minutes_zh_TW">此程序可能需要幾分鐘時間。</string>
+    <string name="uid_message_scanning_channels_ko">시청 가능한 채널을 스캔 중입니다.</string>
+    <string name="uid_message_scanning_channels_ja">視聴可能なチャンネルをスキャン中です。</string>
+    <string name="uid_message_scanning_channels_en">Scanning for available channels.</string>
+    <string name="uid_message_scanning_channels_de">Nach verfügbaren Kanälen wird gesucht.</string>
+    <string name="uid_message_scanning_channels_it">Ricerca canali disponibili in corso.</string>
+    <string name="uid_message_scanning_channels_fr">Recherche des chaînes disponibles.</string>
+    <string name="uid_message_scanning_channels_pl">Wyszukiwanie dostępnych kanałów.</string>
+    <string name="uid_message_scanning_channels_pt">Pesquisando canais disponíveis.</string>
+    <string name="uid_message_scanning_channels_es">Buscando canales disponibles.</string>
+    <string name="uid_message_scanning_channels_zh_TW">搜尋可用的頻道。</string>
+    <string name="uid_message_stopscan_ko">"채널 스캔을 중지하시겠습니까??
+지금까지 스캔한 채널로 목록을 생성합니다."</string>
+    <string name="uid_message_stopscan_ja">"チャンネルスキャンを中止しますか？
+スキャンされたチャンネルでリストを生成します。"</string>
+    <string name="uid_message_stopscan_en">"Do you want to stop channel scanning?
+Create a list of the channels scanned so far."</string>
+    <string name="uid_message_stopscan_de">"Möchten Sie den Kanalsuchlauf beenden?
+Erstellen Sie eine Liste mit den bisher gefundenen Kanälen."</string>
+    <string name="uid_message_stopscan_it">"Interrompere la scansione dei canali?
+Crea un elenco dei canali trovati durante la scansione."</string>
+    <string name="uid_message_stopscan_fr">"Voulez-vous arrêter la recherche des chaînes?
+Créer une liste des chaînes recherchées jusqu'à présent."</string>
+    <string name="uid_message_stopscan_pt">"Deseja parar a verificação de canais?
+Criar uma lista dos canais verificados até o momento."</string>
+    <string name="uid_message_stopscan_pl">"Czy przerwać wyszukiwanie kanałów?
+Utwórz listę już znalezionych kanałów."</string>
+    <string name="uid_message_stopscan_es">"Desea parar la verificación de canales?
+Crear una lista de canales verificados hasta el momento."</string>
+    <string name="uid_message_stopscan_zh_TW">"您要停止頻道掃描嗎？
+請建立一份目前為止所掃描到的頻道的清單。"</string>
+    <string name="uid_message_no_channel_scaned_ko">시청 가능한 채널이 없습니다. 다시 채널 스캔을 하시겠습니까?</string>
+    <string name="uid_message_no_channel_scaned_ja">視聴可能なチャンネルがありません。 もう一度スキャンしますか？</string>
+    <string name="uid_message_no_channel_scaned_en">No channels available. Do you want to rescan?</string>
+    <string name="uid_message_no_channel_scaned_de">Keine Kanäle verfügbar. Möchten Sie den Kanalsuchlauf wiederholen?</string>
+    <string name="uid_message_no_channel_scaned_it">Nessun canale disponibile. Eseguire una nuova scansione?</string>
+    <string name="uid_message_no_channel_scaned_fr">Aucune chaîne disponible. Voulez-vous effectuer une nouvelle recherche?</string>
+    <string name="uid_message_no_channel_scaned_pl">"Brak dostępnych kanałów.
+Czy ponowić wyszukiwanie?"</string>
+    <string name="uid_message_no_channel_scaned_pt">Nenhum canal disponível. Deseja verificar novamente?</string>
+    <string name="uid_message_no_channel_scaned_es">Ningún canal disponible. Desea verificar nuevamente?</string>
+    <string name="uid_message_no_channel_scaned_zh_TW">沒有可用的頻道，您要重新掃描嗎？</string>
+    <string name="uid_message_cancel_scan_ko">채널 스캔을 취소하시겠습니까?</string>
+    <string name="uid_message_cancel_scan_ja">スキャンを中止しますか？</string>
+    <string name="uid_message_cancel_scan_en">Do you want to cancel the channel scanning operation?</string>
+    <string name="uid_message_cancel_scan_de">Möchten Sie den Kanalsuchlauf abbrechen?</string>
+    <string name="uid_message_cancel_scan_it">Annullare la scansione dei canali?</string>
+    <string name="uid_message_cancel_scan_fr">Voulez-vous annuler la recherche de chaînes?</string>
+    <string name="uid_message_cancel_scan_pl">Czy przerwać proces wyszukiwania kanałów?</string>
+    <string name="uid_message_cancel_scan_pt">Deseja cancelar a operação de verificação de canais?</string>
+    <string name="uid_message_cancel_scan_es">Desea cancelar la operación de verificación de canales?</string>
+    <string name="uid_message_cancel_scan_zh_TW">您要取消頻道掃描作業嗎？</string>
+    <string name="uid_message_no_channel_available_ko">시청 가능한 채널이 없습니다.</string>
+    <string name="uid_message_no_channel_available_ja">視聴可能なチャンネルがありません</string>
+    <string name="uid_message_no_channel_available_en">No channel is available.</string>
+    <string name="uid_message_no_channel_available_de">Kein Kanal verfügbar.</string>
+    <string name="uid_message_no_channel_available_it">Nessun canale disponibile.</string>
+    <string name="uid_message_no_channel_available_fr">Aucune chaîne disponible.</string>
+    <string name="uid_message_no_channel_available_pl">Brak dostępnych kanałów.</string>
+    <string name="uid_message_no_channel_available_pt">Nenhum canal disponível.</string>
+    <string name="uid_message_no_channel_available_es">Ningún canal disponíble.</string>
+    <string name="uid_message_no_channel_available_zh_TW">沒有可用的頻道。</string>
+    <string name="uid_caption_no_signal_ko">TV 신호를 찾을 수 없음</string>
+    <string name="uid_caption_no_signal_ja">電波を受信できません</string>
+    <string name="uid_caption_no_signal_en">No TV signal available</string>
+    <string name="uid_caption_no_signal_de">Kein TV-Signal verfügbar</string>
+    <string name="uid_caption_no_signal_it">Nessun segnale TV disponibile</string>
+    <string name="uid_caption_no_signal_fr">Aucun signal TV disponible</string>
+    <string name="uid_caption_no_signal_pl">Brak sygnału TV</string>
+    <string name="uid_caption_no_signal_pt">Nenhum sinal de TV disponível</string>
+    <string name="uid_caption_no_signal_es">Ningúna señal de TV disponíble</string>
+    <string name="uid_caption_no_signal_zh_TW">沒有可用的電視訊號</string>
+    <string name="uid_caption_no_signal_2_ko">신호를 찾을 수 없음</string>
+    <string name="uid_caption_no_signal_2_en">No signal available</string>
+    <string name="uid_caption_no_signal_2_de">Kein Signal verfügbar</string>
+    <string name="uid_caption_no_signal_2_it">Nessun segnale disponibile</string>
+    <string name="uid_caption_no_signal_2_fr">Aucun signal disponible</string>
+    <string name="uid_caption_no_signal_2_pl">Brak sygnału</string>
+    <string name="uid_caption_no_signal_2_pt">Nenhum sinal disponível</string>
+    <string name="uid_caption_no_signal_2_es">Ningúna señal disponíble</string>
+    <string name="uid_caption_no_signal_2_zh_TW">沒有可用的訊號</string>
+    <string name="uid_caption_edit_ko">편집</string>
+    <string name="uid_caption_edit_ja">編集</string>
+    <string name="uid_caption_edit_en">Edit</string>
+    <string name="uid_caption_edit_de">Bearbeiten</string>
+    <string name="uid_caption_edit_it">Modifica</string>
+    <string name="uid_caption_edit_fr">Modifier</string>
+    <string name="uid_caption_edit_pl">Edytuj</string>
+    <string name="uid_caption_edit_pt">Editar</string>
+    <string name="uid_caption_edit_es">Editar</string>
+    <string name="uid_caption_edit_zh_TW">編輯</string>
+    <string name="uid_caption_channels_ko">채널</string>
+    <string name="uid_caption_channels_en">Channels</string>
+    <string name="uid_caption_channels_de">Kanäle</string>
+    <string name="uid_caption_channels_it">Canali</string>
+    <string name="uid_caption_channels_fr">Chaînes</string>
+    <string name="uid_caption_channels_pl">Kanały</string>
+    <string name="uid_caption_channels_pt">Canais</string>
+    <string name="uid_caption_channels_es">Canales</string>
+    <string name="uid_caption_channels_zh_TW">頻道</string>
+    <string name="uid_caption_about_ko">정보</string>
+    <string name="uid_caption_about_ja">情報</string>
+    <string name="uid_caption_about_en">About</string>
+    <string name="uid_caption_about_de">Info</string>
+    <string name="uid_caption_about_it">Info</string>
+    <string name="uid_caption_about_fr">À propos de</string>
+    <string name="uid_caption_about_pl">O urządzeniu</string>
+    <string name="uid_caption_about_pt">Sobre</string>
+    <string name="uid_caption_about_es">Sobre</string>
+    <string name="uid_caption_about_zh_TW">關於</string>
+    <string name="uid_caption_audio_main_ko">주음성</string>
+    <string name="uid_caption_audio_main_ja">主音声</string>
+    <string name="uid_caption_audio_main_en">Main Audio</string>
+    <string name="uid_caption_audio_main_de">Primärton</string>
+    <string name="uid_caption_audio_main_it">Audio principale</string>
+    <string name="uid_caption_audio_main_fr">Audio principal</string>
+    <string name="uid_caption_audio_main_pl">Dźwięk główny</string>
+    <string name="uid_caption_audio_main_pt">Áudio principal</string>
+    <string name="uid_caption_audio_main_es">Audio principal</string>
+    <string name="uid_caption_audio_main_zh_TW">主畫面</string>
+    <string name="uid_caption_audio_sub_ko">부음성</string>
+    <string name="uid_caption_audio_sub_ja">副音声</string>
+    <string name="uid_caption_audio_sub_en">Sub-Audio</string>
+    <string name="uid_caption_audio_sub_de">Zusatzton</string>
+    <string name="uid_caption_audio_sub_it">Audio secondario</string>
+    <string name="uid_caption_audio_sub_fr">Audio secondaire</string>
+    <string name="uid_caption_audio_sub_pl">Dźwięk dodatkowy</string>
+    <string name="uid_caption_audio_sub_pt">Áudio secundário</string>
+    <string name="uid_caption_audio_sub_es">Audio secundario</string>
+    <string name="uid_caption_audio_sub_zh_TW">副畫面</string>
+    <string name="uid_caption_audio_both_ko">주/부음성</string>
+    <string name="uid_caption_audio_both_ja">主/副音声</string>
+    <string name="uid_caption_audio_both_en">Main/Sub Audio</string>
+    <string name="uid_caption_audio_both_de">Primär-/Zusatzton</string>
+    <string name="uid_caption_audio_both_it">Audio principale/secondario</string>
+    <string name="uid_caption_audio_both_fr">Audio principal/secondaire</string>
+    <string name="uid_caption_audio_both_pl">Dźwięk główny/dodatkowy</string>
+    <string name="uid_caption_audio_both_pt">Áudio principal/secundário</string>
+    <string name="uid_caption_audio_both_es">Audio principal/secundario</string>
+    <string name="uid_caption_audio_both_zh_TW">主畫面 + 副畫面</string>
+    <string name="uid_caption_subtitle_on_ko">자막 온</string>
+    <string name="uid_caption_subtitle_on_ja">字幕オン</string>
+    <string name="uid_caption_subtitle_on_en">Caption On</string>
+    <string name="uid_caption_subtitle_on_de">Untertitel Ein</string>
+    <string name="uid_caption_subtitle_on_it">Sottotitoli On</string>
+    <string name="uid_caption_subtitle_on_fr">Sous-titres activés</string>
+    <string name="uid_caption_subtitle_on_pl">Napisy włączone</string>
+    <string name="uid_caption_subtitle_on_pt">Legenda Ativado</string>
+    <string name="uid_caption_subtitle_on_es">Leyenda Activado</string>
+    <string name="uid_caption_subtitle_on_zh_TW">顯示字幕</string>
+    <string name="uid_caption_subtitle_off_ko">자막 오프</string>
+    <string name="uid_caption_subtitle_off_ja">字幕オフ</string>
+    <string name="uid_caption_subtitle_off_en">Caption Off</string>
+    <string name="uid_caption_subtitle_off_de">Untertitel Aus</string>
+    <string name="uid_caption_subtitle_off_it">Sottotitoli Off</string>
+    <string name="uid_caption_subtitle_off_fr">Sous-titres désactivés</string>
+    <string name="uid_caption_subtitle_off_pl">Napisy wyłączone</string>
+    <string name="uid_caption_subtitle_off_pt">Legenda Inativo</string>
+    <string name="uid_caption_subtitle_off_es">Leyenda Inactivo</string>
+    <string name="uid_caption_subtitle_off_zh_TW">關閉字幕</string>
+    <string name="uid_caption_landscape_ko">가로</string>
+    <string name="uid_caption_landscape_ja">横</string>
+    <string name="uid_caption_landscape_en">Landscape</string>
+    <string name="uid_caption_landscape_de">Querformat</string>
+    <string name="uid_caption_landscape_it">Orizzontale</string>
+    <string name="uid_caption_landscape_fr">Paysage</string>
+    <string name="uid_caption_landscape_pl">Krajobraz</string>
+    <string name="uid_caption_landscape_pt">Paisagem</string>
+    <string name="uid_caption_landscape_es">Paisaje</string>
+    <string name="uid_caption_landscape_zh_TW">橫向</string>
+    <string name="uid_caption_portrait_ko">세로</string>
+    <string name="uid_caption_portrait_ja">縦</string>
+    <string name="uid_caption_portrait_en">Portrait</string>
+    <string name="uid_caption_portrait_de">Hochformat</string>
+    <string name="uid_caption_portrait_it">Verticale</string>
+    <string name="uid_caption_portrait_fr">Portrait</string>
+    <string name="uid_caption_portrait_pl">Portret</string>
+    <string name="uid_caption_portrait_pt">Retrato</string>
+    <string name="uid_caption_portrait_es">Retrato</string>
+    <string name="uid_caption_portrait_zh_TW">直向</string>
+    <string name="uid_caption_edit_done_ko">편집 완료</string>
+    <string name="uid_caption_edit_done_ja">編集完了</string>
+    <string name="uid_caption_edit_done_en">Editing Completed</string>
+    <string name="uid_caption_edit_done_de">Bearbeitung abgeschlossen</string>
+    <string name="uid_caption_edit_done_it">Modifica completata</string>
+    <string name="uid_caption_edit_done_fr">Modification terminée</string>
+    <string name="uid_caption_edit_done_pl">Edycja zakończona</string>
+    <string name="uid_caption_edit_done_pt">Edição concluída</string>
+    <string name="uid_caption_edit_done_es">Edición finalizada</string>
+    <string name="uid_caption_edit_done_zh_TW">編輯已完成</string>
+    <string name="uid_caption_firmware_update_ko">폄웨어 업데이트</string>
+    <string name="uid_caption_firmware_update_ja">ファームウェアアップデート</string>
+    <string name="uid_caption_firmware_update_en">Firmware Update</string>
+    <string name="uid_caption_firmware_update_de">Firmware-Aktualisierung</string>
+    <string name="uid_caption_firmware_update_it">Aggiornamento firmware</string>
+    <string name="uid_caption_firmware_update_fr">Mise à jour du micrologiciel</string>
+    <string name="uid_caption_firmware_update_pl">"Aktualizacja firmware'u"</string>
+    <string name="uid_caption_firmware_update_pt">Atualização de firmware</string>
+    <string name="uid_caption_firmware_update_es">Actualización de firmware</string>
+    <string name="uid_caption_firmware_update_zh_TW">韌體更新</string>
+    <string name="uid_message_firmware_update_started_ko">펌웨어 업데이트를 시작 합니다.</string>
+    <string name="uid_message_firmware_update_started_ja">ファームウェアのアップデートを開始します。</string>
+    <string name="uid_message_firmware_update_started_en">Start firmware upgrade.</string>
+    <string name="uid_message_firmware_update_started_de">Firmware-Aktualisierung starten.</string>
+    <string name="uid_message_firmware_update_started_it">Avvio aggiornamento firmware.</string>
+    <string name="uid_message_firmware_update_started_fr">Démarrez la mise à niveau du micrologiciel.</string>
+    <string name="uid_message_firmware_update_started_pl">"Rozpocznij aktualizację firmware'u."</string>
+    <string name="uid_message_firmware_update_started_pt">Iniciar atualização de firmware.</string>
+    <string name="uid_message_firmware_update_started_es">Iniciar actualización de firmware.</string>
+    <string name="uid_message_firmware_update_started_zh_TW">開始韌體升級。</string>
+    <string name="uid_message_not_enough_acc_batt_ko">액세서리의 배터리 전원이 부족합니다. 액세서리를 충전한 후 재시도 하십시오.</string>
+    <string name="uid_message_not_enough_acc_batt_en">"Your accessory's battery is low. Please try again after recharging your accessory."</string>
+    <string name="uid_message_not_enough_acc_batt_de">Der Akku des Geräts ist fast leer. Wiederholen Sie den Vorgang, nachdem Sie das Gerät geladen haben.</string>
+    <string name="uid_message_not_enough_acc_batt_it">"Batteria accessorio scarica. Riprova dopo aver caricato la batteria dell'accessorio."</string>
+    <string name="uid_message_not_enough_acc_batt_fr">"La charge de la batterie de votre accessoire est faible. Veuillez réessayer après avoir rechargé l'accessoire."</string>
+    <string name="uid_message_not_enough_acc_batt_pl">Poziom naładowania baterii dekodera jest niski. Ponów próbę po ponownym naładowaniu baterii.</string>
+    <string name="uid_message_not_enough_acc_batt_pt">A bateria de seu acessório está fraca. Tente novamente após recarregar o acessório.</string>
+    <string name="uid_message_not_enough_acc_batt_es">La batería de tu accesorio está baja. Intente nuevamente después de recargar el accesorio.</string>
+    <string name="uid_message_not_enough_acc_batt_zh_TW">本配件的電池電力過低，請在為配件充電之後再試一次。</string>
+    <string name="uid_message_not_enough_android_batt_ko">배터리 전원이 부족합니다. Android 단말을 충전한 후 재시도 하십시오.</string>
+    <string name="uid_message_not_enough_android_batt_ja">電源が不足しています。Android端末を充電して再度お試しください。</string>
+    <string name="uid_message_not_enough_android_batt_en">The battery power is low. Try again after charging your Android unit.</string>
+    <string name="uid_message_not_enough_android_batt_de">Die Batterieladung ist schwach. Wiederholen Sie den Vorgang, nachdem Sie Ihr Android-Gerät aufgeladen haben.</string>
+    <string name="uid_message_not_enough_android_batt_it">"La batteria è scarica. Riprova dopo aver caricato l'Android."</string>
+    <string name="uid_message_not_enough_android_batt_fr">La charge de la batterie est faible. Réessayez après avoir chargé votre unité Android.</string>
+    <string name="uid_message_not_enough_android_batt_pl">"Poziom naładowania baterii jest niski.
+Ponów próbę po naładowaniu urządzenia z systemem Android."</string>
+    <string name="uid_message_not_enough_android_batt_pt">A bateria está fraca. Tente novamente após recarregar sua unidade Android.</string>
+    <string name="uid_message_not_enough_android_batt_es">La batería está baja. Intente nuevamente después de recargar tu unidad Android.</string>
+    <string name="uid_message_not_enough_android_batt_zh_TW">電池電力不足，請將您的 Android 裝置充好電之後再試一次。</string>
+    <string name="uid_caption_firmware_update_failed_ko">업데이트 실패</string>
+    <string name="uid_caption_firmware_update_failed_ja">アップデート失敗</string>
+    <string name="uid_caption_firmware_update_failed_en">Update Failed</string>
+    <string name="uid_caption_firmware_update_failed_de">Aktualisierung fehlgeschlagen</string>
+    <string name="uid_caption_firmware_update_failed_it">Aggiornamento non riuscito</string>
+    <string name="uid_caption_firmware_update_failed_fr">Échec de la mise à jour</string>
+    <string name="uid_caption_firmware_update_failed_pl">Aktualizacja nie powiodła się</string>
+    <string name="uid_caption_firmware_update_failed_pt">Falha na atualização</string>
+    <string name="uid_caption_firmware_update_failed_es">Falla en la actualización</string>
+    <string name="uid_caption_firmware_update_failed_zh_TW">韌體更新失敗</string>
+    <string name="uid_message_restart_app_ko">앱을 종료한 후 다시 실행하십시오.</string>
+    <string name="uid_message_restart_app_ja">アプリを終了して再起動してください。</string>
+    <string name="uid_message_restart_app_en">Try again after closing the App.</string>
+    <string name="uid_message_restart_app_de">Wiederholen Sie den Vorgang, nachdem Sie die App geschlossen haben.</string>
+    <string name="uid_message_restart_app_it">"Riprova dopo aver chiuso l'App."</string>
+    <string name="uid_message_restart_app_fr">"Réessayez après avoir fermé l'application."</string>
+    <string name="uid_message_restart_app_pl">Ponownie uruchom aplikację.</string>
+    <string name="uid_message_restart_app_pt">Tente novamente após fechar o aplicativo.</string>
+    <string name="uid_message_restart_app_es">Intente nuevamente después de cerrar el aplicativo.</string>
+    <string name="uid_message_restart_app_zh_TW">關閉應用程式後再試一次。</string>
+    <string name="uid_message_restart_app_reboot_acc_ko">액세서리의 전원을 껐다 켠 후에 앱을 다시 실행하십시오.</string>
+    <string name="uid_message_restart_app_reboot_acc_ja">チューナーの電源を切って再起動してから、アプリを再起動してください。</string>
+    <string name="uid_message_restart_app_reboot_acc_en">Turn the accessory off and on, and then run the App.</string>
+    <string name="uid_message_restart_app_reboot_acc_de">Schalten Sie das Gerät aus und wieder ein, und führen Sie dann die App aus.</string>
+    <string name="uid_message_restart_app_reboot_acc_it">"Accendi e spegni l'accessorio, quindi avvia l'App."</string>
+    <string name="uid_message_restart_app_reboot_acc_fr">"Mettez l'accessoire hors tension puis sous tension, et exécutez l'application."</string>
+    <string name="uid_message_restart_app_reboot_acc_pl">Wyłącz dekoder, następnie włącz i uruchom aplikację.</string>
+    <string name="uid_message_restart_app_reboot_acc_pt">Desligue e ligue o acessório. Em seguida, execute o aplicativo.</string>
+    <string name="uid_message_restart_app_reboot_acc_es">Apague y prenda el accesorio. En seguida, ejecute el aplicativo.</string>
+    <string name="uid_message_restart_app_reboot_acc_zh_TW">關閉配件，然後再次開啟，以執行應用程式。</string>
+    <string name="uid_caption_firmware_updating_ko">펌웨어 업데이트 중</string>
+    <string name="uid_caption_firmware_updating_ja">ファームウェアアップデート中</string>
+    <string name="uid_caption_firmware_updating_en">Firmware Updating</string>
+    <string name="uid_caption_firmware_updating_de">Firmware wird aktualisiert</string>
+    <string name="uid_caption_firmware_updating_it">Aggiornamento firmware in corso</string>
+    <string name="uid_caption_firmware_updating_fr">Mise à jour du micrologiciel</string>
+    <string name="uid_caption_firmware_updating_pl">"Trwa aktualizacja firmware'u"</string>
+    <string name="uid_caption_firmware_updating_pt">Atualizando o firmware</string>
+    <string name="uid_caption_firmware_updating_es">Actualizando el firmware</string>
+    <string name="uid_caption_firmware_updating_zh_TW">韌體更新中</string>
+    <string name="uid_message_firmware_updating_ko">"액세서리의 펌웨어 업데이트를 완료할 때까지 기다리십시오.
+이 작업은 수 분 이상 소요될 수 있습니다."</string>
+    <string name="uid_message_firmware_updating_ja">"チューナーのファームウェアをアップデートしています。完了するまでしばらくお待ちください。
+この作業には数分かかることがあります。"</string>
+    <string name="uid_message_firmware_updating_en">"Wait a while until the firmware update for the accessory is finished.
+It may take a few minutes."</string>
+    <string name="uid_message_firmware_updating_de">"Warten Sie einen Augenblick, bis die Firmwareaktualisierung des Geräts abgeschlossen ist.
+Dies kann einige Minuten dauern."</string>
+    <string name="uid_message_firmware_updating_it">"Attendi il completo aggiornamento del firmware dell'accessorio.
+L'operazione potrebbe richiedere alcuni minuti."</string>
+    <string name="uid_message_firmware_updating_fr">"Patientez jusqu'à la fin de la mise à jour du micrologiciel de l'accessoire.
+Cela peut prendre quelques minutes."</string>
+    <string name="uid_message_firmware_updating_pl">"Poczekaj na zakończenie aktualizacji firmware'u.
+Może to potrwać kilka minut."</string>
+    <string name="uid_message_firmware_updating_pt">"Aguarde até que a atualização de firmware do acessório seja concluída.
+Isso pode levar alguns minutos."</string>
+    <string name="uid_message_firmware_updating_es">"Espere hasta que la actualización de firmware del accesorio sea finalizada.
+Esto puede llevar algunos minutos."</string>
+    <string name="uid_message_firmware_updating_zh_TW">"在配件的韌體更新完成之前，請稍候。
+可能需要幾分鐘時間。
+"</string>
+    <string name="uid_message_firmware_updating_2_ko">"액세서리의 펌웨어 업데이트를 완료할 때까지 기다리십시오.
+이 작업은 수 분 이상 소요될 수 있습니다.
+업데이트가 완료되면 액세서리 전원이 자동으로 꺼집니다. 업데이트 후에 액세서리의 전원을 다시 켜십시오."</string>
+    <string name="uid_message_firmware_updating_2_ja">"チューナーのファームウェアをアップデートしています。完了するまでしばらくお待ちください。
+この作業には数分かかることがあります。
+"</string>
+    <string name="uid_message_firmware_updating_2_en">"Wait a while until the firmware update for the accessory is finished.
+It may take a few minutes.
+The accessory power will be automatically off after updating. Please power the accessory on again after updating."</string>
+    <string name="uid_message_firmware_updating_2_de">"Warten Sie einen Augenblick, bis die Firmwareaktualisierung des Geräts abgeschlossen ist.
+Dies kann einige Minuten dauern.
+Die Zeit zum automatischen Ausschalten für das Zubehör kann nicht eingestellt werden. Überprüfen Sie, ob das Zubehör mit Strom versorgt wird."</string>
+    <string name="uid_message_firmware_updating_2_it">"Attendi il completo aggiornamento del firmware dell'accessorio.
+L'operazione potrebbe richiedere alcuni minuti.
+L'accessorio si spegnerà automaticamente dopo l'aggiornamento. Accendi nuovamente l'accessorio dopo l'aggiornamento."</string>
+    <string name="uid_message_firmware_updating_2_fr">"Patientez jusqu'à la fin de la mise à jour du micrologiciel de l'accessoire.
+Cela peut prendre quelques minutes.
+L'accessoire sera mis automatiquement hors tension après la mise à jour. Veuillez remettre l'accessoire sous tension après la mise à jour."</string>
+    <string name="uid_message_firmware_updating_2_pl">"Poczekaj na zakończenie aktualizacji firmware'u.
+Może to potrwać kilka minut.
+Po aktualizacji dekoder zostanie automatycznie wyłączony. Po zakończeniu aktualizacji ponownie włącz dekoder."</string>
+    <string name="uid_message_firmware_updating_2_pt">"Aguarde até que a atualização de firmware do acessório seja concluída.
+Isso pode levar alguns minutos.
+O dispositivo desliga automaticamente após atualizar. Ligue-o novamente após a atualização."</string>
+    <string name="uid_message_firmware_updating_2_es">"Espere hasta que la actualización de firmware del accesorio sea finalizada.
+Esto puede llevar algunos minutos.
+El dispositivo apaga automaticamente después de actualizar. Prendalo nuevamente después de la actualización."</string>
+    <string name="uid_message_firmware_updating_2_zh_TW">"在配件的韌體更新完成之前，請稍候。
+可能需要幾分鐘時間。
+配件電源會在更新後自動關閉。 請在更新後重新開啟配件的電源。"</string>
+    <string name="uid_message_firmware_updating_no_batt_ko">"액세서리의 펌웨어 업데이트를 완료할 때까지 기다리십시오.
+이 작업은 수 분 이상 소요될 수 있습니다.
+업데이트 중에는 전원 플러그를 뽑지 마십시오.
+업데이트가 완료되면 액세서리 전원이 자동으로 꺼졌다 켜집니다."</string>
+    <string name="uid_message_firmware_updating_no_batt_en">"Wait a while until the firmware update for the accessory is finished.
+It may take a few minutes.
+Do not pull the power plug during the update process.
+The accessory power will be automatically off and on again after updating."</string>
+    <string name="uid_message_firmware_updating_no_batt_de">"Warten Sie einen Augenblick, bis die Firmware-Aktualisierung des Geräts abgeschlossen ist.
+Dies kann einige Minuten dauern.
+Ziehen Sie während des Updates nicht den Netzstecker.
+Nach dem Update startet das Gerät automatisch neu."</string>
+    <string name="uid_message_firmware_updating_no_batt_it">"Attendi il completo aggiornamento del firmware dell'accessorio.
+L'operazione potrebbe richiedere alcuni minuti.
+Non staccare la spina durante l'aggiornamento.
+Il dispositivo si avvia automaticamente dopo l'aggiornamento."</string>
+    <string name="uid_message_firmware_updating_no_batt_fr">"Patientez jusqu'à la fin de la mise à jour du micrologiciel de l'accessoire.
+Cela peut prendre quelques minutes.
+Ne débranchez pas la fiche d'alimentation pendant l'opération de mise à jour.
+L'appareil démarre automatiquement après la mise à jour."</string>
+    <string name="uid_message_firmware_updating_no_batt_pl">"Poczekaj chwilę, aż firmware zakończy aktualizować twój osprzęt.
+Może to potrwać parę minut.
+Nie wyciągaj wtyczki zasilania podczas aktualizacji.
+Osprzęt zostanie automatyczne wyłączony i włączony po aktualizacji."</string>
+    <string name="uid_message_firmware_updating_no_batt_es">"Espere hasta que la actualización del firmware del accesorio sea finalizada.
+Esto puede llevar algunos minutos.
+No tire el enchufe durante la actualización.
+El dispositivo se reinicia automáticamente después de la actualización."</string>
+    <string name="uid_message_firmware_updating_no_batt_zh_TW">升級過程將會花一段時間，升級時不要拔掉電源，等到整個升級完成後，電源會自動關閉並再啟動。</string>
+    <string name="uid_caption_firmware_update_done_ko">업데이트 완료</string>
+    <string name="uid_caption_firmware_update_done_ja">アップデート完了</string>
+    <string name="uid_caption_firmware_update_done_en">Update Completed</string>
+    <string name="uid_caption_firmware_update_done_de">Aktualisierung abgeschlossen</string>
+    <string name="uid_caption_firmware_update_done_it">Aggiornamento terminato</string>
+    <string name="uid_caption_firmware_update_done_fr">Mise à jour terminée</string>
+    <string name="uid_caption_firmware_update_done_pl">Aktualizacja zakończona</string>
+    <string name="uid_caption_firmware_update_done_pt">Atualização concluída</string>
+    <string name="uid_caption_firmware_update_done_es">Actualización finalizada</string>
+    <string name="uid_caption_firmware_update_done_zh_TW">韌體更新已完成</string>
+    <string name="uid_message_turnon_acc_again_ko">액세서리를 다시 켜십시오.</string>
+    <string name="uid_message_turnon_acc_again_en">Turn the accessory on again.</string>
+    <string name="uid_message_turnon_acc_again_de">Schalten Sie das Gerät wieder ein.</string>
+    <string name="uid_message_turnon_acc_again_it">"Accendi nuovamente l'accessorio."</string>
+    <string name="uid_message_turnon_acc_again_fr">"Remettez l'accessoire sous tension."</string>
+    <string name="uid_message_turnon_acc_again_pl">Ponownie włącz dekoder.</string>
+    <string name="uid_message_turnon_acc_again_pt">Ligue o acessório novamente.</string>
+    <string name="uid_message_turnon_acc_again_es">Prenda el accesorio nuevamente.</string>
+    <string name="uid_message_turnon_acc_again_zh_TW">再次開啟配件。</string>
+    <string name="uid_message_connect_acc_again_ko">액세서리를 다시 꽂으십시오.</string>
+    <string name="uid_message_connect_acc_again_ja">チューナーを外して、再度差し込んでください。</string>
+    <string name="uid_message_connect_acc_again_en">Press [OK] button to close the app and plug in the accessory again.</string>
+    <string name="uid_message_connect_acc_again_de">Drücken Sie [OK], um die App zu schließen und stecken Sie das Zubehör erneut ein.</string>
+    <string name="uid_message_connect_acc_again_it">"Premi il pulsante [OK] per chiudere l'applicazione e collega di nuovo l'accessorio."</string>
+    <string name="uid_message_connect_acc_again_fr">"Appuyez sur le bouton [OK] pour fermer l'application et rebranchez l'accessoire."</string>
+    <string name="uid_message_connect_acc_again_pl">Odłącz dekoder, a następnie podłącz go ponownie.</string>
+    <string name="uid_message_connect_acc_again_pt">Desconecte e conecte o acessório novamente.</string>
+    <string name="uid_message_connect_acc_again_es">Pulse el botón [OK] para cerrar la aplicación y vuelva a enchufar el accesorio.</string>
+    <string name="uid_message_connect_acc_again_zh_TW">中斷與配件的連接，然後再次接上。</string>
+    <string name="uid_caption_exit_app_ko">앱 종료</string>
+    <string name="uid_caption_exit_app_ja">アプリ終了</string>
+    <string name="uid_caption_exit_app_en">Close App</string>
+    <string name="uid_caption_exit_app_de">App Schließen</string>
+    <string name="uid_caption_exit_app_it">Chiudi App</string>
+    <string name="uid_caption_exit_app_fr">"Fermer l'application"</string>
+    <string name="uid_caption_exit_app_pl">Zamknij aplikację</string>
+    <string name="uid_caption_exit_app_pt">Fechar aplicativo</string>
+    <string name="uid_caption_exit_app_es">Cerrar aplicativo</string>
+    <string name="uid_caption_exit_app_zh_TW">關閉應用程式</string>
+    <string name="uid_message_query_exit_app_ko">앱을 종료하시겠습니까?</string>
+    <string name="uid_message_query_exit_app_ja">らくデジを終了しますか？</string>
+    <string name="uid_message_query_exit_app_en">Do you want to close the App?</string>
+    <string name="uid_message_query_exit_app_de">Möchten Sie die App schließen?</string>
+    <string name="uid_message_query_exit_app_it">"Chiudere l'App?"</string>
+    <string name="uid_message_query_exit_app_fr">"Voulez-vous fermer l'application?"</string>
+    <string name="uid_message_query_exit_app_pl">Czy zamknąć aplikację?</string>
+    <string name="uid_message_query_exit_app_pt">Deseja fechar o aplicativo?</string>
+    <string name="uid_message_query_exit_app_es">Desea cerrar el aplicativo?</string>
+    <string name="uid_message_query_exit_app_zh_TW">您要關閉應用程式嗎？</string>
+    <string name="uid_caption_record_ko">녹화</string>
+    <string name="uid_caption_record_ja">録画</string>
+    <string name="uid_caption_record_en">Recording</string>
+    <string name="uid_caption_record_de">Aufnahme</string>
+    <string name="uid_caption_record_it">Registrazione in corso</string>
+    <string name="uid_caption_record_fr">Enregistrement</string>
+    <string name="uid_caption_record_pl">Nagrywanie</string>
+    <string name="uid_caption_record_pt">Gravando</string>
+    <string name="uid_caption_record_es">Grabando</string>
+    <string name="uid_caption_record_zh_TW">正在錄製</string>
+    <string name="uid_message_stop_record_ko">녹화를 중지하시겠습니까?</string>
+    <string name="uid_message_stop_record_ja">録画を停止しますか？</string>
+    <string name="uid_message_stop_record_en">Do you want to stop recording?</string>
+    <string name="uid_message_stop_record_de">Möchten Sie die Aufnahme beenden?</string>
+    <string name="uid_message_stop_record_it">Interrompere la registrazione?</string>
+    <string name="uid_message_stop_record_fr">"Voulez-vous arrêter l'enregistrement?"</string>
+    <string name="uid_message_stop_record_pl">Czy chcesz przerwać nagrywanie?</string>
+    <string name="uid_message_stop_record_pt">Deseja parar a gravação?</string>
+    <string name="uid_message_stop_record_es">Desea parar la grabación?</string>
+    <string name="uid_message_stop_record_zh_TW">您要停止錄製嗎？</string>
+    <string name="uid_caption_record_failed_ko">녹화 실패</string>
+    <string name="uid_caption_record_failed_ja">録画失敗</string>
+    <string name="uid_caption_record_failed_en">Recording Failed</string>
+    <string name="uid_caption_record_failed_de">Aufnahme fehlgeschlagen</string>
+    <string name="uid_caption_record_failed_it">Registrazione non riuscita</string>
+    <string name="uid_caption_record_failed_fr">"Échec de l'enregistrement"</string>
+    <string name="uid_caption_record_failed_pl">Nagrywanie nie powiodło się</string>
+    <string name="uid_caption_record_failed_pt">Falha na gravação</string>
+    <string name="uid_caption_record_failed_es">Falla en la grabación</string>
+    <string name="uid_caption_record_failed_zh_TW">錄製失敗</string>
+    <string name="uid_message_record_over_10sec_ko">최소 10초 이상 녹화하십시오.</string>
+    <string name="uid_message_record_over_10sec_ja">10秒以上録画してください。</string>
+    <string name="uid_message_record_over_10sec_en">You must record at least 10 seconds.</string>
+    <string name="uid_message_record_over_10sec_de">Die Aufnahme muss mindestens 10 Sekunden dauern.</string>
+    <string name="uid_message_record_over_10sec_it">"E' necessario registrare almeno 10 secondi."</string>
+    <string name="uid_message_record_over_10sec_fr">Vous devez enregistrer au moins 10 secondes.</string>
+    <string name="uid_message_record_over_10sec_pl">Nagranie powinno trwać co najmniej 10 sekund.</string>
+    <string name="uid_message_record_over_10sec_pt">Você deve gravar no mínimo 10 segundos.</string>
+    <string name="uid_message_record_over_10sec_es">Usted debe grabar un mínimo de 10 segundos.</string>
+    <string name="uid_message_record_over_10sec_zh_TW">您必須至少錄製10 秒鐘。</string>
+    <string name="uid_caption_stop_record_ko">녹화 중지</string>
+    <string name="uid_caption_stop_record_ja">録画停止</string>
+    <string name="uid_caption_stop_record_en">Recording Stop</string>
+    <string name="uid_caption_stop_record_de">Aufnahme beenden</string>
+    <string name="uid_caption_stop_record_it">Interruzione registrazione</string>
+    <string name="uid_caption_stop_record_fr">"Arrêt de l'enregistrement"</string>
+    <string name="uid_caption_stop_record_pl">Zatrzymanie nagrywania</string>
+    <string name="uid_caption_stop_record_pt">Gravação interrompida</string>
+    <string name="uid_caption_stop_record_es">Grabación interrumpida</string>
+    <string name="uid_caption_stop_record_zh_TW">錄製停止</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_ko">"중지 시간 %s
+TV 신호를 찾을 수 없어 녹화를 중지합니다."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_ja">"停止時間 %s
+テレビ信号を受信できないため、録画を停止します。"</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_en">"Stopped time %s
+Recording stopped due to no TV signal available."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_de">"Endzeit %s
+Aufnahme wurde wegen fehlendem TV-Signal beendet."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_it">"Orario interruzione %s
+La registrazione è stata interrotta per mancanza di segnale TV."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_fr">"Heure de l'arrêt %s
+Enregistrement arrêté en raison de l'absence d'un signal TV."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_pl">"Czas zatrzymania nagrywania %s
+Nagrywanie zostało zatrzymane z powodu braku sygnału TV."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_pt">"Hora da interrupção %s
+A gravação foi interrompida porque nenhum sinal de TV estava disponível."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_es">"Hora de la interrupción %s
+La grabación fue interrumpida porque ningúna señal de TV está disponible."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_zh_TW">"停止時間 %s
+由於沒有電視訊號，錄製已停止。"</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_ko">"중지 시간 %s
+신호를 찾을 수 없어 녹화를 중지합니다."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_en">"Stopped time %s
+Recording stopped due to no signal available."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_de">"Endzeit %s
+Aufnahme wurde wegen fehlendem Signal beendet."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_it">"Orario interruzione %s
+La registrazione è stata interrotta per mancanza di segnale."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_fr">"Heure de l'arrêt %s
+Enregistrement arrêté en raison de l'absence d'un signal."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_pl">"Czas zatrzymania nagrywania %s
+Nagrywanie zostało zatrzymane z powodu braku sygnału."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_pt">"Hora da interrupção %s
+A gravação foi interrompida porque nenhum sinal estava disponível."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_es">"Hora de la interrupción %s
+La grabación fue interrumpida porque ningúna señal está disponible."</string>
+    <string name="uid_message_record_stopped_signal_disp_dur_2_zh_TW">"停止時間 %s
+由於沒有訊號，錄製已停止。"</string>
+    <string name="uid_message_record_stopped_signal_ko">TV 신호를 찾을 수 없어 녹화를 중지합니다.</string>
+    <string name="uid_message_record_stopped_signal_ja">テレビ信号を受信できないため、録画を停止します。</string>
+    <string name="uid_message_record_stopped_signal_en">Recording stopped due to no TV signal available.</string>
+    <string name="uid_message_record_stopped_signal_de">Aufnahme wurde wegen fehlendem TV-Signal beendet.</string>
+    <string name="uid_message_record_stopped_signal_it">La registrazione è stata interrotta per mancanza di segnale TV.</string>
+    <string name="uid_message_record_stopped_signal_fr">"Enregistrement arrêté en raison de l'absence d'un signal TV."</string>
+    <string name="uid_message_record_stopped_signal_pl">Nagrywanie zostało zatrzymane z powodu braku sygnału TV.</string>
+    <string name="uid_message_record_stopped_signal_pt">A gravação foi interrompida porque nenhum sinal de TV estava disponível.</string>
+    <string name="uid_message_record_stopped_signal_es">La grabación fue interrumpida porque ningúna señal de TV está disponíble.</string>
+    <string name="uid_message_record_stopped_signal_zh_TW">由於沒有電視訊號，錄製已停止。</string>
+    <string name="uid_message_record_stopped_signal_2_ko">신호를 찾을 수 없어 녹화를 중지합니다.</string>
+    <string name="uid_message_record_stopped_signal_2_en">Recording stopped due to no signal available.</string>
+    <string name="uid_message_record_stopped_signal_2_de">Aufnahme wurde wegen fehlendem Signal beendet.</string>
+    <string name="uid_message_record_stopped_signal_2_it">La registrazione è stata interrotta per mancanza di segnale.</string>
+    <string name="uid_message_record_stopped_signal_2_fr">"Enregistrement arrêté en raison de l'absence d'un signal."</string>
+    <string name="uid_message_record_stopped_signal_2_pl">Nagrywanie zostało zatrzymane z powodu braku sygnału.</string>
+    <string name="uid_message_record_stopped_signal_2_pt">A gravação foi interrompida porque nenhum sinal estava disponível.</string>
+    <string name="uid_message_record_stopped_signal_2_es">La grabación fue interrumpida porque ningúna señal está disponíble.</string>
+    <string name="uid_message_record_stopped_signal_2_zh_TW">由於沒有訊號，錄製已停止。</string>
+    <string name="uid_message_record_failed_signal_min_dur_ko">"TV 신호를 찾을 수 없고 녹화 시간이 10초 미만입니다.
+녹화를 실패하였습니다."</string>
+    <string name="uid_message_record_failed_signal_min_dur_ja">"テレビ信号を受信できず、録画時間が10秒以下です。
+録画に失敗しました。"</string>
+    <string name="uid_message_record_failed_signal_min_dur_en">"Failed to find a TV signal and the recording duration is less than 10 seconds.
+The recording failed."</string>
+    <string name="uid_message_record_failed_signal_min_dur_de">"Es konnte kein TV-Signal gefunden werden und die Aufnahme ist kürzer als 10 Sekunden.
+Aufnahme fehlgeschlagen."</string>
+    <string name="uid_message_record_failed_signal_min_dur_it">"Non è stato trovato segnale TV e la durata della registrazione è inferiore a 10 secondi.
+Registrazione non riuscita."</string>
+    <string name="uid_message_record_failed_signal_min_dur_fr">"Signal TV introuvable et durée d'enregistrement inférieure à 10 secondes.
+Échec de l'enregistrement."</string>
+    <string name="uid_message_record_failed_signal_min_dur_pl">"Nie odnaleziono sygnału TV, a czas nagrywania wynosi mniej niż 10 sekund.
+Nagrywanie nie powiodło się."</string>
+    <string name="uid_message_record_failed_signal_min_dur_pt">"Não foi possível encontrar um sinal de TV, e a duração da gravação é de menos de 10 segundos.
+Falha na gravação."</string>
+    <string name="uid_message_record_failed_signal_min_dur_es">"No fue posible encontrar una señal de TV, y la duración de la grabación es de menos de 10 segundos.
+Falla en la grabación."</string>
+    <string name="uid_message_record_failed_signal_min_dur_zh_TW">"無法找到電視訊號，而錄製時間不到 10 秒鐘。
+錄製已失敗。"</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_ko">"신호를 찾을 수 없고 녹화 시간이 10초 미만입니다.
+녹화를 실패하였습니다."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_en">"Failed to find a signal and the recording duration is less than 10 seconds.
+The recording failed."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_de">"Es konnte kein Signal gefunden werden und die Aufnahme ist kürzer als 10 Sekunden.
+Aufnahme fehlgeschlagen."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_it">"Non è stato trovato segnale e la durata della registrazione è inferiore a 10 secondi.
+Registrazione non riuscita."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_fr">"Signal introuvable et durée d'enregistrement inférieure à 10 secondes.
+Échec de l'enregistrement."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_pl">"Nie odnaleziono sygnału, a czas nagrywania wynosi mniej niż 10 sekund.
+Nagrywanie nie powiodło się."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_pt">"Não foi possível encontrar um sinal, e a duração da gravação é de menos de 10 segundos.
+Falha na gravação."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_es">"No fue posible encontrar una señal, y la duración de la grabación es de menos de 10 segundos.
+Falla en la grabación."</string>
+    <string name="uid_message_record_failed_signal_min_dur_2_zh_TW">"無法找到訊號，而錄製時間不到 10 秒鐘。
+錄製已失敗。"</string>
+    <string name="uid_caption_insufficient_storage_ko">녹화 공간 부족</string>
+    <string name="uid_caption_insufficient_storage_ja">空き領域不足</string>
+    <string name="uid_caption_insufficient_storage_en">Recording Space Shortage</string>
+    <string name="uid_caption_insufficient_storage_de">Unzureichender Speicher für Aufnahme</string>
+    <string name="uid_caption_insufficient_storage_it">Spazio registrazione esiguo</string>
+    <string name="uid_caption_insufficient_storage_fr">"Espace d'enregistrement insuffisant"</string>
+    <string name="uid_caption_insufficient_storage_pl">Brak wolnego miejsca do nagrywania</string>
+    <string name="uid_caption_insufficient_storage_pt">Falta de espaço para gravação</string>
+    <string name="uid_caption_insufficient_storage_es">Falta de espació para la grabación</string>
+    <string name="uid_caption_insufficient_storage_zh_TW">錄製空間不足</string>
+    <string name="uid_message_record_stopped_storage_ko">여유 공간이 부족하여 녹화를 종료합니다.</string>
+    <string name="uid_message_record_stopped_storage_ja">空き領域が不足しています。録画を終了します。</string>
+    <string name="uid_message_record_stopped_storage_en">The recording stopped due to insufficient space.</string>
+    <string name="uid_message_record_stopped_storage_de">Die Aufnahme wurde wegen unzureichendem Speicherplatz angehalten.</string>
+    <string name="uid_message_record_stopped_storage_it">La registrazione è stata interrotta per spazio insufficiente.</string>
+    <string name="uid_message_record_stopped_storage_fr">"Enregistrement arrêté en raison d'un espace insuffisant."</string>
+    <string name="uid_message_record_stopped_storage_pl">Nagrywanie zostało przerwane z powodu braku wolnego miejsca.</string>
+    <string name="uid_message_record_stopped_storage_pt">A gravação foi interrompida devido ao espaço insuficiente.</string>
+    <string name="uid_message_record_stopped_storage_es">La grabación fue interrumpida debido al espacio insuficiente.</string>
+    <string name="uid_message_record_stopped_storage_zh_TW">由於空間不足，錄製已停止。</string>
+    <string name="uid_message_record_failed_storage_min_dur_ko">"여유 공간이 부족하고 녹화 시간이 10초 미만입니다.
+녹화를 진행할 수 없습니다."</string>
+    <string name="uid_message_record_failed_storage_min_dur_ja">"空き領域が不足しており、録画時間が10秒以下です。
+録画に失敗しました。"</string>
+    <string name="uid_message_record_failed_storage_min_dur_en">"Not enough free space. And the recording duration is less than 10 seconds.
+Failed to continue recording."</string>
+    <string name="uid_message_record_failed_storage_min_dur_de">"Nicht genug freier Speicherplatz und die Aufnahme ist kürzer als 10 Sekunden.
+Die Aufnahme konnte nicht fortgesetzt werden."</string>
+    <string name="uid_message_record_failed_storage_min_dur_it">"Spazio libero insufficiente. E la durata della registrazione è inferiore a 10 secondi.
+Impossibile continuare la registrazione."</string>
+    <string name="uid_message_record_failed_storage_min_dur_fr">"Espace libre insuffisant. La durée d'enregistrement est inférieure à 10 secondes.
+Impossible de poursuivre l'enregistrement."</string>
+    <string name="uid_message_record_failed_storage_min_dur_pl">"Niewystarczająca ilość wolnego miejsca. Ponadto czas nagrywania wynosi mniej niż 10 sekund.
+Nagrywanie nie powiodło się."</string>
+    <string name="uid_message_record_failed_storage_min_dur_pt">"Não há espaço livre suficiente. A duração da gravação é de menos de 10 segundos.
+Não foi possível continuar a gravação."</string>
+    <string name="uid_message_record_failed_storage_min_dur_es">"No hay espacio libre suficiente. La duración de la grabación es de menos de 10 segundos.
+No fue posible continuar la grabación."</string>
+    <string name="uid_message_record_failed_storage_min_dur_zh_TW">"可用空間不足，而錄製時間不到 10 秒鐘。
+無法繼續錄製。"</string>
+    <string name="uid_message_record_failed_storage_ko">"여유 공간이 부족합니다.
+녹화를 진행할 수 없습니다."</string>
+    <string name="uid_message_record_failed_storage_ja">"空き領域が不足しています。
+録画に失敗しました。"</string>
+    <string name="uid_message_record_failed_storage_en">"Not enough free space.
+Failed to continue recording."</string>
+    <string name="uid_message_record_failed_storage_de">"Unzureichender Speicherplatz.
+Die Aufnahme wurde angehalten."</string>
+    <string name="uid_message_record_failed_storage_it">"Spazio libero insufficiente.
+Impossibile continuare la registrazione."</string>
+    <string name="uid_message_record_failed_storage_fr">"Espace libre insuffisant.
+Impossible de poursuivre l'enregistrement."</string>
+    <string name="uid_message_record_failed_storage_pl">"Niewystarczająca ilość wolnego miejsca.
+Nie można kontynuować nagrywania."</string>
+    <string name="uid_message_record_failed_storage_pt">"Não há espaço livre suficiente.
+Não foi possível continuar a gravação."</string>
+    <string name="uid_message_record_failed_storage_es">"No hay espacio libre suficiente.
+No fue posible seguir la grabación."</string>
+    <string name="uid_message_record_failed_storage_zh_TW">"可用空間不足。
+無法繼續錄製。"</string>
+    <string name="uid_message_record_stopped_filesize_ko">파일 크기가 시스템 제한을 초과하여 녹화를 중지했습니다.</string>
+    <string name="uid_message_record_stopped_filesize_en">Recording stopped since the file size exceeded the system limit.</string>
+    <string name="uid_message_record_stopped_filesize_de">Die Aufnahme wurde abgebrochen, da die Datei die zulässige Größe für das System überschritten hat.</string>
+    <string name="uid_message_record_stopped_filesize_it">La registrazione è stata interrotta per le dimensioni eccessive del file.</string>
+    <string name="uid_message_record_stopped_filesize_fr">"L'enregistrement s'est arrêté car la taille du fichier dépassait la limite du système."</string>
+    <string name="uid_message_record_stopped_filesize_pl">Nagrywanie zostało zatrzymane, ponieważ rozmiar pliku przekroczył ograniczenia systemowe.</string>
+    <string name="uid_message_record_stopped_filesize_pt">A gravação foi interrompida porque o tamanho do arquivo excedeu o limite do sistema.</string>
+    <string name="uid_message_record_stopped_filesize_es">La grabación fue interrumpida porque el tamaño del archivo excedió el límite del sistema.</string>
+    <string name="uid_message_record_stopped_filesize_zh_TW">已停止錄製，因為檔案大小超過系統限制。</string>
+    <string name="uid_caption_turnon_wifi_ko">Wi-Fi 켜기</string>
+    <string name="uid_caption_turnon_wifi_ja">Wi-Fi設定</string>
+    <string name="uid_caption_turnon_wifi_en">Turning on Wi-Fi</string>
+    <string name="uid_caption_turnon_wifi_de">Wi-Fi wird aktiviert</string>
+    <string name="uid_caption_turnon_wifi_it">Accensione Wi-Fi</string>
+    <string name="uid_caption_turnon_wifi_fr">Activation du Wi-Fi</string>
+    <string name="uid_caption_turnon_wifi_pl">Włączanie Wi-Fi</string>
+    <string name="uid_caption_turnon_wifi_pt">Ativando o Wi-Fi</string>
+    <string name="uid_caption_turnon_wifi_es">Activando el Wi-Fi</string>
+    <string name="uid_caption_turnon_wifi_zh_TW">正在開啟 Wi-Fi</string>
+    <string name="uid_message_turnon_wifi_ko">"Wi-Fi가 꺼져 있습니다.
+Wi-Fi를 켭니다."</string>
+    <string name="uid_message_turnon_wifi_ja">"Wi-Fiがオフの状態です。
+Wi-Fiをオンにしてください。"</string>
+    <string name="uid_message_turnon_wifi_en">"Wi-Fi is turned off.
+Turn on the Wi-Fi."</string>
+    <string name="uid_message_turnon_wifi_de">"Wi-Fi ist deaktiviert.
+Bitte aktivieren."</string>
+    <string name="uid_message_turnon_wifi_it">"La modalità Wi-Fi è spenta.
+Accendi Wi-Fi"</string>
+    <string name="uid_message_turnon_wifi_fr">"Le Wi-Fi est activé.
+Activez le Wi-Fi."</string>
+    <string name="uid_message_turnon_wifi_pl">"Wi-Fi jest wyłączone.
+Włącz Wi-Fi."</string>
+    <string name="uid_message_turnon_wifi_pt">"Wi-Fi desativado.
+Ative o Wi-Fi."</string>
+    <string name="uid_message_turnon_wifi_es">"Wi-Fi desactivado.
+Active el Wi-Fi."</string>
+    <string name="uid_message_turnon_wifi_zh_TW">Wi-Fi 已關閉，請開啟 Wi-Fi。</string>
+    <string name="uid_caption_choose_device_ko">액세서리 선택</string>
+    <string name="uid_caption_choose_device_ja">チューナーの選択</string>
+    <string name="uid_caption_choose_device_en">Accessory Selection</string>
+    <string name="uid_caption_choose_device_de">Zubehörauswahl</string>
+    <string name="uid_caption_choose_device_it">Selezione accessorio</string>
+    <string name="uid_caption_choose_device_fr">"Sélection de l'accessoire"</string>
+    <string name="uid_caption_choose_device_pl">Wybór dekodera</string>
+    <string name="uid_caption_choose_device_pt">Seleção de acessório</string>
+    <string name="uid_caption_choose_device_es">Selección de accesorio</string>
+    <string name="uid_caption_choose_device_zh_TW">選擇配件</string>
+    <string name="uid_message_display_acc_ssid_list_ko">"주변에 있는 액세서리의 SSID를 모두 표시합니다.
+본체 뒷면의 라벨에 기재된 SSID를 선택하십시오."</string>
+    <string name="uid_message_display_acc_ssid_list_ja">"周辺の接続可能なチューナーのSSIDを全て表示します。
+本体背面のラベルに書いているSSIDを選択してください。"</string>
+    <string name="uid_message_display_acc_ssid_list_en">"Display all SSIDs of nearby accessories.
+Select the SSID displayed on the label attached to the back of the product body."</string>
+    <string name="uid_message_display_acc_ssid_list_de">"Anzeige der SSIDs aller Geräte in der Umgegend.
+Wählen Sie die SSID, die auf dem Aufkleber auf der Rückseite des Gerätegehäuses angegeben ist."</string>
+    <string name="uid_message_display_acc_ssid_list_it">"Visualizza tutti gli SSID degli accessori vicini.
+Seleziona l'SSID riportato sull'etichetta apposta al retro del prodotto."</string>
+    <string name="uid_message_display_acc_ssid_list_fr">"Affichez tous les SSID des accessoires proches.
+Sélectionnez le SSID affiché sur l'étiquette apposée à l'arrière du produit."</string>
+    <string name="uid_message_display_acc_ssid_list_pl">"Wyświetl wszystkie identyfikatory SSID pobliskich urządzeń.
+Wybierz identyfikator SSID znajdujący się na etykiecie z tyłu obudowy dekodera."</string>
+    <string name="uid_message_display_acc_ssid_list_pt">"Exibe todos os SSIDs dos acessórios próximos.
+Selecione o SSID exibido na etiqueta na parte posterior do produto."</string>
+    <string name="uid_message_display_acc_ssid_list_es">"Exibe todos los SSIDs de los accesorios proximos.
+Seleccione el SSID exibido en la etiqueta en la parte posterior del producto."</string>
+    <string name="uid_message_display_acc_ssid_list_zh_TW">"顯示附近配件的所有 SSID。
+選擇產品主體背面標籤上所顯示的 SSID。"</string>
+    <string name="uid_caption_connection_in_progress_ko">액세서리(에) 연결 중…</string>
+    <string name="uid_caption_connection_in_progress_ja">チューナーに接続中…</string>
+    <string name="uid_caption_connection_in_progress_en">Connecting to the accessory…</string>
+    <string name="uid_caption_connection_in_progress_de">Verbindung zum Gerät wird aufgebaut…</string>
+    <string name="uid_caption_connection_in_progress_it">"Connessione all'accessorio in corso…"</string>
+    <string name="uid_caption_connection_in_progress_fr">"Connexion à l'accessoire…"</string>
+    <string name="uid_caption_connection_in_progress_pl">Trwa łączenie z dekoderem…</string>
+    <string name="uid_caption_connection_in_progress_pt">Conectando-se ao acessório...</string>
+    <string name="uid_caption_connection_in_progress_es">Conectese al accesorio…</string>
+    <string name="uid_caption_connection_in_progress_zh_TW">正在連接配件...</string>
+    <string name="uid_caption_search_acc_in_progress_ko">액세서리(를) 검색 중…</string>
+    <string name="uid_caption_search_acc_in_progress_ja">チューナーを検索中…</string>
+    <string name="uid_caption_search_acc_in_progress_en">Scanning for the accessory…</string>
+    <string name="uid_caption_search_acc_in_progress_de">Suchen nach dem Gerät…</string>
+    <string name="uid_caption_search_acc_in_progress_it">Ricerca accessorio in corso…</string>
+    <string name="uid_caption_search_acc_in_progress_fr">"Recherche de l'accessoire…"</string>
+    <string name="uid_caption_search_acc_in_progress_pl">Trwa wyszukiwanie dekodera...</string>
+    <string name="uid_caption_search_acc_in_progress_pt">Pesquisando o acessório...</string>
+    <string name="uid_caption_search_acc_in_progress_es">Buscando el accesorio…</string>
+    <string name="uid_caption_search_acc_in_progress_zh_TW">正在搜尋配件...</string>
+    <string name="uid_message_wait_a_moment_ko">잠시만 기다리십시오.</string>
+    <string name="uid_message_wait_a_moment_ja">しばらくお待ちください。</string>
+    <string name="uid_message_wait_a_moment_en">Wait a moment.</string>
+    <string name="uid_message_wait_a_moment_de">Bitte warten Sie einen Augenblick.</string>
+    <string name="uid_message_wait_a_moment_it">Attendi.</string>
+    <string name="uid_message_wait_a_moment_fr">Veuillez patienter.</string>
+    <string name="uid_message_wait_a_moment_pl">Proszę czekać.</string>
+    <string name="uid_message_wait_a_moment_pt">Aguarde.</string>
+    <string name="uid_message_wait_a_moment_es">Espere.</string>
+    <string name="uid_message_wait_a_moment_zh_TW">稍候片刻。</string>
+    <string name="uid_caption_refresh_ko">새로고침</string>
+    <string name="uid_caption_refresh_en">Refresh</string>
+    <string name="uid_caption_refresh_de">Aktualisieren</string>
+    <string name="uid_caption_refresh_it">Aggiorna</string>
+    <string name="uid_caption_refresh_fr">Actualiser</string>
+    <string name="uid_caption_refresh_pl">Odśwież</string>
+    <string name="uid_caption_refresh_pt">Atualizar</string>
+    <string name="uid_caption_refresh_es">Actualizar</string>
+    <string name="uid_caption_refresh_zh_TW">重新整理</string>
+    <string name="uid_caption_cannot_find_acc_ko">액세서리를 찾을 수 없음</string>
+    <string name="uid_caption_cannot_find_acc_ja">チューナーが見つかりません</string>
+    <string name="uid_caption_cannot_find_acc_en">Cannot Find Accessory</string>
+    <string name="uid_caption_cannot_find_acc_de">Gerät nicht gefunden</string>
+    <string name="uid_caption_cannot_find_acc_it">"Impossibile trovare l'accessorio"</string>
+    <string name="uid_caption_cannot_find_acc_fr">Accessoire introuvable</string>
+    <string name="uid_caption_cannot_find_acc_pl">Nie można odnaleźć dekodera</string>
+    <string name="uid_caption_cannot_find_acc_pt">Não é possível encontrar o acessório</string>
+    <string name="uid_caption_cannot_find_acc_es">No es posible encontrar el accesorio</string>
+    <string name="uid_caption_cannot_find_acc_zh_TW">找不到配件</string>
+    <string name="uid_message_wifi_acc_connection_failed_ko">"액세서리의 전원이 켜져 있는지 확인하십시오.
+액세서리의 상태를 확인한 후에 다시 실행하십시오."</string>
+    <string name="uid_message_wifi_acc_connection_failed_ja">"チューナーの電源が入っているか確認してください。
+チューナーの状態を確認して、アプリを再起動してください。"</string>
+    <string name="uid_message_wifi_acc_connection_failed_en">"Check if the accessory is turned on.
+Perform this operation again after checking the status of the accessory."</string>
+    <string name="uid_message_wifi_acc_connection_failed_de">"Kontrollieren Sie, ob das Gerät angeschaltet ist.
+Wiederholen Sie den Vorgang, nachdem Sie den Status des Geräts kontrolliert haben."</string>
+    <string name="uid_message_wifi_acc_connection_failed_it">"Verifica se l'accessorio è acceso.
+Esegui nuovamente questa operazione dopo la verifica dello stato dell'accessorio."</string>
+    <string name="uid_message_wifi_acc_connection_failed_fr">"Vérifiez si l'accessoire est sous tension.
+Recommencez l'opération après avoir vérifié l'état de l'accessoire."</string>
+    <string name="uid_message_wifi_acc_connection_failed_pl">"Sprawdź, czy dekoder jest włączony.
+Po skontrolowaniu stanu dekodera odczekaj chwilę i spróbuj pownownie."</string>
+    <string name="uid_message_wifi_acc_connection_failed_pt">"Verifique se o acessório está ligado.
+Realize essa operação novamente após verificar o status do acessório."</string>
+    <string name="uid_message_wifi_acc_connection_failed_es">"Verifique si el accesorio está prendido.
+Realize esta operación nuevamente después de verificar el status del accesorio."</string>
+    <string name="uid_message_wifi_acc_connection_failed_zh_TW">"檢查配件是否開啟。
+檢查配件的狀態後，再次執行此作業。"</string>
+    <string name="uid_caption_acc_in_use_ko">액세서리 사용 중</string>
+    <string name="uid_caption_acc_in_use_ja">チューナーが使用中です。</string>
+    <string name="uid_caption_acc_in_use_en">Accessory is in Use</string>
+    <string name="uid_caption_acc_in_use_de">Das Gerät wird gerade verwendet</string>
+    <string name="uid_caption_acc_in_use_it">"L'accessorio è in uso"</string>
+    <string name="uid_caption_acc_in_use_fr">"L'accessoire est en cours d'utilisation"</string>
+    <string name="uid_caption_acc_in_use_pl">Dekoder jest już w użyciu</string>
+    <string name="uid_caption_acc_in_use_pt">O acessório está em uso</string>
+    <string name="uid_caption_acc_in_use_es">El accesorio está en uso</string>
+    <string name="uid_caption_acc_in_use_zh_TW">配件在使用中</string>
+    <string name="uid_message_acc_in_use_ko">"액세서리를 다른 단말기에서 사용하고 있습니다.
+다른 단말기에서 앱을 종료한 후에 다시 실행하십시오."</string>
+    <string name="uid_message_acc_in_use_ja">"このチューナーは別の端末で使用されています。
+使用中の端末でアプリを終了し、アプリを再起動してください。"</string>
+    <string name="uid_message_acc_in_use_en">"The accessory is being used by other device.
+Exit the App that is running in the other device and try again."</string>
+    <string name="uid_message_acc_in_use_de">"Das Gerät wird von einer anderen Einheit verwendet.
+Wiederholen Sie den Vorgang, nachdem Sie die App in dieser Einheit geschlossen haben."</string>
+    <string name="uid_message_acc_in_use_it">"L'accessorio è utilizzato da un altro dispositivo.
+Esci dall'App in esecuzione sull'altro dispositivo e riprova più tardi."</string>
+    <string name="uid_message_acc_in_use_fr">"L'accessoire est utilisé par un autre appareil.
+Quittez l'application en cours d'exécution sur l'autre appareil et réessayez."</string>
+    <string name="uid_message_acc_in_use_pl">"Dekoder jest używany przez inne urządzenie.
+Zamknij aplikację uruchomioną na innym urządzeniu i ponów próbę."</string>
+    <string name="uid_message_acc_in_use_pt">"O acessório está sendo usado por outro dispositivo.
+Saia do aplicativo que está em execução no outro dispositivo e tente novamente."</string>
+    <string name="uid_message_acc_in_use_es">"El accesorio está siendo utilizado por outro dispositivo.
+Salga del aplicativo que está ejecutando emn el outro dispositivo e intente nuevamente."</string>
+    <string name="uid_message_acc_in_use_zh_TW">"有其他裝置正在使用配件。
+請在關閉該裝置中的應用程式後，再次執行此作業。"</string>
+    <string name="uid_caption_firmware_ko">펌웨어</string>
+    <string name="uid_caption_firmware_ja">firmware</string>
+    <string name="uid_caption_firmware_en">Firmware</string>
+    <string name="uid_caption_firmware_de">Firmware</string>
+    <string name="uid_caption_firmware_it">Firmware</string>
+    <string name="uid_caption_firmware_fr">Micrologiciel</string>
+    <string name="uid_caption_firmware_pl">Firmware</string>
+    <string name="uid_caption_firmware_pt">Firmware</string>
+    <string name="uid_caption_firmware_es">Firmware</string>
+    <string name="uid_caption_firmware_zh_TW">Firmware</string>
+    <string name="uid_caption_app_ver_ko">버전</string>
+    <string name="uid_caption_app_ver_ja">version</string>
+    <string name="uid_caption_app_ver_en">Version</string>
+    <string name="uid_caption_app_ver_de">Version</string>
+    <string name="uid_caption_app_ver_it">Versione</string>
+    <string name="uid_caption_app_ver_fr">Version</string>
+    <string name="uid_caption_app_ver_pl">Wersja</string>
+    <string name="uid_caption_app_ver_pt">Versão</string>
+    <string name="uid_caption_app_ver_es">Versión</string>
+    <string name="uid_caption_app_ver_zh_TW">Version</string>
+    <string name="uid_caption_signal_ko">신호</string>
+    <string name="uid_caption_signal_ja">signal</string>
+    <string name="uid_caption_signal_en">Signal</string>
+    <string name="uid_caption_signal_de">Signal</string>
+    <string name="uid_caption_signal_it">Segnale</string>
+    <string name="uid_caption_signal_fr">Signal</string>
+    <string name="uid_caption_signal_pl">Sygnał</string>
+    <string name="uid_caption_signal_pt">Sinal</string>
+    <string name="uid_caption_signal_es">Señal</string>
+    <string name="uid_caption_signal_zh_TW">Signal</string>
+    <string name="uid_caption_fail_ch_edit_ko">편집 오류</string>
+    <string name="uid_caption_fail_ch_edit_en">Editing Failed</string>
+    <string name="uid_caption_fail_ch_edit_de">Bearbeitung fehlgeschlagen</string>
+    <string name="uid_caption_fail_ch_edit_it">Modifica non riuscita</string>
+    <string name="uid_caption_fail_ch_edit_fr">Échec de la modification</string>
+    <string name="uid_caption_fail_ch_edit_pl">Edycja nie powiodła się</string>
+    <string name="uid_caption_fail_ch_edit_pt">Falha na edição</string>
+    <string name="uid_caption_fail_ch_edit_es">Falla en la edición</string>
+    <string name="uid_caption_fail_ch_edit_zh_TW">編輯失敗</string>
+    <string name="uid_message_ch_edit_failed_ko">"채널 편집 내용을 적용할 수 없습니다.
+시청 가능할 채널 목록이 없습니다."</string>
+    <string name="uid_message_ch_edit_failed_en">"Failed to apply edited Channels.
+There is no channel available to be displayed."</string>
+    <string name="uid_message_ch_edit_failed_de">"Die Kanäle konnten nicht bearbeitet werden.
+Es ist kein Kanal zur Anzeige verfügbar."</string>
+    <string name="uid_message_ch_edit_failed_it">"Applicazione canali modificati non riuscita.
+Non ci sono canali disponibili da visualizzare."</string>
+    <string name="uid_message_ch_edit_failed_fr">"Impossible d'appliquer les chaînes modifiées.
+Aucune chaîne disponible pour affichage."</string>
+    <string name="uid_message_ch_edit_failed_pl">"Nie można przeprowadzić edycji kanałów.
+Brak kanałów dostępnych do wyświetlenia."</string>
+    <string name="uid_message_ch_edit_failed_pt">"Não foi possível aplicar os canais editados.
+Não há canal disponível para exibição."</string>
+    <string name="uid_message_ch_edit_failed_es">"No fue posible aplicar los canales editados.
+No hay canal disponible para exibición."</string>
+    <string name="uid_message_ch_edit_failed_zh_TW">"無法套用編輯的頻道。
+沒有可播放的頻道。"</string>
+    <string name="uid_caption_battery_level_ko">배터리 용량</string>
+    <string name="uid_caption_battery_level_en">Battery Level</string>
+    <string name="uid_caption_battery_level_de">Akkuladestatus</string>
+    <string name="uid_caption_battery_level_it">Livello batteria</string>
+    <string name="uid_caption_battery_level_fr">Niveau de la batterie</string>
+    <string name="uid_caption_battery_level_pl">Poziom naładowania baterii</string>
+    <string name="uid_caption_battery_level_pt">Nível da bateria</string>
+    <string name="uid_caption_battery_level_es">Nível de la batería</string>
+    <string name="uid_caption_battery_level_zh_TW">電池電力</string>
+    <string name="uid_caption_charging_ko">충전</string>
+    <string name="uid_caption_charging_en">Charging</string>
+    <string name="uid_caption_charging_de">Ladevorgang läuft</string>
+    <string name="uid_caption_charging_it">Carica in corso</string>
+    <string name="uid_caption_charging_fr">En charge</string>
+    <string name="uid_caption_charging_pl">Ładowanie</string>
+    <string name="uid_caption_charging_pt">Carregando</string>
+    <string name="uid_caption_charging_es">Cargando</string>
+    <string name="uid_caption_charging_zh_TW">充電中</string>
+    <string name="uid_caption_signal_level_ko">(TV)신호 강도</string>
+    <string name="uid_caption_signal_level_en">(TV)Signal Level</string>
+    <string name="uid_caption_signal_level_de">(TV-)Signalstärke</string>
+    <string name="uid_caption_signal_level_it">Livello segnale (TV)</string>
+    <string name="uid_caption_signal_level_fr">Niveau du signal (TV)</string>
+    <string name="uid_caption_signal_level_pl">Poziom sygnału TV</string>
+    <string name="uid_caption_signal_level_pt">Nível de sinal (TV)</string>
+    <string name="uid_caption_signal_level_es">Nível de señal (TV)</string>
+    <string name="uid_caption_signal_level_zh_TW">（電視）訊號等級</string>
+    <string name="uid_caption_tv_ko">TV</string>
+    <string name="uid_caption_tv_ja">TV</string>
+    <string name="uid_caption_tv_en">TV</string>
+    <string name="uid_caption_tv_de">TV</string>
+    <string name="uid_caption_tv_it">TV</string>
+    <string name="uid_caption_tv_fr">TV</string>
+    <string name="uid_caption_tv_pl">TV</string>
+    <string name="uid_caption_tv_pt">TV</string>
+    <string name="uid_caption_tv_es">TV</string>
+    <string name="uid_caption_tv_zh_TW">TV</string>
+    <string name="uid_caption_radio_ko">라디오</string>
+    <string name="uid_caption_radio_en">Radio</string>
+    <string name="uid_caption_radio_de">Radio</string>
+    <string name="uid_caption_radio_it">Radio</string>
+    <string name="uid_caption_radio_fr">Radio</string>
+    <string name="uid_caption_radio_pl">Radio</string>
+    <string name="uid_caption_radio_pt">Rádio</string>
+    <string name="uid_caption_radio_es">Radio</string>
+    <string name="uid_caption_radio_zh_TW">無線電</string>
+    <string name="uid_caption_file_ko">파일</string>
+    <string name="uid_caption_file_en">Files</string>
+    <string name="uid_caption_file_de">Aufnahmen</string>
+    <string name="uid_caption_file_it">File</string>
+    <string name="uid_caption_file_fr">Fichiers</string>
+    <string name="uid_caption_file_pl">Pliki</string>
+    <string name="uid_caption_file_pt">Arquivos</string>
+    <string name="uid_caption_file_es">Archivos</string>
+    <string name="uid_caption_file_zh_TW">檔案</string>
+    <string name="uid_caption_usb_mode_ko">USB 모드</string>
+    <string name="uid_caption_usb_mode_en">USB Mode</string>
+    <string name="uid_caption_usb_mode_de">USB-Modus</string>
+    <string name="uid_caption_usb_mode_it">Modalità USB</string>
+    <string name="uid_caption_usb_mode_fr">Mode USB</string>
+    <string name="uid_caption_usb_mode_pl">Tryb USB</string>
+    <string name="uid_caption_usb_mode_pt">Modo USB</string>
+    <string name="uid_caption_usb_mode_es">Modo USB</string>
+    <string name="uid_caption_usb_mode_zh_TW">USB 模式</string>
+    <string name="uid_caption_usb_mode_on_ko">USB 모드 켬</string>
+    <string name="uid_caption_usb_mode_on_en">USB Mode On</string>
+    <string name="uid_caption_usb_mode_on_de">USB-Modus Ein</string>
+    <string name="uid_caption_usb_mode_on_it">Modalità USB On</string>
+    <string name="uid_caption_usb_mode_on_fr">Mode USB activé</string>
+    <string name="uid_caption_usb_mode_on_pl">Wł. tryb USB</string>
+    <string name="uid_caption_usb_mode_on_pt">Modo USB Ativado</string>
+    <string name="uid_caption_usb_mode_on_es">Modo USB Activado</string>
+    <string name="uid_caption_usb_mode_on_zh_TW">USB 模式開啟</string>
+    <string name="uid_caption_usb_mode_off_ko">USB 모드 끔</string>
+    <string name="uid_caption_usb_mode_off_en">USB Mode Off</string>
+    <string name="uid_caption_usb_mode_off_de">USB-Modus Aus</string>
+    <string name="uid_caption_usb_mode_off_it">Modalità USB Off</string>
+    <string name="uid_caption_usb_mode_off_fr">Mode USB désactivé</string>
+    <string name="uid_caption_usb_mode_off_pl">Wył. tryb USB</string>
+    <string name="uid_caption_usb_mode_off_pt">Modo USB Inativo</string>
+    <string name="uid_caption_usb_mode_off_es">Modo USB Inactivo</string>
+    <string name="uid_caption_usb_mode_off_zh_TW">USB 模式關閉</string>
+    <string name="uid_caption_auto_rotate_ko">화면 자동 회전</string>
+    <string name="uid_caption_auto_rotate_en">Auto-rotate screen</string>
+    <string name="uid_caption_auto_rotate_de">Bildschirm automatisch drehen</string>
+    <string name="uid_caption_auto_rotate_it">Rotazione automatica</string>
+    <string name="uid_caption_auto_rotate_fr">Rotation auto. écran</string>
+    <string name="uid_caption_auto_rotate_pl">Autom. obrót ekranu</string>
+    <string name="uid_caption_auto_rotate_pt">Rodação automática do ecrã</string>
+    <string name="uid_caption_auto_rotate_es">Girar automáticamente la pantalla</string>
+    <string name="uid_caption_auto_rotate_zh_TW">自動旋轉屏幕</string>
+    <string name="uid_caption_auto_rotate_on_ko">켜짐</string>
+    <string name="uid_caption_auto_rotate_on_en">On</string>
+    <string name="uid_caption_auto_rotate_on_de">Ein</string>
+    <string name="uid_caption_auto_rotate_on_it">On</string>
+    <string name="uid_caption_auto_rotate_on_fr">activé</string>
+    <string name="uid_caption_auto_rotate_on_pl">Wł.</string>
+    <string name="uid_caption_auto_rotate_on_pt">Ativado</string>
+    <string name="uid_caption_auto_rotate_on_es">Activado</string>
+    <string name="uid_caption_auto_rotate_on_zh_TW">模式開啟</string>
+    <string name="uid_caption_auto_rotate_off_ko">꺼짐</string>
+    <string name="uid_caption_auto_rotate_off_en">Off</string>
+    <string name="uid_caption_auto_rotate_off_de">Aus</string>
+    <string name="uid_caption_auto_rotate_off_it">Off</string>
+    <string name="uid_caption_auto_rotate_off_fr">désactivé</string>
+    <string name="uid_caption_auto_rotate_off_pl">Wył.</string>
+    <string name="uid_caption_auto_rotate_off_pt">Inativo</string>
+    <string name="uid_caption_auto_rotate_off_es">Inactivo</string>
+    <string name="uid_caption_auto_rotate_off_zh_TW">模式關閉</string>
+    <string name="uid_caption_background_play_ko">백그라운드 재생</string>
+    <string name="uid_caption_background_play_en">Background Playback</string>
+    <string name="uid_caption_background_play_de">Wiedergabe im Hintergrund</string>
+    <string name="uid_caption_background_play_it">Riproduzione di sottofondo</string>
+    <string name="uid_caption_background_play_fr">Lecture en arrière-plan</string>
+    <string name="uid_caption_background_play_pl">Odtwarzanie w tle</string>
+    <string name="uid_caption_background_play_pt">Reprodução de fundo</string>
+    <string name="uid_caption_background_play_es">Reproducción de fondo</string>
+    <string name="uid_caption_background_play_zh_TW">Background Playback</string>
+    <string name="uid_caption_background_play_on_ko">켜짐</string>
+    <string name="uid_caption_background_play_on_en">On</string>
+    <string name="uid_caption_background_play_on_de">Ein</string>
+    <string name="uid_caption_background_play_on_it">On</string>
+    <string name="uid_caption_background_play_on_fr">activé</string>
+    <string name="uid_caption_background_play_on_pl">Wł.</string>
+    <string name="uid_caption_background_play_on_pt">Ativado</string>
+    <string name="uid_caption_background_play_on_es">Activado</string>
+    <string name="uid_caption_background_play_on_zh_TW">模式開啟</string>
+    <string name="uid_caption_background_play_off_ko">꺼짐</string>
+    <string name="uid_caption_background_play_off_en">Off</string>
+    <string name="uid_caption_background_play_off_de">Aus</string>
+    <string name="uid_caption_background_play_off_it">Off</string>
+    <string name="uid_caption_background_play_off_fr">désactivé</string>
+    <string name="uid_caption_background_play_off_pl">Wył.</string>
+    <string name="uid_caption_background_play_off_pt">Inativo</string>
+    <string name="uid_caption_background_play_off_es">Inactivo</string>
+    <string name="uid_caption_background_play_off_zh_TW">模式關閉</string>
+    <string name="uid_caption_auto_poweroff_ko">자동 전원 종료</string>
+    <string name="uid_caption_auto_poweroff_en">Auto Power Off</string>
+    <string name="uid_caption_auto_poweroff_de">Automatisches Ausschalten</string>
+    <string name="uid_caption_auto_poweroff_it">Spegnimento automatico</string>
+    <string name="uid_caption_auto_poweroff_fr">Mise hors tension automatique</string>
+    <string name="uid_caption_auto_poweroff_pl">Automatyczne wyłączanie</string>
+    <string name="uid_caption_auto_poweroff_pt">Desligamento automático</string>
+    <string name="uid_caption_auto_poweroff_es">Apaga automaticamente</string>
+    <string name="uid_caption_auto_poweroff_zh_TW">自動關閉</string>
+    <string name="uid_caption_1min_ko">1분</string>
+    <string name="uid_caption_1min_en">1 min.</string>
+    <string name="uid_caption_1min_de">1 Minute</string>
+    <string name="uid_caption_1min_it">1 min.</string>
+    <string name="uid_caption_1min_fr">1 min.</string>
+    <string name="uid_caption_1min_pl">1 min</string>
+    <string name="uid_caption_1min_pt">1 min.</string>
+    <string name="uid_caption_1min_es">1 min.</string>
+    <string name="uid_caption_1min_zh_TW">1 分鐘</string>
+    <string name="uid_caption_5min_ko">5분</string>
+    <string name="uid_caption_5min_en">5 min.</string>
+    <string name="uid_caption_5min_de">5 Minuten</string>
+    <string name="uid_caption_5min_it">5 min.</string>
+    <string name="uid_caption_5min_fr">5 min.</string>
+    <string name="uid_caption_5min_pl">5 min</string>
+    <string name="uid_caption_5min_pt">5 min.</string>
+    <string name="uid_caption_5min_es">5 min</string>
+    <string name="uid_caption_5min_zh_TW">5 分鐘</string>
+    <string name="uid_caption_10min_ko">10분</string>
+    <string name="uid_caption_10min_en">10 min.</string>
+    <string name="uid_caption_10min_de">10 Minuten</string>
+    <string name="uid_caption_10min_it">10 min.</string>
+    <string name="uid_caption_10min_fr">10 min.</string>
+    <string name="uid_caption_10min_pl">10 min</string>
+    <string name="uid_caption_10min_pt">10 min.</string>
+    <string name="uid_caption_10min_es">10 min.</string>
+    <string name="uid_caption_10min_zh_TW">10 分鐘</string>
+    <string name="uid_caption_30min_ko">30분</string>
+    <string name="uid_caption_30min_en">30 min.</string>
+    <string name="uid_caption_30min_de">30 Minuten</string>
+    <string name="uid_caption_30min_it">30 min.</string>
+    <string name="uid_caption_30min_fr">30 min.</string>
+    <string name="uid_caption_30min_pl">30 min</string>
+    <string name="uid_caption_30min_pt">30 min.</string>
+    <string name="uid_caption_30min_es">30 min.</string>
+    <string name="uid_caption_30min_zh_TW">30 分鐘</string>
+    <string name="uid_caption_60min_ko">60분</string>
+    <string name="uid_caption_60min_en">60 min.</string>
+    <string name="uid_caption_60min_de">60 Minuten</string>
+    <string name="uid_caption_60min_it">60 min.</string>
+    <string name="uid_caption_60min_fr">60 min.</string>
+    <string name="uid_caption_60min_pl">60 min</string>
+    <string name="uid_caption_60min_pt">60 min.</string>
+    <string name="uid_caption_60min_es">60 min.</string>
+    <string name="uid_caption_60min_zh_TW">60 分鐘</string>
+    <string name="uid_caption_never_ko">하지 않음</string>
+    <string name="uid_caption_never_en">Never</string>
+    <string name="uid_caption_never_de">Nie</string>
+    <string name="uid_caption_never_it">Mai</string>
+    <string name="uid_caption_never_fr">Jamais</string>
+    <string name="uid_caption_never_pl">Nigdy</string>
+    <string name="uid_caption_never_pt">Nunca</string>
+    <string name="uid_caption_never_es">Nunca</string>
+    <string name="uid_caption_never_zh_TW">永不</string>
+    <string name="uid_caption_record_list_ko">녹화 목록</string>
+    <string name="uid_caption_record_list_ja">録画リスト</string>
+    <string name="uid_caption_record_list_en">Recorded Files</string>
+    <string name="uid_caption_record_list_de">Aufnahmen</string>
+    <string name="uid_caption_record_list_it">File registrati</string>
+    <string name="uid_caption_record_list_fr">Fichiers enregistrés</string>
+    <string name="uid_caption_record_list_pl">Nagrane pliki</string>
+    <string name="uid_caption_record_list_pt">Arquivos gravados</string>
+    <string name="uid_caption_record_list_es">Archivos grabados</string>
+    <string name="uid_caption_record_list_zh_TW">已錄製的檔案</string>
+    <string name="uid_caption_week_sun_full_ko">일요일</string>
+    <string name="uid_caption_week_sun_full_en">Sunday</string>
+    <string name="uid_caption_week_sun_full_de">Sonntag</string>
+    <string name="uid_caption_week_sun_full_it">Domenica</string>
+    <string name="uid_caption_week_sun_full_fr">Dimanche</string>
+    <string name="uid_caption_week_sun_full_pl">Niedziela</string>
+    <string name="uid_caption_week_sun_full_pt">Domingo</string>
+    <string name="uid_caption_week_sun_full_es">Domingo</string>
+    <string name="uid_caption_week_sun_full_zh_TW">星期日</string>
+    <string name="uid_caption_week_mon_full_ko">월요일</string>
+    <string name="uid_caption_week_mon_full_en">Monday</string>
+    <string name="uid_caption_week_mon_full_de">Montag</string>
+    <string name="uid_caption_week_mon_full_it">Lunedì</string>
+    <string name="uid_caption_week_mon_full_fr">Lundi</string>
+    <string name="uid_caption_week_mon_full_pl">Poniedziałek</string>
+    <string name="uid_caption_week_mon_full_pt">Segunda</string>
+    <string name="uid_caption_week_mon_full_es">Lunes</string>
+    <string name="uid_caption_week_mon_full_zh_TW">星期一</string>
+    <string name="uid_caption_week_tue_full_ko">화요일</string>
+    <string name="uid_caption_week_tue_full_en">Tuesday</string>
+    <string name="uid_caption_week_tue_full_de">Dienstag</string>
+    <string name="uid_caption_week_tue_full_it">Martedì</string>
+    <string name="uid_caption_week_tue_full_fr">Mardi</string>
+    <string name="uid_caption_week_tue_full_pl">Wtorek</string>
+    <string name="uid_caption_week_tue_full_pt">Terça</string>
+    <string name="uid_caption_week_tue_full_es">Martes</string>
+    <string name="uid_caption_week_tue_full_zh_TW">星期二</string>
+    <string name="uid_caption_week_wed_full_ko">수요일</string>
+    <string name="uid_caption_week_wed_full_en">Wednesdays</string>
+    <string name="uid_caption_week_wed_full_de">Mittwoch</string>
+    <string name="uid_caption_week_wed_full_it">Mercoledì</string>
+    <string name="uid_caption_week_wed_full_fr">Mercredi</string>
+    <string name="uid_caption_week_wed_full_pl">Środa</string>
+    <string name="uid_caption_week_wed_full_pt">Quarta</string>
+    <string name="uid_caption_week_wed_full_es">Míercoles</string>
+    <string name="uid_caption_week_wed_full_zh_TW">星期三</string>
+    <string name="uid_caption_week_thu_full_ko">목요일</string>
+    <string name="uid_caption_week_thu_full_en">Thursday</string>
+    <string name="uid_caption_week_thu_full_de">Donnerstag</string>
+    <string name="uid_caption_week_thu_full_it">Giovedì</string>
+    <string name="uid_caption_week_thu_full_fr">Jeudi</string>
+    <string name="uid_caption_week_thu_full_pl">Czwartek</string>
+    <string name="uid_caption_week_thu_full_pt">Quinta</string>
+    <string name="uid_caption_week_thu_full_es">Jueves</string>
+    <string name="uid_caption_week_thu_full_zh_TW">星期四</string>
+    <string name="uid_caption_week_fri_full_ko">금요일</string>
+    <string name="uid_caption_week_fri_full_en">Friday</string>
+    <string name="uid_caption_week_fri_full_de">Freitag</string>
+    <string name="uid_caption_week_fri_full_it">Venerdì</string>
+    <string name="uid_caption_week_fri_full_fr">Vendredi</string>
+    <string name="uid_caption_week_fri_full_pl">Piątek</string>
+    <string name="uid_caption_week_fri_full_pt">Sexta</string>
+    <string name="uid_caption_week_fri_full_es">Viernes</string>
+    <string name="uid_caption_week_fri_full_zh_TW">星期五</string>
+    <string name="uid_caption_week_sat_full_ko">토요일</string>
+    <string name="uid_caption_week_sat_full_en">Saturday</string>
+    <string name="uid_caption_week_sat_full_de">Samstag</string>
+    <string name="uid_caption_week_sat_full_it">Sabato</string>
+    <string name="uid_caption_week_sat_full_fr">Samedi</string>
+    <string name="uid_caption_week_sat_full_pl">Sobota</string>
+    <string name="uid_caption_week_sat_full_pt">Sábado</string>
+    <string name="uid_caption_week_sat_full_es">Sabado</string>
+    <string name="uid_caption_week_sat_full_zh_TW">星期六</string>
+    <string name="uid_caption_video_ko">비디오</string>
+    <string name="uid_caption_video_ja">ビデオ</string>
+    <string name="uid_caption_video_en">Video</string>
+    <string name="uid_caption_video_de">Video</string>
+    <string name="uid_caption_video_it">Video</string>
+    <string name="uid_caption_video_fr">Vidéo</string>
+    <string name="uid_caption_video_pl">Wideo</string>
+    <string name="uid_caption_video_pt">Vídeo</string>
+    <string name="uid_caption_video_es">Video</string>
+    <string name="uid_caption_video_zh_TW">電視</string>
+    <string name="uid_caption_videos_ko">비디오</string>
+    <string name="uid_caption_videos_en">Videos</string>
+    <string name="uid_caption_videos_de">Videos</string>
+    <string name="uid_caption_videos_it">Video</string>
+    <string name="uid_caption_videos_fr">Vidéos</string>
+    <string name="uid_caption_videos_pl">Nagrania wideo</string>
+    <string name="uid_caption_videos_pt">Vídeos</string>
+    <string name="uid_caption_videos_es">Videos</string>
+    <string name="uid_caption_videos_zh_TW">視訊</string>
+    <string name="uid_caption_record_file_player_ko">녹화 파일 재생</string>
+    <string name="uid_caption_record_file_player_en">Recorded File Palyer</string>
+    <string name="uid_caption_record_file_player_de">Player für Aufnahmen</string>
+    <string name="uid_caption_record_file_player_it">Lettore file registrati</string>
+    <string name="uid_caption_record_file_player_fr">Lecteur de fichiers enregistrés</string>
+    <string name="uid_caption_record_file_player_pl">Odtwarzacz nagranych plików</string>
+    <string name="uid_caption_record_file_player_pt">Player de arquivo gravado</string>
+    <string name="uid_caption_record_file_player_es">Player de archivos grabados</string>
+    <string name="uid_caption_record_file_player_zh_TW">錄製檔播放器</string>
+    <string name="uid_caption_closed_caption_ko">자막</string>
+    <string name="uid_caption_closed_caption_en">Caption</string>
+    <string name="uid_caption_closed_caption_de">Untertitel</string>
+    <string name="uid_caption_closed_caption_it">Sottotitoli</string>
+    <string name="uid_caption_closed_caption_fr">Sous-titres</string>
+    <string name="uid_caption_closed_caption_pl">Napisy</string>
+    <string name="uid_caption_closed_caption_pt">Legenda</string>
+    <string name="uid_caption_closed_caption_es">Leyenda</string>
+    <string name="uid_caption_closed_caption_zh_TW">字幕</string>
+    <string name="uid_caption_option_ko">옵션</string>
+    <string name="uid_caption_option_en">Options</string>
+    <string name="uid_caption_option_de">Optionen</string>
+    <string name="uid_caption_option_it">Opzioni</string>
+    <string name="uid_caption_option_fr">Options</string>
+    <string name="uid_caption_option_pl">Opcje</string>
+    <string name="uid_caption_option_pt">Opções</string>
+    <string name="uid_caption_option_es">Opciones</string>
+    <string name="uid_caption_option_zh_TW">選項</string>
+    <string name="uid_caption_delete_ko">삭제</string>
+    <string name="uid_caption_delete_ja">削除</string>
+    <string name="uid_caption_delete_en">Delete</string>
+    <string name="uid_caption_delete_de">Entfernen</string>
+    <string name="uid_caption_delete_it">Delete</string>
+    <string name="uid_caption_delete_fr">Supprimer</string>
+    <string name="uid_caption_delete_pl">Usuń</string>
+    <string name="uid_caption_delete_pt">Excluir</string>
+    <string name="uid_caption_delete_es">Excluir</string>
+    <string name="uid_caption_delete_zh_TW">刪除</string>
+    <string name="uid_caption_irdeto_notice_ko">Irdeto Notice</string>
+    <string name="uid_caption_irdeto_notice_en">Irdeto Notice</string>
+    <string name="uid_caption_irdeto_notice_pl">Wiadomość Irdeto</string>
+    <string name="uid_caption_irdeto_notice_zh_TW">愛迪德系统 注意</string>
+    <string name="uid_caption_irdeto_info_ko">Irdeto Info.</string>
+    <string name="uid_caption_irdeto_info_en">Irdeto Info.</string>
+    <string name="uid_caption_irdeto_info_pl">Irdeto Info.</string>
+    <string name="uid_caption_irdeto_info_zh_TW">愛迪德系统訊息</string>
+    <string name="uid_caption_irdeto_ca_ko">CA Status</string>
+    <string name="uid_caption_irdeto_ca_en">CA Status</string>
+    <string name="uid_caption_irdeto_ca_pl">CA Status</string>
+    <string name="uid_caption_irdeto_ca_zh_TW">CA 狀態</string>
+    <string name="uid_caption_irdeto_emm_ko">EMM Service Status</string>
+    <string name="uid_caption_irdeto_emm_en">EMM Service Status</string>
+    <string name="uid_caption_irdeto_emm_pl">EMM Service Status</string>
+    <string name="uid_caption_irdeto_emm_zh_TW">EMM 狀態</string>
+    <string name="uid_caption_irdeto_des_ko">Descramble ServiceStatus</string>
+    <string name="uid_caption_irdeto_des_en">Descramble Service Status</string>
+    <string name="uid_caption_irdeto_des_pl">Descramble Service Status</string>
+    <string name="uid_caption_irdeto_des_zh_TW">解碼器狀態</string>
+    <string name="uid_caption_irdeto_product_ko">Product Status</string>
+    <string name="uid_caption_irdeto_product_en">Product Status</string>
+    <string name="uid_caption_irdeto_product_pl">Product Status</string>
+    <string name="uid_caption_irdeto_product_zh_TW">產品狀態</string>
+    <string name="uid_caption_irdeto_component_ko">Component Version</string>
+    <string name="uid_caption_irdeto_component_en">Component Version</string>
+    <string name="uid_caption_irdeto_component_pl">Component Version</string>
+    <string name="uid_caption_irdeto_component_zh_TW">完成版本</string>
+    <string name="uid_caption_bluetooth_ko">블루투스</string>
+    <string name="uid_caption_bluetooth_en">Bluetooth</string>
+    <string name="uid_caption_bluetooth_de">Bluetooth</string>
+    <string name="uid_caption_bluetooth_it">Bluetooth</string>
+    <string name="uid_caption_bluetooth_fr">Bluetooth</string>
+    <string name="uid_caption_bluetooth_pl">Bluetooth</string>
+    <string name="uid_caption_bluetooth_pt">Bluetooth</string>
+    <string name="uid_caption_bluetooth_es">Bluetooth</string>
+    <string name="uid_caption_bluetooth_zh_TW">Bluetooth</string>
+    <string name="uid_message_bluetooth_warn_ko">블루투스 사용하면서 TV를 시청할 경우에는 끈김 현상이 나타날 수 있습니다.</string>
+    <string name="uid_message_bluetooth_warn_en">"If you're using bluetooth, you may start seeing a signal lag."</string>
+    <string name="uid_message_bluetooth_warn_de">Wenn Sie Bluetooth verwenden, bemerken Sie anfangs möglicherweise eine Signalverzögerung.</string>
+    <string name="uid_message_bluetooth_warn_it">Se si usa un dispositivo bluetooth potrebbe verificarsi un ritardo di segnale.</string>
+    <string name="uid_message_bluetooth_warn_fr">Si vous utilisez Bluetooth, vous risquez de constater un retard du signal.</string>
+    <string name="uid_message_bluetooth_warn_pl">Jeśli używasz bluetooth możesz zauważyć problemy z opóźnieniem sygnału.</string>
+    <string name="uid_message_bluetooth_warn_pt">Se estiver utilizando Bluetooth, você poderá verificar um atraso no sinal.</string>
+    <string name="uid_message_bluetooth_warn_es">Si utiliza Bluetooth, puede experimentar una demora de la señal.</string>
+    <string name="uid_message_bluetooth_warn_zh_TW">如果你正使用藍芽，你可以看到藍芽信號閃爍。</string>
+    <string name="uid_caption_donot_show_again_ko">다음부터 표시하지 않음</string>
+    <string name="uid_caption_donot_show_again_ja">次回から表示しない</string>
+    <string name="uid_caption_donot_show_again_en">Do not show again</string>
+    <string name="uid_caption_donot_show_again_de">Nicht erneut anzeigen</string>
+    <string name="uid_caption_donot_show_again_it">Non mostrare più questo messaggio</string>
+    <string name="uid_caption_donot_show_again_fr">Ne plus afficher ce message</string>
+    <string name="uid_caption_donot_show_again_pl">Nie pokazuj tego ponownie</string>
+    <string name="uid_caption_donot_show_again_pt">Não Mostrar Essa Mensagem Novamente</string>
+    <string name="uid_caption_donot_show_again_es">No mostrar Este Mensaje Nuevamente</string>
+    <string name="uid_caption_donot_show_again_zh_TW">不要再顯示</string>
+    <string name="uid_caption_hd_channel_ko">HD 채널 재생 경고</string>
+    <string name="uid_caption_hd_channel_en">Warning</string>
+    <string name="uid_caption_hd_channel_de">Warnung</string>
+    <string name="uid_caption_hd_channel_it">Avvertimento</string>
+    <string name="uid_caption_hd_channel_fr">Attention</string>
+    <string name="uid_caption_hd_channel_pl">Warning</string>
+    <string name="uid_caption_hd_channel_pt">Warning</string>
+    <string name="uid_caption_hd_channel_es">Advertencia</string>
+    <string name="uid_caption_hd_channel_zh_TW">警告</string>
+    <string name="uid_message_hd_channel_warn_ko">이 채널은 HD 방송으로 시청중에 끊김 현상이 발생할 수 있습니다.</string>
+    <string name="uid_message_hd_channel_warn_en">"This is an HD channel. 
+The video playback may be stuttering due to high resolution."</string>
+    <string name="uid_message_hd_channel_warn_de">"Das ist ein HD Sender. 
+Wegen der hohen Auflösung kann die Videowiedergabe stocken."</string>
+    <string name="uid_message_hd_channel_warn_it">"Si tratta di un canale HD. 
+A causa della alta definizione può darsi che ci siano interruzioni durante la riproduzione di video."</string>
+    <string name="uid_message_hd_channel_warn_fr">"C'est une chaîne de haute définition.
+La lecture vidéo peut être saccadée en raison de la haute résolution."</string>
+    <string name="uid_message_hd_channel_warn_pl">"To jest kanał HD. 
+Nagranie video może się zacinać przy dużej rozdzielczości."</string>
+    <string name="uid_message_hd_channel_warn_es">"Se trata de un canal HD.
+La reproducción de vídeo puede entrecortarse debido a la alta resolución."</string>
+    <string name="uid_caption_new_tv_acc_ko">새 TV 액세서리</string>
+    <string name="uid_caption_new_tv_acc_en">New TV Accessory</string>
+    <string name="uid_caption_new_tv_acc_pl">Nowy dekoder TV</string>
+    <string name="uid_message_set_password_ko">액세서리의 암호를 설정하십시오.</string>
+    <string name="uid_message_set_password_en">Set up the initial password of your accessory.</string>
+    <string name="uid_message_set_password_pl">Ustaw hasło dla dekodera TV.</string>
+    <string name="uid_caption_tv_acc_ko">TV 액세서리</string>
+    <string name="uid_caption_tv_acc_en">TV Accessory</string>
+    <string name="uid_caption_tv_acc_pl">Dekoder TV</string>
+    <string name="uid_message_enter_password_ko">액세서리의 암호를 입력하십시오.</string>
+    <string name="uid_message_enter_password_en">Enter the password of your accessory.</string>
+    <string name="uid_message_enter_password_pl">Wpisz hasło dla Twojego dekodera TV.</string>
+    <string name="uid_message_invalid_password_ko">"잘못된 암호입니다.
+암호를 변경하려 리셋 홀에 핀 등을 찔러 넣어 액세서리를 초기화하십시오."</string>
+    <string name="uid_message_invalid_password_en">"Incorrect Password.
+To change your password again, you need to reset your accessory to its factory settings by inserting a paper clip into the reset hole."</string>
+    <string name="uid_message_invalid_password_pl">"Hasło niepoprawne.
+W celu zmiany hasła należy zresetować dekoder TV do ustawień fabrycznych. Reset odbywa się poprzez wsunięcie spinacza do papieru w otwór fabryczny na czas kilku sekund."</string>
+    <string name="uid_caption_quality_ko">화질</string>
+    <string name="uid_caption_quality_en">Quality</string>
+    <string name="uid_caption_quality_pl">Jakość</string>
+    <string name="uid_caption_quality_zh_TW">信號品質</string>
+    <string name="uid_caption_unknown_ko">알수없음</string>
+    <string name="uid_caption_unknown_en">Unknown</string>
+    <string name="uid_caption_unknown_pl">Nieznany</string>
+    <string name="uid_caption_unknown_zh_TW">不知</string>
+    <string name="uid_caption_tv_signal_ko">TV 수신 강도</string>
+    <string name="uid_caption_tv_signal_ja">TV受信強度</string>
+    <string name="uid_caption_tv_signal_en">TV Signal</string>
+    <string name="uid_caption_tv_signal_de">TV-Signal</string>
+    <string name="uid_caption_tv_signal_it">Segnale TV</string>
+    <string name="uid_caption_tv_signal_fr">Signal TV</string>
+    <string name="uid_caption_tv_signal_pl">Sygnał TV</string>
+    <string name="uid_caption_tv_signal_pt">Sinal da TV</string>
+    <string name="uid_caption_tv_signal_es">Señal de TV</string>
+    <string name="uid_caption_tv_signal_zh_TW">電視訊號</string>
+    <string name="uid_caption_acc_battery_ko">액세서리 배터리</string>
+    <string name="uid_caption_acc_battery_ja">バッテリー残量</string>
+    <string name="uid_caption_acc_battery_en">Accessory Battery</string>
+    <string name="uid_caption_acc_battery_de">Akku des Geräts</string>
+    <string name="uid_caption_acc_battery_it">Batteria accessorio</string>
+    <string name="uid_caption_acc_battery_fr">"Batterie de l'accessoire"</string>
+    <string name="uid_caption_acc_battery_pl">Bateria dekodera</string>
+    <string name="uid_caption_acc_battery_pt">Bateria do Acessório</string>
+    <string name="uid_caption_acc_battery_es">Batería del Accesorio</string>
+    <string name="uid_caption_acc_battery_zh_TW">配件電池</string>
+    <string name="uid_caption_acc_firmware_ko">액세서리 펌웨어</string>
+    <string name="uid_caption_acc_firmware_ja">ファームウェア</string>
+    <string name="uid_caption_acc_firmware_en">Accessory Firmware</string>
+    <string name="uid_caption_acc_firmware_de">Firmware des Geräts</string>
+    <string name="uid_caption_acc_firmware_it">Firmware accessorio</string>
+    <string name="uid_caption_acc_firmware_fr">"Micrologiciel de l'accessoire"</string>
+    <string name="uid_caption_acc_firmware_pl">Firmware dekodera</string>
+    <string name="uid_caption_acc_firmware_pt">Versão do Firmware</string>
+    <string name="uid_caption_acc_firmware_es">Versión del Firmware</string>
+    <string name="uid_caption_acc_firmware_zh_TW">配件韌體</string>
+    <string name="uid_caption_show_signal_level_ko">신호 강도 표시</string>
+    <string name="uid_caption_show_signal_level_en">Show Signal Level</string>
+    <string name="uid_caption_show_signal_level_de">Signalstärke anzeigen</string>
+    <string name="uid_caption_show_signal_level_it">Mostra livello segnale</string>
+    <string name="uid_caption_show_signal_level_fr">Afficher le niveau du signal</string>
+    <string name="uid_caption_show_signal_level_pl">Wskaźnik poziomu sygnału</string>
+    <string name="uid_caption_show_signal_level_zh_TW">信號強度</string>
+    <string name="uid_message_select_quality_ko">표준 화질과 고화질 중에서 선택하십시오.</string>
+    <string name="uid_message_select_quality_en">Select a standard quality or high quality.</string>
+    <string name="uid_message_select_quality_de">Wählen Sie entweder die normale oder die hohe Qualität.</string>
+    <string name="uid_message_select_quality_it">Selezionare qualità standard o qualità elevata.</string>
+    <string name="uid_message_select_quality_fr">Sélectionnez la qualité standard ou la haute qualité.</string>
+    <string name="uid_message_select_quality_pl">Wybierz jakość kodowanych kanałów telewizyjnych.</string>
+    <string name="uid_message_select_quality_zh_TW">選擇標準或高清品質。</string>
+    <string name="uid_caption_standrad_quality_ko">표준</string>
+    <string name="uid_caption_standrad_quality_en">Standard</string>
+    <string name="uid_caption_standrad_quality_de">Standard</string>
+    <string name="uid_caption_standrad_quality_it">Standard</string>
+    <string name="uid_caption_standrad_quality_fr">Standard</string>
+    <string name="uid_caption_standrad_quality_pl">Standardowa</string>
+    <string name="uid_caption_standrad_quality_zh_TW">標準</string>
+    <string name="uid_caption_high_quality_ko">고화질</string>
+    <string name="uid_caption_high_quality_en">High</string>
+    <string name="uid_caption_high_quality_de">Hoch</string>
+    <string name="uid_caption_high_quality_it">Elevata</string>
+    <string name="uid_caption_high_quality_fr">Haute</string>
+    <string name="uid_caption_high_quality_pl">Wysoka</string>
+    <string name="uid_caption_high_quality_zh_TW">強</string>
+    <string name="uid_caption_ch_list_changed_ko">채널 목록 변경</string>
+    <string name="uid_caption_ch_list_changed_en">Channel List Changed</string>
+    <string name="uid_caption_ch_list_changed_pl">Lista kanałów została zmieniona</string>
+    <string name="uid_caption_ch_list_changed_pt">Lista de canais modificada</string>
+    <string name="uid_caption_ch_list_changed_es">Lista de canales modificado</string>
+    <string name="uid_caption_ch_list_changed_zh_TW">改變頻道列表</string>
+    <string name="uid_message_ch_list_changed_ko">"채널 목록이 변경되었습니다.
+채널 스캔을 하시겠습니까?"</string>
+    <string name="uid_message_ch_list_changed_en">"The channel list has been changed.
+Would you like to scan for channels?"</string>
+    <string name="uid_message_ch_list_changed_pl">"Zmieniono listę kanałów.
+Czy chcesz zainstalować nowe kanały?"</string>
+    <string name="uid_message_ch_list_changed_pt">"A lista de canais foi modificada.
+Deseja buscar canais?"</string>
+    <string name="uid_message_ch_list_changed_es">"La lista de los canales fue modificado.
+Quieres buscar canales?"</string>
+    <string name="uid_message_ch_list_changed_zh_TW">頻道表已經改變，要從新掃描嗎?</string>
+    <string name="uid_caption_week_sun_ko">일</string>
+    <string name="uid_caption_week_sun_en">Sun</string>
+    <string name="uid_caption_week_sun_de">So</string>
+    <string name="uid_caption_week_sun_it">Dom</string>
+    <string name="uid_caption_week_sun_fr">Dim</string>
+    <string name="uid_caption_week_sun_pl">niedz.</string>
+    <string name="uid_caption_week_sun_pt">Dom</string>
+    <string name="uid_caption_week_sun_es">Dom</string>
+    <string name="uid_caption_week_sun_zh_TW">星期日</string>
+    <string name="uid_caption_week_mon_ko">월</string>
+    <string name="uid_caption_week_mon_en">Mon</string>
+    <string name="uid_caption_week_mon_de">Mo</string>
+    <string name="uid_caption_week_mon_it">Lun</string>
+    <string name="uid_caption_week_mon_fr">Lun</string>
+    <string name="uid_caption_week_mon_pl">pon.</string>
+    <string name="uid_caption_week_mon_pt">Seg</string>
+    <string name="uid_caption_week_mon_es">Lun</string>
+    <string name="uid_caption_week_mon_zh_TW">星期一</string>
+    <string name="uid_caption_week_tue_ko">화</string>
+    <string name="uid_caption_week_tue_en">Tue</string>
+    <string name="uid_caption_week_tue_de">Di</string>
+    <string name="uid_caption_week_tue_it">Mar</string>
+    <string name="uid_caption_week_tue_fr">Mar</string>
+    <string name="uid_caption_week_tue_pl">wt.</string>
+    <string name="uid_caption_week_tue_pt">Ter</string>
+    <string name="uid_caption_week_tue_es">Mar</string>
+    <string name="uid_caption_week_tue_zh_TW">星期二</string>
+    <string name="uid_caption_week_wed_ko">수</string>
+    <string name="uid_caption_week_wed_en">Wed</string>
+    <string name="uid_caption_week_wed_de">Mi</string>
+    <string name="uid_caption_week_wed_it">Mer</string>
+    <string name="uid_caption_week_wed_fr">Mer</string>
+    <string name="uid_caption_week_wed_pl">śr.</string>
+    <string name="uid_caption_week_wed_pt">Qua</string>
+    <string name="uid_caption_week_wed_es">Mié</string>
+    <string name="uid_caption_week_wed_zh_TW">星期三</string>
+    <string name="uid_caption_week_thu_ko">목</string>
+    <string name="uid_caption_week_thu_en">Thu</string>
+    <string name="uid_caption_week_thu_de">Do</string>
+    <string name="uid_caption_week_thu_it">Gio</string>
+    <string name="uid_caption_week_thu_fr">Jeu</string>
+    <string name="uid_caption_week_thu_pl">czw.</string>
+    <string name="uid_caption_week_thu_pt">Qui</string>
+    <string name="uid_caption_week_thu_es">Jue</string>
+    <string name="uid_caption_week_thu_zh_TW">星期四</string>
+    <string name="uid_caption_week_fri_ko">금</string>
+    <string name="uid_caption_week_fri_en">Fri</string>
+    <string name="uid_caption_week_fri_de">Fr</string>
+    <string name="uid_caption_week_fri_it">Ven</string>
+    <string name="uid_caption_week_fri_fr">Ven</string>
+    <string name="uid_caption_week_fri_pl">pt.</string>
+    <string name="uid_caption_week_fri_pt">Sex</string>
+    <string name="uid_caption_week_fri_es">Vie</string>
+    <string name="uid_caption_week_fri_zh_TW">星期五</string>
+    <string name="uid_caption_week_sat_ko">토</string>
+    <string name="uid_caption_week_sat_en">Sat</string>
+    <string name="uid_caption_week_sat_de">Sa</string>
+    <string name="uid_caption_week_sat_it">Sab</string>
+    <string name="uid_caption_week_sat_fr">Sam</string>
+    <string name="uid_caption_week_sat_pl">sob.</string>
+    <string name="uid_caption_week_sat_pt">Sáb</string>
+    <string name="uid_caption_week_sat_es">Sáb</string>
+    <string name="uid_caption_week_sat_zh_TW">星期六</string>
+    <string name="uid_caption_month_1_ko">1월</string>
+    <string name="uid_caption_month_1_en">Jan</string>
+    <string name="uid_caption_month_1_de">Jan</string>
+    <string name="uid_caption_month_1_it">Gen</string>
+    <string name="uid_caption_month_1_fr">Jan</string>
+    <string name="uid_caption_month_1_pl">sty.</string>
+    <string name="uid_caption_month_1_pt">Jan</string>
+    <string name="uid_caption_month_1_es">Ene</string>
+    <string name="uid_caption_month_1_zh_TW">一月</string>
+    <string name="uid_caption_month_2_ko">2월</string>
+    <string name="uid_caption_month_2_en">Feb</string>
+    <string name="uid_caption_month_2_de">Feb</string>
+    <string name="uid_caption_month_2_it">Feb</string>
+    <string name="uid_caption_month_2_fr">Fév</string>
+    <string name="uid_caption_month_2_pl">lut.</string>
+    <string name="uid_caption_month_2_pt">Fev</string>
+    <string name="uid_caption_month_2_es">Feb</string>
+    <string name="uid_caption_month_2_zh_TW">二月</string>
+    <string name="uid_caption_month_3_ko">3월</string>
+    <string name="uid_caption_month_3_en">Mar</string>
+    <string name="uid_caption_month_3_de">Mrz</string>
+    <string name="uid_caption_month_3_it">Mar</string>
+    <string name="uid_caption_month_3_fr">Mar</string>
+    <string name="uid_caption_month_3_pl">mar.</string>
+    <string name="uid_caption_month_3_pt">Mar</string>
+    <string name="uid_caption_month_3_es">Mar</string>
+    <string name="uid_caption_month_3_zh_TW">三月</string>
+    <string name="uid_caption_month_4_ko">4월</string>
+    <string name="uid_caption_month_4_en">Apr</string>
+    <string name="uid_caption_month_4_de">Apr</string>
+    <string name="uid_caption_month_4_it">Apr</string>
+    <string name="uid_caption_month_4_fr">Avr</string>
+    <string name="uid_caption_month_4_pl">kwi.</string>
+    <string name="uid_caption_month_4_pt">Abr</string>
+    <string name="uid_caption_month_4_es">Abr</string>
+    <string name="uid_caption_month_4_zh_TW">四月</string>
+    <string name="uid_caption_month_5_ko">5월</string>
+    <string name="uid_caption_month_5_en">May</string>
+    <string name="uid_caption_month_5_de">Mai</string>
+    <string name="uid_caption_month_5_it">Mag</string>
+    <string name="uid_caption_month_5_fr">Mai</string>
+    <string name="uid_caption_month_5_pl">maj</string>
+    <string name="uid_caption_month_5_pt">Mai</string>
+    <string name="uid_caption_month_5_es">May</string>
+    <string name="uid_caption_month_5_zh_TW">五月</string>
+    <string name="uid_caption_month_6_ko">6월</string>
+    <string name="uid_caption_month_6_en">Jun</string>
+    <string name="uid_caption_month_6_de">Jun</string>
+    <string name="uid_caption_month_6_it">Giu</string>
+    <string name="uid_caption_month_6_fr">Jun</string>
+    <string name="uid_caption_month_6_pl">cze.</string>
+    <string name="uid_caption_month_6_pt">Jun</string>
+    <string name="uid_caption_month_6_es">Jun</string>
+    <string name="uid_caption_month_6_zh_TW">六月</string>
+    <string name="uid_caption_month_7_ko">7월</string>
+    <string name="uid_caption_month_7_en">Jul</string>
+    <string name="uid_caption_month_7_de">Jul</string>
+    <string name="uid_caption_month_7_it">Lug</string>
+    <string name="uid_caption_month_7_fr">Jul</string>
+    <string name="uid_caption_month_7_pl">lip.</string>
+    <string name="uid_caption_month_7_pt">Jul</string>
+    <string name="uid_caption_month_7_es">Jul</string>
+    <string name="uid_caption_month_7_zh_TW">七月</string>
+    <string name="uid_caption_month_8_ko">8월</string>
+    <string name="uid_caption_month_8_en">Aug</string>
+    <string name="uid_caption_month_8_de">Aug</string>
+    <string name="uid_caption_month_8_it">Ago</string>
+    <string name="uid_caption_month_8_fr">Aoû</string>
+    <string name="uid_caption_month_8_pl">sie.</string>
+    <string name="uid_caption_month_8_pt">Ago</string>
+    <string name="uid_caption_month_8_es">Ago</string>
+    <string name="uid_caption_month_8_zh_TW">八月</string>
+    <string name="uid_caption_month_9_ko">9월</string>
+    <string name="uid_caption_month_9_en">Sep</string>
+    <string name="uid_caption_month_9_de">Sep</string>
+    <string name="uid_caption_month_9_it">Set</string>
+    <string name="uid_caption_month_9_fr">Sep</string>
+    <string name="uid_caption_month_9_pl">wrz.</string>
+    <string name="uid_caption_month_9_pt">Set</string>
+    <string name="uid_caption_month_9_es">Sep</string>
+    <string name="uid_caption_month_9_zh_TW">九月</string>
+    <string name="uid_caption_month_10_ko">10월</string>
+    <string name="uid_caption_month_10_en">Oct</string>
+    <string name="uid_caption_month_10_de">Okt</string>
+    <string name="uid_caption_month_10_it">Ott</string>
+    <string name="uid_caption_month_10_fr">Oct</string>
+    <string name="uid_caption_month_10_pl">paź.</string>
+    <string name="uid_caption_month_10_pt">Out</string>
+    <string name="uid_caption_month_10_es">Oct</string>
+    <string name="uid_caption_month_10_zh_TW">十月</string>
+    <string name="uid_caption_month_11_ko">11월</string>
+    <string name="uid_caption_month_11_en">Nov</string>
+    <string name="uid_caption_month_11_de">Nov</string>
+    <string name="uid_caption_month_11_it">Nov</string>
+    <string name="uid_caption_month_11_fr">Nov</string>
+    <string name="uid_caption_month_11_pl">lis.</string>
+    <string name="uid_caption_month_11_pt">Nov</string>
+    <string name="uid_caption_month_11_es">Nov</string>
+    <string name="uid_caption_month_11_zh_TW">十一月</string>
+    <string name="uid_caption_month_12_ko">12월</string>
+    <string name="uid_caption_month_12_en">Dec</string>
+    <string name="uid_caption_month_12_de">Dez</string>
+    <string name="uid_caption_month_12_it">Dic</string>
+    <string name="uid_caption_month_12_fr">Déc</string>
+    <string name="uid_caption_month_12_pl">gru.</string>
+    <string name="uid_caption_month_12_pt">Dez</string>
+    <string name="uid_caption_month_12_es">Dic</string>
+    <string name="uid_caption_month_12_zh_TW">十二月</string>
+    <string name="uid_caption_minute_ko">분</string>
+    <string name="uid_caption_minute_ja">分</string>
+    <string name="uid_caption_minute_en">min.</string>
+    <string name="uid_caption_minute_de">min.</string>
+    <string name="uid_caption_minute_it">min.</string>
+    <string name="uid_caption_minute_fr">min</string>
+    <string name="uid_caption_minute_pl">min</string>
+    <string name="uid_caption_minute_pt">min</string>
+    <string name="uid_caption_minute_es">min</string>
+    <string name="uid_caption_minute_zh_TW">分</string>
+    <string name="uid_caption_second_ko">초</string>
+    <string name="uid_caption_second_ja">秒</string>
+    <string name="uid_caption_second_en">sec.</string>
+    <string name="uid_caption_second_de">sek.</string>
+    <string name="uid_caption_second_it">sec.</string>
+    <string name="uid_caption_second_fr">sec</string>
+    <string name="uid_caption_second_pl">sek</string>
+    <string name="uid_caption_second_pt">seg</string>
+    <string name="uid_caption_second_es">seg</string>
+    <string name="uid_caption_second_zh_TW">秒</string>
+    <string name="uid_message_not_supported_device_ko">지원하지 않는 단말기입니다.</string>
+    <string name="uid_message_not_supported_device_en">Not supported device.</string>
+    <string name="uid_message_not_supported_device_de">Nicht unterstütztes Gerät.</string>
+    <string name="uid_message_not_supported_device_it">Il dispositivo non è sopportato.</string>
+    <string name="uid_message_not_supported_device_fr">"l' appareil n'est pas supporté."</string>
+    <string name="uid_message_not_supported_device_pl">Urządzenie nie obsługiwane.</string>
+    <string name="uid_message_not_supported_device_pt">Dispositivo não compatível.</string>
+    <string name="uid_message_not_supported_device_es">El dispositivo no es soportado.</string>
+    <string name="uid_message_not_supported_device_zh_TW">不支援裝置。</string>
+    <string name="uid_message_jailbroken_device_ko">탈옥한 단말기는 지원하지 않습니다.</string>
+    <string name="uid_message_jailbroken_device_en">Rooted device is not supported.</string>
+    <string name="uid_message_jailbroken_device_de">Root-Devices werden nicht unterstützt.</string>
+    <string name="uid_message_jailbroken_device_it">Dispositivi Root non sono supportati.</string>
+    <string name="uid_message_jailbroken_device_fr">Appareils Jailbreak ne sont pas soutenus.</string>
+    <string name="uid_message_jailbroken_device_pl">Brak wsparcia dla Rooted device.</string>
+    <string name="uid_message_jailbroken_device_pt">O dispositivo de origem não é compatível.</string>
+    <string name="uid_message_jailbroken_device_es">El dispositivo de origen no es compatible.</string>
+    <string name="uid_message_jailbroken_device_zh_TW">不支援Root過的裝置。</string>
+    <string name="uid_caption_gateway_ko">Gateway 기본 설정</string>
+    <string name="uid_caption_gateway_en">Default Gateway</string>
+    <string name="uid_caption_gateway_pl">Brama domyślna</string>
+    <string name="uid_caption_gateway_zh_TW">內定的閘道</string>
+    <string name="uid_caption_australia_ko">호주</string>
+    <string name="uid_caption_australia_en">Australia</string>
+    <string name="uid_caption_australia_de">Australien</string>
+    <string name="uid_caption_australia_it">Australia</string>
+    <string name="uid_caption_australia_fr">Australie</string>
+    <string name="uid_caption_australia_pl">Australia</string>
+    <string name="uid_caption_australia_pt">Austrália</string>
+    <string name="uid_caption_australia_es">Australia</string>
+    <string name="uid_caption_australia_zh_TW">澳洲</string>
+    <string name="uid_caption_austria_ko">오스트리아</string>
+    <string name="uid_caption_austria_en">Austria</string>
+    <string name="uid_caption_austria_de">Österreich</string>
+    <string name="uid_caption_austria_it">Austria</string>
+    <string name="uid_caption_austria_fr">Autriche</string>
+    <string name="uid_caption_austria_pl">Austria</string>
+    <string name="uid_caption_austria_pt">Áustria</string>
+    <string name="uid_caption_austria_es">Austria</string>
+    <string name="uid_caption_austria_zh_TW">奧地利</string>
+    <string name="uid_caption_belgium_ko">벨기에</string>
+    <string name="uid_caption_belgium_en">Belgium</string>
+    <string name="uid_caption_belgium_de">Belgien</string>
+    <string name="uid_caption_belgium_it">Belgio</string>
+    <string name="uid_caption_belgium_fr">Belgique</string>
+    <string name="uid_caption_belgium_pl">Belgia</string>
+    <string name="uid_caption_belgium_pt">Bélgica</string>
+    <string name="uid_caption_belgium_es">Belgica</string>
+    <string name="uid_caption_belgium_zh_TW">比利時</string>
+    <string name="uid_caption_britain_ko">영국</string>
+    <string name="uid_caption_britain_en">Britain</string>
+    <string name="uid_caption_britain_de">Großbritannien</string>
+    <string name="uid_caption_britain_it">Gran Bretagna</string>
+    <string name="uid_caption_britain_fr">Grande-Bretagne</string>
+    <string name="uid_caption_britain_pl">Wielka Brytania</string>
+    <string name="uid_caption_britain_pt">Grã-Bretanha</string>
+    <string name="uid_caption_britain_es">Gran-Bretaña</string>
+    <string name="uid_caption_britain_zh_TW">英國</string>
+    <string name="uid_caption_bulgaria_ko">불가리아</string>
+    <string name="uid_caption_bulgaria_en">Bulgaria</string>
+    <string name="uid_caption_bulgaria_de">Bulgarien</string>
+    <string name="uid_caption_bulgaria_it">Bulgaria</string>
+    <string name="uid_caption_bulgaria_fr">Bulgarie</string>
+    <string name="uid_caption_bulgaria_pl">Bułgaria</string>
+    <string name="uid_caption_bulgaria_pt">Bulgária</string>
+    <string name="uid_caption_bulgaria_es">Bulgaria</string>
+    <string name="uid_caption_bulgaria_zh_TW">保加利亞</string>
+    <string name="uid_caption_china_ko">중국</string>
+    <string name="uid_caption_china_en">China</string>
+    <string name="uid_caption_china_de">China</string>
+    <string name="uid_caption_china_it">Cina</string>
+    <string name="uid_caption_china_fr">Chine</string>
+    <string name="uid_caption_china_pl">Chiny</string>
+    <string name="uid_caption_china_pt">China</string>
+    <string name="uid_caption_china_es">China</string>
+    <string name="uid_caption_china_zh_TW">中國</string>
+    <string name="uid_caption_croatia_ko">크로아티아</string>
+    <string name="uid_caption_croatia_en">Croatia</string>
+    <string name="uid_caption_croatia_de">Kroatien</string>
+    <string name="uid_caption_croatia_it">Croazia</string>
+    <string name="uid_caption_croatia_fr">Croatie</string>
+    <string name="uid_caption_croatia_pl">Chorwacja</string>
+    <string name="uid_caption_croatia_pt">Croácia</string>
+    <string name="uid_caption_croatia_es">Croacia</string>
+    <string name="uid_caption_croatia_zh_TW">克羅地亞</string>
+    <string name="uid_caption_czech_ko">체코</string>
+    <string name="uid_caption_czech_en">Czech</string>
+    <string name="uid_caption_czech_de">Tschechien</string>
+    <string name="uid_caption_czech_it">Repubblica Ceca</string>
+    <string name="uid_caption_czech_fr">République tchèque</string>
+    <string name="uid_caption_czech_pl">Czechy</string>
+    <string name="uid_caption_czech_pt">República Tcheca</string>
+    <string name="uid_caption_czech_es">Republica Tcheca</string>
+    <string name="uid_caption_czech_zh_TW">捷克</string>
+    <string name="uid_caption_denmark_ko">덴마크</string>
+    <string name="uid_caption_denmark_en">Denmark</string>
+    <string name="uid_caption_denmark_de">Dänemark</string>
+    <string name="uid_caption_denmark_it">Danimarca</string>
+    <string name="uid_caption_denmark_fr">Danemark</string>
+    <string name="uid_caption_denmark_pl">Dania</string>
+    <string name="uid_caption_denmark_pt">Dinamarca</string>
+    <string name="uid_caption_denmark_es">Dinamarca</string>
+    <string name="uid_caption_denmark_zh_TW">丹麥</string>
+    <string name="uid_caption_finland_ko">핀란드</string>
+    <string name="uid_caption_finland_en">Finland</string>
+    <string name="uid_caption_finland_de">Finnland</string>
+    <string name="uid_caption_finland_it">Finlandia</string>
+    <string name="uid_caption_finland_fr">Finlande</string>
+    <string name="uid_caption_finland_pl">Finlandia</string>
+    <string name="uid_caption_finland_pt">Finlândia</string>
+    <string name="uid_caption_finland_es">Finlandia</string>
+    <string name="uid_caption_finland_zh_TW">芬蘭</string>
+    <string name="uid_caption_france_ko">프랑스</string>
+    <string name="uid_caption_france_en">France</string>
+    <string name="uid_caption_france_de">Frankreich</string>
+    <string name="uid_caption_france_it">Francia</string>
+    <string name="uid_caption_france_fr">France</string>
+    <string name="uid_caption_france_pl">Francja</string>
+    <string name="uid_caption_france_pt">França</string>
+    <string name="uid_caption_france_es">Francia</string>
+    <string name="uid_caption_france_zh_TW">法國</string>
+    <string name="uid_caption_germany_ko">독일</string>
+    <string name="uid_caption_germany_en">Germany</string>
+    <string name="uid_caption_germany_de">Deutschland</string>
+    <string name="uid_caption_germany_it">Germania</string>
+    <string name="uid_caption_germany_fr">Allemagne</string>
+    <string name="uid_caption_germany_pl">Niemcy</string>
+    <string name="uid_caption_germany_pt">Alemanha</string>
+    <string name="uid_caption_germany_es">Alemaña</string>
+    <string name="uid_caption_germany_zh_TW">德國</string>
+    <string name="uid_caption_greece_ko">그리스</string>
+    <string name="uid_caption_greece_en">Greece</string>
+    <string name="uid_caption_greece_de">Griechenland</string>
+    <string name="uid_caption_greece_it">Grecia</string>
+    <string name="uid_caption_greece_fr">Grèce</string>
+    <string name="uid_caption_greece_pl">Grecja</string>
+    <string name="uid_caption_greece_pt">Grécia</string>
+    <string name="uid_caption_greece_es">Grecia</string>
+    <string name="uid_caption_greece_zh_TW">希臘</string>
+    <string name="uid_caption_hungary_ko">헝가리</string>
+    <string name="uid_caption_hungary_en">Hungary</string>
+    <string name="uid_caption_hungary_de">Ungarn</string>
+    <string name="uid_caption_hungary_it">Ungheria</string>
+    <string name="uid_caption_hungary_fr">Hongrie</string>
+    <string name="uid_caption_hungary_pl">Węgry</string>
+    <string name="uid_caption_hungary_pt">Hungria</string>
+    <string name="uid_caption_hungary_es">Hungria</string>
+    <string name="uid_caption_hungary_zh_TW">匈牙利</string>
+    <string name="uid_caption_israel_ko">이스라엘</string>
+    <string name="uid_caption_israel_en">Israel</string>
+    <string name="uid_caption_israel_de">Israel</string>
+    <string name="uid_caption_israel_it">Israele</string>
+    <string name="uid_caption_israel_fr">Israël</string>
+    <string name="uid_caption_israel_pl">Izrael</string>
+    <string name="uid_caption_israel_pt">Israel</string>
+    <string name="uid_caption_israel_es">Israel</string>
+    <string name="uid_caption_israel_zh_TW">以色列</string>
+    <string name="uid_caption_italy_ko">이탈리아</string>
+    <string name="uid_caption_italy_en">Italy</string>
+    <string name="uid_caption_italy_de">Italien</string>
+    <string name="uid_caption_italy_it">Italia</string>
+    <string name="uid_caption_italy_fr">Italie</string>
+    <string name="uid_caption_italy_pl">Włochy</string>
+    <string name="uid_caption_italy_pt">Itália</string>
+    <string name="uid_caption_italy_es">Italia</string>
+    <string name="uid_caption_italy_zh_TW">義大利</string>
+    <string name="uid_caption_netherlands_ko">네덜란드</string>
+    <string name="uid_caption_netherlands_en">Netherlands</string>
+    <string name="uid_caption_netherlands_de">Niederlande</string>
+    <string name="uid_caption_netherlands_it">Olanda</string>
+    <string name="uid_caption_netherlands_fr">Pays-Bas</string>
+    <string name="uid_caption_netherlands_pl">Holandia</string>
+    <string name="uid_caption_netherlands_pt">Holanda</string>
+    <string name="uid_caption_netherlands_es">Holanda</string>
+    <string name="uid_caption_netherlands_zh_TW">荷蘭</string>
+    <string name="uid_caption_newzealand_ko">뉴질랜드</string>
+    <string name="uid_caption_newzealand_en">New Zealand</string>
+    <string name="uid_caption_newzealand_de">Neuseeland</string>
+    <string name="uid_caption_newzealand_it">Nuova Zelanda</string>
+    <string name="uid_caption_newzealand_fr">Nouvelle-Zélande</string>
+    <string name="uid_caption_newzealand_pl">nowa Zelandia</string>
+    <string name="uid_caption_newzealand_pt">Nova Zelândia</string>
+    <string name="uid_caption_newzealand_es">Nueva Zelandia</string>
+    <string name="uid_caption_newzealand_zh_TW">新西蘭</string>
+    <string name="uid_caption_norway_ko">노르웨이</string>
+    <string name="uid_caption_norway_en">Norway</string>
+    <string name="uid_caption_norway_de">Norwegen</string>
+    <string name="uid_caption_norway_it">Norvegia</string>
+    <string name="uid_caption_norway_fr">Norvège</string>
+    <string name="uid_caption_norway_pl">Norwegia</string>
+    <string name="uid_caption_norway_pt">Noruega</string>
+    <string name="uid_caption_norway_es">Noruega</string>
+    <string name="uid_caption_norway_zh_TW">挪威</string>
+    <string name="uid_caption_poland_ko">폴란드</string>
+    <string name="uid_caption_poland_en">Poland</string>
+    <string name="uid_caption_poland_de">Polen</string>
+    <string name="uid_caption_poland_it">Polonia</string>
+    <string name="uid_caption_poland_fr">Pologne</string>
+    <string name="uid_caption_poland_pl">Polska</string>
+    <string name="uid_caption_poland_pt">Polônia</string>
+    <string name="uid_caption_poland_es">Polonia</string>
+    <string name="uid_caption_poland_zh_TW">波蘭</string>
+    <string name="uid_caption_portugal_ko">포르투갈</string>
+    <string name="uid_caption_portugal_en">Portugal</string>
+    <string name="uid_caption_portugal_de">Portugal</string>
+    <string name="uid_caption_portugal_it">Portogallo</string>
+    <string name="uid_caption_portugal_fr">Portugal</string>
+    <string name="uid_caption_portugal_pl">Portugalia</string>
+    <string name="uid_caption_portugal_pt">Portugal</string>
+    <string name="uid_caption_portugal_es">Portugal</string>
+    <string name="uid_caption_portugal_zh_TW">葡萄牙</string>
+    <string name="uid_caption_rumania_ko">루마니아</string>
+    <string name="uid_caption_rumania_en">Rumania</string>
+    <string name="uid_caption_rumania_de">Rumänien</string>
+    <string name="uid_caption_rumania_it">Romania</string>
+    <string name="uid_caption_rumania_fr">Roumanie</string>
+    <string name="uid_caption_rumania_pl">Rumunia</string>
+    <string name="uid_caption_rumania_pt">Romênia</string>
+    <string name="uid_caption_rumania_es">Rumania</string>
+    <string name="uid_caption_rumania_zh_TW">羅馬尼亞</string>
+    <string name="uid_caption_russia_ko">러시아</string>
+    <string name="uid_caption_russia_en">Russia</string>
+    <string name="uid_caption_russia_de">Russland</string>
+    <string name="uid_caption_russia_it">Russia</string>
+    <string name="uid_caption_russia_fr">Russie</string>
+    <string name="uid_caption_russia_pl">Rosja</string>
+    <string name="uid_caption_russia_pt">Rússia</string>
+    <string name="uid_caption_russia_es">Rusia</string>
+    <string name="uid_caption_russia_zh_TW">俄國</string>
+    <string name="uid_caption_singapore_ko">싱가포르</string>
+    <string name="uid_caption_singapore_en">Singapore</string>
+    <string name="uid_caption_singapore_de">Singapur</string>
+    <string name="uid_caption_singapore_it">Singapur</string>
+    <string name="uid_caption_singapore_fr">Singapour</string>
+    <string name="uid_caption_singapore_pl">Singapour</string>
+    <string name="uid_caption_singapore_pt">Cingapura</string>
+    <string name="uid_caption_singapore_es">Singapur</string>
+    <string name="uid_caption_singapore_zh_TW">新加坡</string>
+    <string name="uid_caption_spain_ko">스페인</string>
+    <string name="uid_caption_spain_en">Spain</string>
+    <string name="uid_caption_spain_de">Spanien</string>
+    <string name="uid_caption_spain_it">Spagna</string>
+    <string name="uid_caption_spain_fr">Espagne</string>
+    <string name="uid_caption_spain_pl">Hiszpania</string>
+    <string name="uid_caption_spain_pt">Espanha</string>
+    <string name="uid_caption_spain_es">España</string>
+    <string name="uid_caption_spain_zh_TW">西班牙</string>
+    <string name="uid_caption_sweden_ko">스웨덴</string>
+    <string name="uid_caption_sweden_en">Sweden</string>
+    <string name="uid_caption_sweden_de">Schweden</string>
+    <string name="uid_caption_sweden_it">Svezia</string>
+    <string name="uid_caption_sweden_fr">Suède</string>
+    <string name="uid_caption_sweden_pl">Szwecja</string>
+    <string name="uid_caption_sweden_pt">Suécia</string>
+    <string name="uid_caption_sweden_es">Suecia</string>
+    <string name="uid_caption_sweden_zh_TW">瑞典</string>
+    <string name="uid_caption_switzerland_ko">스위스</string>
+    <string name="uid_caption_switzerland_en">Switzerland</string>
+    <string name="uid_caption_switzerland_de">Schweiz</string>
+    <string name="uid_caption_switzerland_it">Svizzera</string>
+    <string name="uid_caption_switzerland_fr">Suisse</string>
+    <string name="uid_caption_switzerland_pl">Szwajcaria</string>
+    <string name="uid_caption_switzerland_pt">Suíça</string>
+    <string name="uid_caption_switzerland_es">Suiza</string>
+    <string name="uid_caption_switzerland_zh_TW">瑞士</string>
+    <string name="uid_caption_turkey_ko">터키</string>
+    <string name="uid_caption_turkey_en">Turkey</string>
+    <string name="uid_caption_turkey_de">Türkei</string>
+    <string name="uid_caption_turkey_it">Turchia</string>
+    <string name="uid_caption_turkey_fr">Turquie</string>
+    <string name="uid_caption_turkey_pl">Turcja</string>
+    <string name="uid_caption_turkey_pt">Turquia</string>
+    <string name="uid_caption_turkey_es">Turquia</string>
+    <string name="uid_caption_turkey_zh_TW">土耳其</string>
+    <string name="uid_caption_taiwan_ko">대만</string>
+    <string name="uid_caption_taiwan_en">Taiwan</string>
+    <string name="uid_caption_taiwan_de">Taiwan</string>
+    <string name="uid_caption_taiwan_it">Taiwan</string>
+    <string name="uid_caption_taiwan_fr">Taiwan</string>
+    <string name="uid_caption_taiwan_pl">Tajwan</string>
+    <string name="uid_caption_taiwan_pt">Taiwan</string>
+    <string name="uid_caption_taiwan_es">Taiwan</string>
+    <string name="uid_caption_taiwan_zh_TW">台灣</string>
+    <string name="uid_caption_ukraine_ko">우크라이나</string>
+    <string name="uid_caption_ukraine_en">Ukraine</string>
+    <string name="uid_caption_ukraine_de">Ukraine</string>
+    <string name="uid_caption_ukraine_it">Ucraina</string>
+    <string name="uid_caption_ukraine_fr">Ukraine</string>
+    <string name="uid_caption_ukraine_pl">Ukraina</string>
+    <string name="uid_caption_ukraine_pt">Ucrânia</string>
+    <string name="uid_caption_ukraine_es">Ucrania</string>
+    <string name="uid_caption_ukraine_zh_TW">烏克蘭</string>
+    <string name="uid_caption_worldwide_ko">기타</string>
+    <string name="uid_caption_worldwide_en">Other</string>
+    <string name="uid_caption_worldwide_de">Andere</string>
+    <string name="uid_caption_worldwide_it">Altro</string>
+    <string name="uid_caption_worldwide_fr">Autre</string>
+    <string name="uid_caption_worldwide_pl">Inne</string>
+    <string name="uid_caption_worldwide_pt">Outros</string>
+    <string name="uid_caption_worldwide_es">Otros</string>
+    <string name="uid_caption_worldwide_zh_TW">其他</string>
+    <string name="uid_message_acc_low_battery_en">Battery power level is lower than 10%. Please connect charger.</string>
+    <string name="uid_message_acc_low_battery_pl">Poziom naładowania baterii dekodera wynosi 10%. Podłącz urządzenie do ładowarki.</string>
+    <string name="uid_message_acc_low_battery_zh_TW">如果電力低於10%，連接充電器。</string>
+    <string name="uid_message_cas_no_right_pl">Brak uprawnień do oglądania kanału. Proszę czekać na uprawnienia. Proces może potrwać do dwóch godzin. Jeżeli po tym czasie nadal nie możesz oglądać kanału, skontaktuj się z biurem obsługi klienta.</string>
+    <string name="uid_message_psi_updated_en">Channel encryption has been changed. Press [OK] button to retry.</string>
+    <string name="uid_message_psi_updated_pl">Sposób kodowania kanału został zmieniony. Wciśnij przycisk [OK], aby wrócić do oglądania.</string>
+    <string name="uid_message_psi_updated_zh_TW">頻道加密被改變，請按[OK]鍵重試。</string>
+    <string name="uid_caption_manual_scan_ko">수동 스캔</string>
+    <string name="uid_caption_manual_scan_en">Manual scan</string>
+    <string name="uid_caption_manual_scan_pl">Skanowanie manualne</string>
+    <string name="uid_caption_manual_scan_zh_TW">手動掃描</string>
+    <string name="uid_message_enter_channel_num_ko">채널 번호를 입력하십시오.</string>
+    <string name="uid_message_enter_channel_num_en">Enter the channel number</string>
+    <string name="uid_message_enter_channel_num_pl">Wprowadź numer kanału</string>
+    <string name="uid_message_enter_channel_num_zh_TW">輸入頻道號碼</string>
+    <string name="uid_message_check_channel_num_ko">채널 번호를 확인하십시오.</string>
+    <string name="uid_message_check_channel_num_en">Check the channel number</string>
+    <string name="uid_message_check_channel_num_pl">Sprawdź numer kanału</string>
+    <string name="uid_message_check_channel_num_zh_TW">檢查頻道號碼</string>
+    <string name="uid_caption_mail_box_ko">메일 박스</string>
+    <string name="uid_caption_mail_box_en">Mail box</string>
+    <string name="uid_caption_mail_box_pl">Skrzynka odbiorcza</string>
+    <string name="uid_caption_mail_box_zh_TW">信箱</string>
+    <string name="uid_caption_text_message_ko">텍스트 메시지</string>
+    <string name="uid_caption_text_message_en">Text message</string>
+    <string name="uid_caption_text_message_pl">Wiadomość tekstowa</string>
+    <string name="uid_caption_text_message_zh_TW">文字訊息</string>
+    <string name="uid_caption_mail_message_ko">메일 메시지</string>
+    <string name="uid_caption_mail_message_en">Mail message</string>
+    <string name="uid_caption_mail_message_pl">Wiadomość mail</string>
+    <string name="uid_caption_mail_message_zh_TW">郵件訊息</string>
+    <string name="uid_caption_n_of_m_ko">2 중 1</string>
+    <string name="uid_caption_n_of_m_en">1 of 2</string>
+    <string name="uid_caption_n_of_m_pl">1 z 2</string>
+    <string name="uid_caption_n_of_m_zh_TW">1/2</string>
+    <string name="uid_caption_zoom_ko">확대</string>
+    <string name="uid_caption_zoom_en">Zoom</string>
+    <string name="uid_caption_zoom_pl">Zoom</string>
+    <string name="uid_caption_zoom_zh_TW">放大</string>
+    <string name="uid_message_platform_changing_ko">[OK]를 눌러 앱을 종료한 후 다시 실행하십시오.</string>
+    <string name="uid_message_platform_changing_en">Press [OK] button to close the application and then start it again.</string>
+    <string name="uid_message_platform_changing_pl">"Wymagane jest zamknięcie aplikacji, ponowne podłączenie dekodera i ponowne uruchomienie aplikacji TV Mobilna.
+Wybierz [OK] aby zamknąć aplikację."</string>
+    <string name="uid_message_platform_changing_zh_TW">按下[OK]鍵關閉應用程式在重新啟動該應用程式。</string>
+    <string name="uid_caption_acc_poweroff_ko">액세서리 전원 끄기</string>
+    <string name="uid_caption_acc_poweroff_en">Accessory Power Off</string>
+    <string name="uid_caption_acc_poweroff_de">Gerät ausschalten</string>
+    <string name="uid_caption_acc_poweroff_it">Spegnere il dispositivo</string>
+    <string name="uid_caption_acc_poweroff_fr">"Arrêter l'appareil"</string>
+    <string name="uid_caption_acc_poweroff_pl">Wyłącz zasilanie osprzętu.</string>
+    <string name="uid_caption_acc_poweroff_pt">Desligar o dispositivo</string>
+    <string name="uid_caption_acc_poweroff_es">Apagar el dispositivo</string>
+    <string name="uid_caption_acc_poweroff_zh_TW">關閉周邊電源</string>
+    <string name="uid_message_acc_poweroff_ko">"액세서리의 전원을 끕니다. 전원이 꺼지면 앱도 같이 종료됩니다. 이후 제품 본체의 전원 버튼을 눌러 액세서리를 다시 켜실 수 있습니다.
+액세서리의 전원을 끄시겠습니까?"</string>
+    <string name="uid_message_acc_poweroff_en">"The accessory will be turned off. When the power is turned off, the app will stop running as well. Please press the power button again, to turn the accessory back on.
+Would you like to turn off the power?"</string>
+    <string name="uid_message_acc_poweroff_de">"Das Gerät wird ausgeschaltet. Wenn es ausgeschaltet ist, wird auch die App beendet. Um das Gerät wieder einzuschalten, drücken Sie bitte die Power-Taste.
+Möchten Sie das Gerät ausschalten?"</string>
+    <string name="uid_message_acc_poweroff_it">"Il dispositivo si spegnerà. Quando è spento, si disattiva pure l'applicazione. Prema di nuovo il tasto di accensione per riattivare il dispositivo.
+Vuole spegnere il dispositivo?"</string>
+    <string name="uid_message_acc_poweroff_fr">"L'appareil sera désactivé. Lorsque l'appareil est éteint, s'arrête aussi l'application. Il suffit d'appuyer à nouveau sur le bouton d'alimentation pour réactiver l'appareil.
+Souhaitez-vous arrêter l'appareil?"</string>
+    <string name="uid_message_acc_poweroff_pl">"Osprzęt zostanie wyłączony. Kiedy jest wyłączone , aplikacja też przestanie działać. Proszę nacisnąć włącznik jeszcze raz, aby włączyć osprzęt.
+Chcesz wyłączyć zasilanie?"</string>
+    <string name="uid_message_acc_poweroff_pt">"O dispositivo será desligado. Ao desligar, o aplicativo deixará de funcionar também. Pressione o botão liga/desliga novamente para religar o dispositivo.
+Deseja desligar o dispositivo?"</string>
+    <string name="uid_message_acc_poweroff_es">"El dispositivo se apagará. Cuando se apague, la aplicación dejará de funcionar también. Pulse de nuevo el botón de alimentación para volver a encender el dispositivo.
+Quiere apagar el dispositvo?"</string>
+    <string name="uid_message_acc_poweroff_zh_TW">"當電源關閉時，周邊也會跟著關閉。
+應用程式也會停止執行，請再按一次電源開關,並將附件電源打開?"</string>
+    <string name="uid_caption_poweroff_ko">전원 끄기</string>
+    <string name="uid_caption_poweroff_en">Power Off</string>
+    <string name="uid_caption_poweroff_de">Ausschalten</string>
+    <string name="uid_caption_poweroff_it">Spegnere</string>
+    <string name="uid_caption_poweroff_fr">Arrêter</string>
+    <string name="uid_caption_poweroff_pt">Desligar</string>
+    <string name="uid_caption_poweroff_pl">Wyłącz zasilanie</string>
+    <string name="uid_caption_poweroff_es">Apagar</string>
+    <string name="uid_caption_poweroff_zh_TW">關機</string>
+    <string name="uid_caption_done_ko">완료</string>
+    <string name="uid_caption_done_ja">完了</string>
+    <string name="uid_caption_done_en">Done</string>
+    <string name="uid_caption_done_de">Fertig</string>
+    <string name="uid_caption_done_it">Fine</string>
+    <string name="uid_caption_done_fr">Terminé</string>
+    <string name="uid_caption_done_pl">Gotowe</string>
+    <string name="uid_caption_done_pt">Concluído</string>
+    <string name="uid_caption_done_es">Concluído</string>
+    <string name="uid_caption_done_zh_TW">完成</string>
+    <string name="uid_caption_connect_ko">연결 중…</string>
+    <string name="uid_caption_connect_ja">接続中…</string>
+    <string name="uid_caption_connect_en">Connecting…</string>
+    <string name="uid_caption_connect_de">Verbindung wird hergestellt...</string>
+    <string name="uid_caption_connect_it">Collegamento in corso…</string>
+    <string name="uid_caption_connect_fr">Connexion…</string>
+    <string name="uid_caption_connect_pl">Trwa łączenie...</string>
+    <string name="uid_caption_connect_pt">Conectando…</string>
+    <string name="uid_caption_connect_es">Conectando…</string>
+    <string name="uid_caption_connect_zh_TW">正在連接...</string>
+    <string name="uid_message_invalid_channel_number_en">Invalid channel number. Please check channel numbers available in your area.</string>
+    <string name="uid_message_invalid_channel_number_pl">Błędny numer kanału. Proszę sprawdzić numery kanałów dostępnych w Twojej lokalizacji.</string>
+    <string name="uid_caption_invalid_channel_number_en">Invalid channel number.</string>
+    <string name="uid_caption_invalid_channel_number_pl">Błędny numer kanału.</string>
+    <string name="uid_caption_notice_ko">알림</string>
+    <string name="uid_caption_notice_en">Notice</string>
+    <string name="uid_caption_notice_de">Hinweis</string>
+    <string name="uid_caption_notice_it">Avviso</string>
+    <string name="uid_caption_notice_fr">Remarque</string>
+    <string name="uid_caption_notice_pl">Uwaga</string>
+    <string name="uid_caption_notice_pt">Nota</string>
+    <string name="uid_caption_notice_es">Nota</string>
+    <string name="uid_caption_notice_zh_TW">注意</string>
+    <string name="uid_message_system_lang_changed_ko">시스템의 언어 설정이 변경되었습니다. 설정을 적용하기 위해 앱을 종료합니다.</string>
+    <string name="uid_message_system_lang_changed_en">Language settings for the system has been changed. The app will now close to apply the settings.</string>
+    <string name="uid_message_system_lang_changed_de">Die Spracheinstellungen für das System wurden geändert. Die App wird nun beendet, um die Einstellungen zu übernehmen.</string>
+    <string name="uid_message_system_lang_changed_it">Le impostazioni della lingua del sistema sono state cambiate. L’applicazione si chiuderà per applicare le impostazioni.</string>
+    <string name="uid_message_system_lang_changed_fr">Les options linguistiques du système ont été changées. L’application sera fermée afin de integrer les options.</string>
+    <string name="uid_message_system_lang_changed_pt">As configurações de idioma do sistema foram modificadas. O aplicativo será finalizado agora para atualizar as configurações.</string>
+    <string name="uid_message_system_lang_changed_es">Los ajustes de idioma del sistema han sido cambiados. La aplicacion se cerrara para aplicar los ajustes.</string>
+    <string name="uid_message_system_lang_changed_zh_TW">系統語言被變更了，此APP會關閉,確認此設定。</string>
+    <string name="uid_message_system_lang_changed_2_ko">시스템의 언어 설정이 변경되었습니다. 앱을 다시 실행하기 전에는 메시지 표시가 올바르지 않을 수 있습니다.</string>
+    <string name="uid_message_system_lang_changed_2_en">Language settings for the system has been changed. The messages may not be shown properly before restarting the app.</string>
+    <string name="uid_message_system_lang_changed_2_de">Die Spracheinstellungen für das System wurden geändert. Nachrichten werden eventuell nicht korrekt angezeigt, bevor die App nicht neu gestartet wurde.</string>
+    <string name="uid_message_system_lang_changed_2_it">Le impostazioni della lingua del sistema sono state cambiate. Può darsi che messaggi non vengano visualizzati correttamente prima di riavviare l’applicazione.</string>
+    <string name="uid_message_system_lang_changed_2_fr">Les options linguistiques du système ont été changées. Il se peut que les mesages ne soient pas affichés correctement avant que l’application ne sera pas allumée de nouveau.</string>
+    <string name="uid_message_system_lang_changed_2_pt">As configurações de idioma do sistema foram modificadas. As mensagens não podem ser mostrados corretamente antes de reiniciar o aplicativo.</string>
+    <string name="uid_message_system_lang_changed_2_es">Los ajustes de idioma del sistema han sido cambiados. Mensajes podran no ser mostrados correctamente, antes de reiniciar la aplicacion.</string>
+    <string name="uid_message_system_lang_changed_2_zh_TW">系統語言被變更了，再重新啟動前訊息可能無法正確顯示。</string>
+    <string name="uid_message_device_not_found_ko">"이 앱은 티비젠 %s 수신기를 필요로 합니다.
+제품을 구매한 후에 앱을 사용하십시오."</string>
+    <string name="uid_message_device_not_found_en">"This app requires a Tivizen %s Receiver.
+You need to purchase the device to use this app."</string>
+    <string name="uid_message_device_not_found_de">"Diese App benötigt einen Tivizen %s-Empfänger.
+Sie müssen zunächst das Gerät erwerben, um die App verwenden zu können."</string>
+    <string name="uid_message_device_not_found_it">"L'applicazione richiede un ricevitore %s Tivizen.
+Per utilizzare l'applicazione, deve acquistare il dispositivo."</string>
+    <string name="uid_message_device_not_found_fr">"L'application exige le récepteur %s Tivizen.
+Vous devez acheter l'appareil afin de pouvoir utiliser cette application."</string>
+    <string name="uid_message_device_not_found_pl">"Aplikacja wymaga odbiornika Tivizen %s.
+Musisz kupić urządzenie, żeby użyć tej aplikacji."</string>
+    <string name="uid_message_device_not_found_es">"La aplicación requiere el receptor %s Tivizen.
+Debe adquirir el dispositivo para utilizar la aplicación."</string>
+    <string name="uid_message_tivizen_connection_failed_ko">"티비젠 %s 수신기를 찾을 수 없습니다.
+수신기가 켜져 있는지 확인한 후 앱을 다시 실행하십시오."</string>
+    <string name="uid_message_tivizen_connection_failed_en">"Cannot find Tivizen %s receiver!
+Check if the receiver has been turned on and re-start the application."</string>
+    <string name="uid_message_tivizen_connection_failed_de">"Der Tivizen %s-Empfänger konnte nicht gefunden werden.
+Kontrollieren Sie, ob der Empfänger eingeschaltet wurde und starten Sie die Applikation erneut."</string>
+    <string name="uid_message_tivizen_connection_failed_it">"Il ricevitore %s Tivizen non viene trovato.
+Verifichi che il ricevitore sia acceso e riattivi l'applicazione."</string>
+    <string name="uid_message_tivizen_connection_failed_fr">"Le récepteur %s Tivizen ne peut pas être trouvé.
+Vérifiez si le récepteur est allumé et redémarrez l'application."</string>
+    <string name="uid_message_tivizen_connection_failed_pl">"Nie można znalęźć odbiornika Tivizen %s.
+Sprawdź czy odbiornik został włączony i zrestartuj aplikację."</string>
+    <string name="uid_message_tivizen_connection_failed_es">"No se encuentra el receptor %s Tivizen.
+Compruebe si está activado el receptor y reinicie la aplicación."</string>
+    <string name="uid_message_device_incompatibility_ko">"이 앱은 %s 입니다.
+검색된 액세서리와 호환되지 않습니다.
+액세서리와 호환되는 앱을 Google play에서 다운로드한 후에 사용하시기 바랍니다."</string>
+    <string name="uid_message_device_incompatibility_en">"This app is %s.
+This app is not compatible with the accessory found.
+Please go to Google Play to download the compatible app with your accessory."</string>
+    <string name="uid_message_device_incompatibility_de">"Das ist die App %s.
+Die App ist nicht kompatibel mit dem gefundenen Zubehör.
+Bitte gehen Sie auf Google Play, um die passende App für Ihr Gerät zu downloaden."</string>
+    <string name="uid_message_device_incompatibility_it">"Questa applicazione è %s.
+Questa applicazione non è compatibile con il dispositivo trovato.
+Per favore, vada su Google Play per scaricare l'applicazione giusta per il suo dispositivo."</string>
+    <string name="uid_message_device_incompatibility_fr">"Cette application est %s.
+L'application n'est pas compatible avec l'accessoire trouvé.
+S'il vous plaît, visitez Google Play pour télécharger l'application correcte."</string>
+    <string name="uid_message_device_incompatibility_pl">"Aplikacja nazywa się %s.
+Aplikacja nie jest kompatybilna ze znalezionym akcesorium.
+Proszę przejdź do Google Play aby pobrać aplikację zgodną z twoim osprzętem."</string>
+    <string name="uid_message_device_incompatibility_pt">"Este aplicativo é %s.
+Este aplicativo não é compatível com o dispositivo identificado.
+Favor, acesse o Google Play para baixar o aplicativo compatível com seu dispositivo."</string>
+    <string name="uid_message_device_incompatibility_es">"Esta aplicación es %s.
+La aplicación no es compatible con el dispositivo reconocido.
+Por favor, visiten Google Play para descargar la aplicación correcta."</string>
+    <string name="uid_message_device_incompatibility_zh_TW">"這APP是%s。
+這APP 跟你的設備不相容 請至 Google Play 下載適合你設備的APP。"</string>
+    <string name="uid_message_medion_not_found_en">"This app requires a MEDION DVB-T receiver.
+You need to purchase the device to use this app."</string>
+    <string name="uid_message_medion_not_found_de">"Diese Applikation erfordert einen MEDION DVB-T Empfänger.
+Sie müssen einen solchen zunächst erwerben bevor Sie die Applikation nutzen können."</string>
+    <string name="uid_message_medion_connection_failed_en">"Cannot find MEDION DVB-T receiver!
+Check if the receiver has been turned on and re-start the application."</string>
+    <string name="uid_message_medion_connection_failed_de">"MEDION DVB-T Empfänger nicht gefunden!
+Bitte schalten Sie den Empfänger ein und starten die Applikation neu."</string>
+    <string name="uid_caption_show_hide_ko">채널 보이기/숨기기</string>
+    <string name="uid_caption_show_hide_en">Channel Show/Hide</string>
+    <string name="uid_caption_show_hide_de">Programm anzeigen / ausblenden</string>
+    <string name="uid_caption_show_hide_it">Visualizzare / Nascondere il programma</string>
+    <string name="uid_caption_show_hide_fr">Afficher / Masquer la chaîne</string>
+    <string name="uid_caption_show_hide_pl">Pokaż Kanał/Ukryj Kanał</string>
+    <string name="uid_caption_show_hide_es">Mostrar / Esconder el canal</string>
+    <string name="uid_caption_show_hide_pt">Mostrar / Esconder el canal</string>
+    <string name="uid_caption_delete_files_ko">파일 삭제</string>
+    <string name="uid_caption_delete_files_en">Delete Files</string>
+    <string name="uid_caption_delete_files_de">Aufnahmen löschen</string>
+    <string name="uid_caption_delete_files_it">Cancellare file</string>
+    <string name="uid_caption_delete_files_fr">Supprimer les fichiers</string>
+    <string name="uid_caption_delete_files_pl">Usunięte pliki</string>
+    <string name="uid_caption_delete_files_es">Borrar archivos</string>
+    <string name="uid_caption_delete_files_pt">Excluir arquivos</string>
+    <string name="uid_caption_dab_plus_ko">DAB+</string>
+    <string name="uid_caption_dab_plus_ja">DAB+</string>
+    <string name="uid_caption_dab_plus_en">DAB+</string>
+    <string name="uid_caption_dab_plus_de">DAB+</string>
+    <string name="uid_caption_dab_plus_it">DAB+</string>
+    <string name="uid_caption_dab_plus_fr">DAB+</string>
+    <string name="uid_caption_dab_plus_pl">DAB+</string>
+    <string name="uid_caption_dab_plus_pt">DAB+</string>
+    <string name="uid_caption_dab_plus_es">DAB+</string>
+    <string name="uid_caption_dab_plus_zh_TW">DAB+</string>
+    <string name="uid_caption_fm_ko">FM</string>
+    <string name="uid_caption_fm_ja">FM</string>
+    <string name="uid_caption_fm_en">FM</string>
+    <string name="uid_caption_fm_de">FM</string>
+    <string name="uid_caption_fm_it">FM</string>
+    <string name="uid_caption_fm_fr">FM</string>
+    <string name="uid_caption_fm_pl">FM</string>
+    <string name="uid_caption_fm_pt">FM</string>
+    <string name="uid_caption_fm_es">FM</string>
+    <string name="uid_caption_fm_zh_TW">FM</string>
+    <string name="caption_done">@string/uid_caption_done_en</string>
+    <string name="caption_edit">@string/uid_caption_edit_en</string>
+    <string name="caption_connect">@string/uid_caption_connect_en</string>
+    <string name="caption_channel_scan">@string/uid_caption_channel_scan_en</string>
+    <string name="caption_auto_scan">@string/uid_caption_auto_scan_en</string>
+    <string name="caption_ok">@string/uid_caption_ok_en</string>
+    <string name="caption_delete">@string/uid_caption_delete_en</string>
+    <string name="caption_stop">@string/uid_caption_stop_en</string>
+    <string name="caption_cancel">@string/uid_caption_cancel_en</string>
+    <string name="caption_option">@string/uid_caption_option_en</string>
+    <string name="caption_tv">@string/uid_caption_tv_en</string>
+    <string name="caption_radio">@string/uid_caption_radio_en</string>
+    <string name="caption_file">@string/uid_caption_file_en</string>
+    <string name="caption_about">@string/uid_caption_about_en</string>
+    <string name="caption_exit_app">@string/uid_caption_exit_app_en</string>
+    <string name="caption_edit_done">@string/uid_caption_edit_done_en</string>
+    <string name="caption_fail_ch_edit">@string/uid_caption_fail_ch_edit_en</string>
+    <string name="caption_show_hide">@string/uid_caption_show_hide_en</string>
+    <string name="caption_delete_files">@string/uid_caption_delete_files_en</string>
+    <string name="message_ch_edit_failed">@string/uid_message_ch_edit_failed_en</string>
+    <string name="message_query_exit_app">@string/uid_message_query_exit_app_en</string>
+    <string name="message_not_supported_device">@string/uid_message_not_supported_device_en</string>
+    <string name="message_jailbroken_device">@string/uid_message_jailbroken_device_en</string>
+    <string name="caption_scan_done">@string/uid_caption_scan_done_en</string>
+    <string name="message_scanning_channels">@string/uid_message_scanning_channels_en</string>
+    <string name="message_stopscan">@string/uid_message_stopscan_en</string>
+    <string name="message_no_channel_scaned">@string/uid_message_no_channel_scaned_en</string>
+    <string name="message_cancel_scan">@string/uid_message_cancel_scan_en</string>
+    <string name="caption_no_signal_2">@string/uid_caption_no_signal_2_en</string>
+    <string name="caption_unknown">@string/uid_caption_unknown_en</string>
+    <string name="caption_usb_mode">@string/uid_caption_usb_mode_en</string>
+    <string name="caption_auto_rotate">@string/uid_caption_auto_rotate_en</string>
+    <string name="caption_auto_rotate_on">@string/uid_caption_auto_rotate_on_en</string>
+    <string name="caption_auto_rotate_off">@string/uid_caption_auto_rotate_off_en</string>
+    <string name="caption_background_play">@string/uid_caption_background_play_en</string>
+    <string name="caption_background_play_on">@string/uid_caption_background_play_on_en</string>
+    <string name="caption_background_play_off">@string/uid_caption_background_play_off_en</string>
+    <string name="caption_firmware">@string/uid_caption_firmware_en</string>
+    <string name="caption_app_ver">@string/uid_caption_app_ver_en</string>
+    <string name="caption_choose_device">@string/uid_caption_choose_device_en</string>
+    <string name="caption_cannot_find_acc">@string/uid_caption_cannot_find_acc_en</string>
+    <string name="message_wifi_acc_connection_failed">@string/uid_message_wifi_acc_connection_failed_en</string>
+    <string name="message_turnon_acc_again">@string/uid_message_turnon_acc_again_en</string>
+    <string name="message_connect_acc_again">@string/uid_message_connect_acc_again_en</string>
+    <string name="caption_acc_in_use">@string/uid_caption_acc_in_use_en</string>
+    <string name="message_acc_in_use">@string/uid_message_acc_in_use_en</string>
+    <string name="caption_minute">@string/uid_caption_minute_en</string>
+    <string name="caption_second">@string/uid_caption_second_en</string>
+    <string name="caption_firmware_update">@string/uid_caption_firmware_update_en</string>
+    <string name="message_firmware_update_started">@string/uid_message_firmware_update_started_en</string>
+    <string name="message_not_enough_acc_batt">@string/uid_message_not_enough_acc_batt_en</string>
+    <string name="caption_firmware_update_failed">@string/uid_caption_firmware_update_failed_en</string>
+    <string name="message_restart_app_reboot_acc">@string/uid_message_restart_app_reboot_acc_en</string>
+    <string name="caption_firmware_updating">@string/uid_caption_firmware_updating_en</string>
+    <string name="message_firmware_updating">@string/uid_message_firmware_updating_en</string>
+    <string name="message_firmware_updating_no_batt">@string/uid_message_firmware_updating_no_batt_en</string>
+    <string name="caption_firmware_update_done">@string/uid_caption_firmware_update_done_en</string>
+    <string name="message_restart_app">@string/uid_message_restart_app_en</string>
+    <string name="caption_record">@string/uid_caption_record_en</string>
+    <string name="caption_record_list">@string/uid_caption_record_list_en</string>
+    <string name="message_stop_record">@string/uid_message_stop_record_en</string>
+    <string name="caption_record_failed">@string/uid_caption_record_failed_en</string>
+    <string name="message_record_over_10sec">@string/uid_message_record_over_10sec_en</string>
+    <string name="caption_stop_record">@string/uid_caption_stop_record_en</string>
+    <string name="message_record_stopped_signal_disp_dur_2">@string/uid_message_record_stopped_signal_disp_dur_2_en</string>
+    <string name="message_record_stopped_signal_2">@string/uid_message_record_stopped_signal_2_en</string>
+    <string name="message_record_failed_signal_min_dur_2">@string/uid_message_record_failed_signal_min_dur_2_en</string>
+    <string name="caption_insufficient_storage">@string/uid_caption_insufficient_storage_en</string>
+    <string name="message_record_stopped_storage">@string/uid_message_record_stopped_storage_en</string>
+    <string name="message_record_failed_storage_min_dur">@string/uid_message_record_failed_storage_min_dur_en</string>
+    <string name="message_record_failed_storage">@string/uid_message_record_failed_storage_en</string>
+    <string name="message_record_stopped_filesize">@string/uid_message_record_stopped_filesize_en</string>
+    <string name="caption_select_country">@string/uid_caption_select_country_en</string>
+    <string name="caption_select_transponder">@string/uid_caption_select_transponder_en</string>
+    <string name="caption_turnon_wifi">@string/uid_caption_turnon_wifi_en</string>
+    <string name="message_turnon_wifi">@string/uid_message_turnon_wifi_en</string>
+    <string name="caption_channel_found">@string/uid_caption_channel_found_en</string>
+    <string name="caption_bluetooth">@string/uid_caption_bluetooth_en</string>
+    <string name="message_bluetooth_warn">@string/uid_message_bluetooth_warn_en</string>
+    <string name="caption_donot_show_again">@string/uid_caption_donot_show_again_en</string>
+    <string name="caption_hd_channel">@string/uid_caption_hd_channel_en</string>
+    <string name="message_hd_channel_warn">@string/uid_message_hd_channel_warn_en</string>
+    <string name="caption_refresh">@string/uid_caption_refresh_en</string>
+    <string name="caption_auto_poweroff">@string/uid_caption_auto_poweroff_en</string>
+    <string name="caption_acc_poweroff">@string/uid_caption_acc_poweroff_en</string>
+    <string name="message_acc_poweroff">@string/uid_message_acc_poweroff_en</string>
+    <string name="caption_poweroff">@string/uid_caption_poweroff_en</string>
+    <string name="caption_notice">@string/uid_caption_notice_en</string>
+    <string name="message_device_not_found">@string/uid_message_device_not_found_en</string>
+    <string name="message_tivizen_connection_failed">@string/uid_message_tivizen_connection_failed_en</string>
+    <string name="message_device_incompatibility">@string/uid_message_device_incompatibility_en</string>
+    <string name="message_medion_not_found">@string/uid_message_medion_not_found_en</string>
+    <string name="message_medion_connection_failed">@string/uid_message_medion_connection_failed_en</string>
+    <string name="caption_australia">@string/uid_caption_australia_en</string>
+    <string name="caption_austria">@string/uid_caption_austria_en</string>
+    <string name="caption_belgium">@string/uid_caption_belgium_en</string>
+    <string name="caption_britain">@string/uid_caption_britain_en</string>
+    <string name="caption_bulgaria">@string/uid_caption_bulgaria_en</string>
+    <string name="caption_croatia">@string/uid_caption_croatia_en</string>
+    <string name="caption_czech">@string/uid_caption_czech_en</string>
+    <string name="caption_denmark">@string/uid_caption_denmark_en</string>
+    <string name="caption_finland">@string/uid_caption_finland_en</string>
+    <string name="caption_france">@string/uid_caption_france_en</string>
+    <string name="caption_germany">@string/uid_caption_germany_en</string>
+    <string name="caption_greece">@string/uid_caption_greece_en</string>
+    <string name="caption_hungary">@string/uid_caption_hungary_en</string>
+    <string name="caption_israel">@string/uid_caption_israel_en</string>
+    <string name="caption_italy">@string/uid_caption_italy_en</string>
+    <string name="caption_netherlands">@string/uid_caption_netherlands_en</string>
+    <string name="caption_newzealand">@string/uid_caption_newzealand_en</string>
+    <string name="caption_norway">@string/uid_caption_norway_en</string>
+    <string name="caption_poland">@string/uid_caption_poland_en</string>
+    <string name="caption_portugal">@string/uid_caption_portugal_en</string>
+    <string name="caption_rumania">@string/uid_caption_rumania_en</string>
+    <string name="caption_russia">@string/uid_caption_russia_en</string>
+    <string name="caption_singapore">@string/uid_caption_singapore_en</string>
+    <string name="caption_spain">@string/uid_caption_spain_en</string>
+    <string name="caption_sweden">@string/uid_caption_sweden_en</string>
+    <string name="caption_switzerland">@string/uid_caption_switzerland_en</string>
+    <string name="caption_turkey">@string/uid_caption_turkey_en</string>
+    <string name="caption_taiwan">@string/uid_caption_taiwan_en</string>
+    <string name="caption_ukraine">@string/uid_caption_ukraine_en</string>
+    <string name="caption_worldwide">@string/uid_caption_worldwide_en</string>
+    <string name="caption_week_sun">@string/uid_caption_week_sun_en</string>
+    <string name="caption_week_mon">@string/uid_caption_week_mon_en</string>
+    <string name="caption_week_tue">@string/uid_caption_week_tue_en</string>
+    <string name="caption_week_wed">@string/uid_caption_week_wed_en</string>
+    <string name="caption_week_thu">@string/uid_caption_week_thu_en</string>
+    <string name="caption_week_fri">@string/uid_caption_week_fri_en</string>
+    <string name="caption_week_sat">@string/uid_caption_week_sat_en</string>
+    <string name="caption_month_1">@string/uid_caption_month_1_en</string>
+    <string name="caption_month_2">@string/uid_caption_month_2_en</string>
+    <string name="caption_month_3">@string/uid_caption_month_3_en</string>
+    <string name="caption_month_4">@string/uid_caption_month_4_en</string>
+    <string name="caption_month_5">@string/uid_caption_month_5_en</string>
+    <string name="caption_month_6">@string/uid_caption_month_6_en</string>
+    <string name="caption_month_7">@string/uid_caption_month_7_en</string>
+    <string name="caption_month_8">@string/uid_caption_month_8_en</string>
+    <string name="caption_month_9">@string/uid_caption_month_9_en</string>
+    <string name="caption_month_10">@string/uid_caption_month_10_en</string>
+    <string name="caption_month_11">@string/uid_caption_month_11_en</string>
+    <string name="caption_month_12">@string/uid_caption_month_12_en</string>
+    <string name="caption_5min">@string/uid_caption_5min_en</string>
+    <string name="caption_10min">@string/uid_caption_10min_en</string>
+    <string name="caption_30min">@string/uid_caption_30min_en</string>
+    <string name="caption_60min">@string/uid_caption_60min_en</string>
+    <string name="caption_never">@string/uid_caption_never_en</string>
+    <string name="caption_usbmode_on">@string/uid_caption_usb_mode_on_en</string>
+    <string name="caption_usbmode_off">@string/uid_caption_usb_mode_off_en</string>
+    <string name="caption_subtitle_on">@string/uid_caption_subtitle_on_en</string>
+    <string name="caption_subtitle_off">@string/uid_caption_subtitle_off_en</string>
+    <string name="caption_auto">@string/uid_caption_auto_en</string>
+    <string name="caption_landscape">@string/uid_caption_landscape_en</string>
+    <string name="caption_portrait">@string/uid_caption_portrait_en</string>
+    <string name="caption_battery_level">@string/uid_caption_battery_level_en</string>
+    <string name="caption_charging">@string/uid_caption_charging_en</string>
+    <string name="caption_signal_level">@string/uid_caption_signal_level_en</string>
+    <string name="uid_caption_channels">@string/uid_caption_channels_en</string>
+    <string name="message_take_minutes">@string/uid_message_take_minutes_en</string>
+    <string name="msg_ap_connecting_to">Connecting to %1$s</string>
+    <string name="msg_ap_title">Home Network mode</string>
+    <string name="msg_ap_found">%1$d networks found</string>
+    <string name="msg_ap_enter_pw">Enter Wi-Fi password for \"%1$s\"</string>
+    <string name="msg_ap_searching">Searching...</string>
+    <string name="msg_ap_sending_chmode">Configuring tivizen to use home network \"%1$s\"</string>
+    <string name="msg_ap_almost_done">"Almost done. Complete the setup by:
+
+1. Close this app
+2. Go to Settings > Wi-Fi
+3. Connect to \"%1$s\" network
+4. Run this app again
+
+If you are not connected, factory reset tivizen and start over."</string>
+    <string name="msg_ap_close">Close</string>
+    <string name="msg_ap_invalid_password">Invalid Wi-Fi password. Please enter again.</string>
+    <string name="msg_ap_title_select_deivce">Select device to connect</string>
+    <string name="msg_ap_password">Password</string>
+    <string name="msg_ap_show_password">Show password</string>
+    <string name="msg_chm_select_new_scan">new channel scan</string>
+    <string name="msg_chm_select_prev_scan">Select from previous results</string>
+    <string name="msg_chm_setname">Give a name to this scan result</string>
+    <string name="msg_chm_unknown">Unknown %1$d</string>
+    <string name="msg_chm_channels">%1$d channels</string>
+    <string name="msg_ap_not_available">"It is already in the Home network mode. To return to the Normal mode, please reset your Tivizen device to factory settings by:
+
+ 1. Insert a pin clip to the Reset hole.
+ 2. Press and hold the pin for 5 seconds.
+ 3. Wait until the LED flashes."</string>
+    <string name="v7_msg_ap_sending_chmode">Configuring V7 to use home network \"%1$s\"</string>
+    <string name="v7_msg_ap_almost_done">"Almost done. Complete the setup by:
+
+1. Close this app
+2. Go to Settings > Wi-Fi
+3. Connect to \"%1$s\" network
+4. Run this app again
+
+If you are not connected, factory reset V7 and start over."</string>
+    <string name="v7_msg_ap_not_available">"It is already in the Home network mode. To return to the Normal mode, please reset your V7 device to factory settings by:
+
+ 1. Insert a pin clip to the Reset hole.
+ 2. Press and hold the pin for 5 seconds.
+ 3. Wait until the LED flashes."</string>
+    <string name="satip_no_wifi_device_detected">This app requires a SAT>IP receiver. You need to purchase a SAT>IP device to use this app.</string>
+    <string name="satip_connection_failed">Cannot find SAT>IP receiver in the network! Please check if the receiver is turned on and connected to the network, then re-start the application.</string>
+    <string name="v7_no_wifi_device_detected">This app requires a V7 DVB-T Receiver. You need to purchase the device to use this app.</string>
+    <string name="v7_connection_failed">Cannot find V7 DVB-T receiver! Check if the receiver has been turned on and re-start the application.</string>
+</resources>
