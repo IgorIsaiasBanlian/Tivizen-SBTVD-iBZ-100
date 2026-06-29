@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <FrameLayout android:padding="@dimen/x1" style="@style/fill_parent">
+        <include layout="@layout/listview_with_rounded_corners" />
+    </FrameLayout>
+</LinearLayout>

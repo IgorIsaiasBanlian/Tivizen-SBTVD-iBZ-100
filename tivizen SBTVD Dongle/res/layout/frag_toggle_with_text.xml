@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/stdscreen_black_background">
+        <include layout="@layout/titlebar_with_navi" />
+        <LinearLayout android:layout_gravity="center" android:paddingTop="@dimen/x3_0" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/vertical_and_fill_parent">
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" style="@style/wrap2">
+                <TextView android:textStyle="normal" android:textColor="#fff" android:layout_gravity="center" android:id="@id/text_toggle" android:paddingRight="@dimen/x3_0" android:text="@string/background_audio_text" style="@style/SubtitleTextLine" />
+                <include layout="@layout/ipad_toggle" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="1.0">
+                <TextView android:textStyle="normal" android:layout_gravity="center" android:id="@id/text_main" android:paddingTop="@dimen/x1" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/background_audio_notify_on" android:singleLine="false" android:layout_weight="0.6" style="@style/SubtitleTextLine" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

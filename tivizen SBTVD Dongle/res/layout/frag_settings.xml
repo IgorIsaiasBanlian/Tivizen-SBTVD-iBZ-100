@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:padding="@dimen/x1" style="@style/vertical_and_fill_parent">
+            <TextView android:id="@id/channels_subtitle" android:paddingLeft="@dimen/x1" android:paddingTop="@dimen/x0_5" android:text="@string/subcaption_channels" style="@style/SubtitleTextLine" />
+            <include android:id="@id/channels_info" layout="@layout/listview_with_rounded_corners" />
+            <TextView android:paddingLeft="@dimen/x1" android:paddingTop="@dimen/x0_5" android:text="@string/subcaption_device" style="@style/SubtitleTextLine" />
+            <include android:id="@id/device_list" layout="@layout/listview_with_rounded_corners" />
+            <TextView android:paddingLeft="@dimen/x1" android:paddingTop="@dimen/x0_5" android:text="@string/subcaption_app" style="@style/SubtitleTextLine" />
+            <include android:id="@id/app_settings_list" layout="@layout/listview_with_rounded_corners" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

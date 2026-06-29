@@ -1,0 +1,1567 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrequencyTable Version="1.0" LastUpdate="2010-12-06">
+    <Frequencies_dvbs Country="19.2°E Astra" OrbitalPosition="192" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="10729000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10744000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10773000" Polarisation="H" FEC="3/4" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10788000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10818000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10832000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10847000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10862000" Polarisation="H" FEC="7/8" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10876000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10921000" Polarisation="H" FEC="7/8" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10936000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />-->
+
+        <Frequency_dvbs Frequency="10979000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11023000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11038000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11097000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11127000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />-->
+
+        <Frequency_dvbs Frequency="11156000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11171000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11244000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />-->
+
+        <Frequency_dvbs Frequency="11303000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11318000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11347000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11362000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11376000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11420000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11436000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11464000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11479000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11493000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11509000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11523000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11538000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11568000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11582000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11597000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11627000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11626000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11671000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11670000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11686000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11720000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11739000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11758000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11778000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11798000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11817000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11836000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11856000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11876000" Polarisation="H" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11895000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11914000" Polarisation="H" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11934000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11954000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11973000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11992000" Polarisation="H" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12012000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12032000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12051000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12070000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12090000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12110000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12129000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12148000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12168000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12226000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12246000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12266000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12285000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12304000" Polarisation="H" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12324000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12344000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12363000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12382000" Polarisation="H" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12402000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12422000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12441000" Polarisation="V" FEC="2/3" SymbolRate="29700" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12460000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12480000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12515000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12522000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12545000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12552000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12574000" Polarisation="H" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12581000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12604000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12610000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12633000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12640000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12663000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12670000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12692000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12699000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12722000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12728000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="13.0°E Hotbird" OrbitalPosition="130" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="10719000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10723000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10758000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10775000" Polarisation="H" FEC="3/4" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10796000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10815000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10834000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10853000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10873000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10892000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10911000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10930000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10949000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10971000" Polarisation="H" FEC="2/3" SymbolRate="29700" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10992000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11013000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11034000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11054000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11075000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11096000" Polarisation="H" FEC="3/4" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11117000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11137000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11158000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11179000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11200000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11219000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11240000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11258000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11278000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11296000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11317000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11334000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11355000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11373000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11393000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11411000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11432000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11449000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11471000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11488000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11508000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11526000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11541000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11566000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11585000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11604000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11623000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11642000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11662000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11681000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11727000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11747000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11766000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11785000" Polarisation="H" FEC="2/3" SymbolRate="29900" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11804000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11823000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11843000" Polarisation="V" FEC="2/3" SymbolRate="29900" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11862000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11881000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11900000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11919000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11938000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11958000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11977000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11996000" Polarisation="V" FEC="2/3" SymbolRate="29900" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12015000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12034000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12054000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12073000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12092000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12111000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12130000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12149000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12169000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12226000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12245000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12265000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12284000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12303000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12322000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12341000" Polarisation="V" FEC="2/3" SymbolRate="29900" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12360000" Polarisation="H" FEC="2/3" SymbolRate="29900" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12380000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12399000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12418000" Polarisation="V" FEC="2/3" SymbolRate="29900" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12437000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12466000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12476000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12520000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12539000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12558000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12577000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12597000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12616000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12635000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12654000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12673000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12692000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12713000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12731000" Polarisation="H" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="28.2°E Astra (Freesat)" OrbitalPosition="282" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="11428000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11914000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10714000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10729000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10744000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10758000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10773000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10788000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10803000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10818000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10832000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10847000" Polarisation="V" FEC="8/9" SymbolRate="23000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10862000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10876000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10891000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10906000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10921000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10936000" Polarisation="V" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10964000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11053000" Polarisation="H" FEC="5/6" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11126000" Polarisation="V" FEC="2/3" SymbolRate="22000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11222000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11224000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11260000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11261000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11307000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11307000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11343000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11344000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11389000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11390000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11426000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11469000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11488000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11508000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11527000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11546000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11565000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11585000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11604000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11623000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11642000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11662000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11681000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11720000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11739000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11758000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11778000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11798000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11817000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11836000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11856000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11876000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11895000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11934000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11954000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11973000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11992000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12012000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12032000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12051000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12070000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12090000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12110000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12129000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12148000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12168000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12226000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12246000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12266000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12285000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12304000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12324000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12344000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12363000" Polarisation="V" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12382000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12402000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12422000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12441000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12460000" Polarisation="H" FEC="3/4" SymbolRate="29500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12480000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12523000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12523000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12543000" Polarisation="H" FEC="3/4" SymbolRate="20800" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12552000" Polarisation="V" FEC="3/4" SymbolRate="19531" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12560000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12560000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12572000" Polarisation="V" FEC="3/4" SymbolRate="2854" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12599000" Polarisation="V" FEC="3/4" SymbolRate="3250" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12607000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12607000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12643000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12643000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12690000" Polarisation="V" FEC="3/4" SymbolRate="2963" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12726000" Polarisation="V" FEC="3/4" SymbolRate="2963" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12729000" Polarisation="V" FEC="5/6" SymbolRate="2725" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="16.0°E Eutelsat Sesat 1 / Eurobird 16 / Eutelsat W2M" OrbitalPosition="160" LastUpdate="2010-11-29">
+        <Frequency_dvbs Frequency="10719000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10727000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10758000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10775000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10796000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10813000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10834000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10853000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10873000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10892000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10911000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10930000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10942000" Polarisation="V" FEC="2/3" SymbolRate="15000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10972000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10976000" Polarisation="H" FEC="2/3" SymbolRate="27225" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11011000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11046000" Polarisation="H" FEC="3/4" SymbolRate="10555" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11055000" Polarisation="V" FEC="2/3" SymbolRate="27900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11061000" Polarisation="H" FEC="5/6" SymbolRate="5721" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11095000" Polarisation="H" FEC="2/3" SymbolRate="27300" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11132000" Polarisation="V" FEC="3/4" SymbolRate="16296" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11138000" Polarisation="H" FEC="2/3" SymbolRate="15000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11166000" Polarisation="H" FEC="3/4" SymbolRate="11850" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11178000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11192000" Polarisation="H" FEC="3/4" SymbolRate="2667" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11283000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11283000" Polarisation="H" FEC="3/4" SymbolRate="2667" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11475000" Polarisation="V" FEC="3/4" SymbolRate="29950" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11492000" Polarisation="H" FEC="3/4" SymbolRate="29950" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11510000" Polarisation="H" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11554000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11557000" Polarisation="V" FEC="3/4" SymbolRate="29950" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11557000" Polarisation="H" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11596000" Polarisation="H" FEC="3/4" SymbolRate="29950" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11639000" Polarisation="H" FEC="2/3" SymbolRate="27900" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11676000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11679000" Polarisation="H" FEC="2/3" SymbolRate="22240" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12504000" Polarisation="V" FEC="2/3" SymbolRate="2156" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12507000" Polarisation="V" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12520000" Polarisation="V" FEC="2/3" SymbolRate="2156" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12523000" Polarisation="V" FEC="2/3" SymbolRate="2156" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12525000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12535000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12545000" Polarisation="V" FEC="3/4" SymbolRate="2500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12561000" Polarisation="V" FEC="2/3" SymbolRate="2821" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12593000" Polarisation="V" FEC="2/3" SymbolRate="2500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12597000" Polarisation="V" FEC="2/3" SymbolRate="2848" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12602000" Polarisation="V" FEC="1/2" SymbolRate="3926" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12611000" Polarisation="V" FEC="8/9" SymbolRate="3333" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12615000" Polarisation="V" FEC="3/4" SymbolRate="2800" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12620000" Polarisation="V" FEC="3/4" SymbolRate="3364" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12633000" Polarisation="V" FEC="1/2" SymbolRate="4883" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12640000" Polarisation="V" FEC="2/3" SymbolRate="6510" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12650000" Polarisation="H" FEC="2/3" SymbolRate="15000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12656000" Polarisation="V" FEC="1/2" SymbolRate="4883" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12681000" Polarisation="H" FEC="1/2" SymbolRate="330" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12683000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12696000" Polarisation="H" FEC="3/4" SymbolRate="5355" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12709000" Polarisation="H" FEC="3/4" SymbolRate="7500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12727000" Polarisation="H" FEC="3/4" SymbolRate="3166" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12733000" Polarisation="H" FEC="2/3" SymbolRate="5700" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12736000" Polarisation="V" FEC="7/8" SymbolRate="3703" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="23.5°E Astra" OrbitalPosition="235" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="11475000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11488000" Polarisation="H" FEC="7/8" SymbolRate="6666" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11515000" Polarisation="V" FEC="9/10" SymbolRate="28500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11555000" Polarisation="H" FEC="9/10" SymbolRate="28500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11595000" Polarisation="H" FEC="9/10" SymbolRate="28500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11635000" Polarisation="H" FEC="9/10" SymbolRate="28500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11672000" Polarisation="H" FEC="3/4" SymbolRate="3214" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11680000" Polarisation="H" FEC="7/8" SymbolRate="6666" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11688000" Polarisation="H" FEC="7/8" SymbolRate="6666" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11720000" Polarisation="H" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11739000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11758000" Polarisation="H" FEC="8/9" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11778000" Polarisation="V" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11798000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11817000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11836000" Polarisation="H" FEC="8/9" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11856000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11876000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11895000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11914000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11954000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11973000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11992000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12032000" Polarisation="H" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12051000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12070000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12110000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12129000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12148000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12168000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12266000" Polarisation="H" FEC="5/6" SymbolRate="28200" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12304000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12344000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12382000" Polarisation="H" FEC="9/10" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12525000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12565000" Polarisation="V" FEC="9/10" SymbolRate="28500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12565000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12605000" Polarisation="H" FEC="9/10" SymbolRate="28500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12641000" Polarisation="V" FEC="5/6" SymbolRate="3290" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12645000" Polarisation="H" FEC="8/9" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12658000" Polarisation="V" FEC="5/6" SymbolRate="2277" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12671000" Polarisation="V" FEC="3/4" SymbolRate="5000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12681000" Polarisation="V" FEC="3/4" SymbolRate="7200" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12685000" Polarisation="H" FEC="8/9" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12699000" Polarisation="V" FEC="3/4" SymbolRate="3450" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12725000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12725000" Polarisation="H" FEC="8/9" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="5.0°E Astra 1C / Sirius 2,3" OrbitalPosition="50" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="12303000" Polarisation="H" FEC="7/8" SymbolRate="25546" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11727000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11747000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11766000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11785000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11804000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11823000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11843000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11862000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11881000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11900000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11919000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11938000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11958000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11977000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11996000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12015000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12034000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12054000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12073000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12092000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12111000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12130000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12149000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12169000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12226000" Polarisation="H" FEC="7/8" SymbolRate="25540" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12245000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12265000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12284000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12322000" Polarisation="V" FEC="7/8" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12341000" Polarisation="H" FEC="7/8" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12360000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12380000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12399000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12418000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12437000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12456000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12476000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12525000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12605000" Polarisation="V" FEC="3/4" SymbolRate="29950" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12608000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12637000" Polarisation="H" FEC="3/4" SymbolRate="14468" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12645000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12672000" Polarisation="H" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12674000" Polarisation="V" FEC="3/4" SymbolRate="10000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12680000" Polarisation="H" FEC="3/4" SymbolRate="10000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12682000" Polarisation="V" FEC="3/4" SymbolRate="10000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12685000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12694000" Polarisation="V" FEC="5/6" SymbolRate="3333" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12698000" Polarisation="V" FEC="3/4" SymbolRate="2600" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12703000" Polarisation="V" FEC="3/4" SymbolRate="2963" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12718000" Polarisation="V" FEC="2/3" SymbolRate="3906" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="42.0°E Turksat 2A,3A" OrbitalPosition="420" LastUpdate="2010-11-28">
+        <Frequency_dvbs Frequency="11042000" Polarisation="V" FEC="3/4" SymbolRate="6400" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12615000" Polarisation="V" FEC="5/6" SymbolRate="4800" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11064000" Polarisation="V" FEC="5/6" SymbolRate="13000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10955000" Polarisation="H" FEC="5/6" SymbolRate="2960" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="10959000" Polarisation="H" FEC="3/4" SymbolRate="2222" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="10968000" Polarisation="H" FEC="5/6" SymbolRate="11200" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="10970000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="10982000" Polarisation="H" FEC="5/6" SymbolRate="9600" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11012000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11049000" Polarisation="V" FEC="5/6" SymbolRate="2400" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11054000" Polarisation="V" FEC="7/8" SymbolRate="2200" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11096000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11170000" Polarisation="V" FEC="5/6" SymbolRate="2960" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11194000" Polarisation="H" FEC="3/4" SymbolRate="7200" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11462000" Polarisation="V" FEC="3/4" SymbolRate="3200" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11488000" Polarisation="V" FEC="3/4" SymbolRate="3200" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11526000" Polarisation="V" FEC="3/4" SymbolRate="2190" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11560000" Polarisation="V" FEC="" SymbolRate="2222" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11628000" Polarisation="H" FEC="5/6" SymbolRate="6666" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11651000" Polarisation="H" FEC="5/6" SymbolRate="2222" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11658000" Polarisation="H" FEC="3/4" SymbolRate="2222" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11717000" Polarisation="V" FEC="5/6" SymbolRate="2222" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11729000" Polarisation="V" FEC="5/6" SymbolRate="15555" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11742000" Polarisation="V" FEC="5/6" SymbolRate="3600" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11746000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11777000" Polarisation="H" FEC="5/6" SymbolRate="4800" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11791000" Polarisation="H" FEC="5/6" SymbolRate="16000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11804000" Polarisation="V" FEC="5/6" SymbolRate="24444" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11830000" Polarisation="V" FEC="5/6" SymbolRate="7200" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11839000" Polarisation="V" FEC="3/4" SymbolRate="4444" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11844000" Polarisation="V" FEC="3/4" SymbolRate="2222" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11858000" Polarisation="V" FEC="5/6" SymbolRate="3150" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11862000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11870000" Polarisation="V" FEC="3/4" SymbolRate="8888" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11879000" Polarisation="V" FEC="5/6" SymbolRate="2815" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11887000" Polarisation="V" FEC="5/6" SymbolRate="9200" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11906000" Polarisation="H" FEC="5/6" SymbolRate="4800" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11919000" Polarisation="V" FEC="3/4" SymbolRate="24444" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11934000" Polarisation="H" FEC="3/4" SymbolRate="23000" Modulation="23" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11953000" Polarisation="H" FEC="3/4" SymbolRate="23000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11957000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11964000" Polarisation="H" FEC="3/4" SymbolRate="5925" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11972000" Polarisation="H" FEC="3/4" SymbolRate="7200" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11981000" Polarisation="H" FEC="5/6" SymbolRate="5200" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11987000" Polarisation="H" FEC="5/6" SymbolRate="2222" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="11996000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12015000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12130000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12525000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12544000" Polarisation="H" FEC="5/6" SymbolRate="24000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12562000" Polarisation="V" FEC="5/6" SymbolRate="25000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12592000" Polarisation="V" FEC="5/6" SymbolRate="2220" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12596000" Polarisation="V" FEC="5/6" SymbolRate="3700" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12601000" Polarisation="H" FEC="3/4" SymbolRate="4400" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12601000" Polarisation="V" FEC="5/6" SymbolRate="2960" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12609000" Polarisation="V" FEC="5/6" SymbolRate="3700" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12615000" Polarisation="V" FEC="5/6" SymbolRate="4800" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12617000" Polarisation="H" FEC="5/6" SymbolRate="2800" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12620000" Polarisation="V" FEC="5/6" SymbolRate="2800" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12630000" Polarisation="V" FEC="5/6" SymbolRate="3740" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12631000" Polarisation="H" FEC="5/6" SymbolRate="2650" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12634000" Polarisation="H" FEC="5/6" SymbolRate="2650" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12634000" Polarisation="V" FEC="5/6" SymbolRate="2222" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12637000" Polarisation="H" FEC="5/6" SymbolRate="2650" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12640000" Polarisation="V" FEC="5/6" SymbolRate="2400" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12643000" Polarisation="H" FEC="5/6" SymbolRate="4800" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12650000" Polarisation="H" FEC="5/6" SymbolRate="4250" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12652000" Polarisation="V" FEC="5/6" SymbolRate="4444" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12656000" Polarisation="H" FEC="5/6" SymbolRate="4444" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12679000" Polarisation="V" FEC="3/4" SymbolRate="8888" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12685000" Polarisation="H" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="1" SlowNit="0" />
+        <Frequency_dvbs Frequency="12729000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="1" SlowNit="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="9.0°E Eurobird 9" OrbitalPosition="90" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="11727000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11747000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11785000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11804000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11823000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11843000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11861000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11881000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11919000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11938000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11958000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11977000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11996000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12015000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12034000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12054000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12074000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12092000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12130000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12245000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12284000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12303000" Polarisation="V" FEC="2/3" SymbolRate="26400" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12322000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12341000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12360000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12380000" Polarisation="V" FEC="2/3" SymbolRate="26400" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12399000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12418000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12437000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="20185000" Polarisation="H" FEC="1/2" SymbolRate="25000" Modulation="23" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="1.0°W Thor 5,6 / Intelsat 10-02" OrbitalPosition="3590" LastUpdate="2010-11-28">
+        <Frequency_dvbs Frequency="12380000" Polarisation="V" FEC="5/6" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10747000" Polarisation="H" FEC="3/4" SymbolRate="25000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10778000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10778000" Polarisation="V" FEC="3/4" SymbolRate="25000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10809000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10841000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10872000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10903000" Polarisation="V" FEC="3/4" SymbolRate="25000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10934000" Polarisation="H" FEC="3/4" SymbolRate="25000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10934000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11052000" Polarisation="H" FEC="3/4" SymbolRate="2590" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11082000" Polarisation="H" FEC="5/6" SymbolRate="2600" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11093000" Polarisation="H" FEC="7/8" SymbolRate="15551" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11105000" Polarisation="H" FEC="7/8" SymbolRate="15551" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11109000" Polarisation="H" FEC="3/4" SymbolRate="2960" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11188000" Polarisation="V" FEC="3/4" SymbolRate="1005" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11216000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11229000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11247000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11261000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11278000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11293000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11309000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11325000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11341000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11357000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11372000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11389000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11403000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11421000" Polarisation="H" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11434000" Polarisation="V" FEC="7/8" SymbolRate="24500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11608000" Polarisation="H" FEC="7/8" SymbolRate="5655" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11619000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11642000" Polarisation="V" FEC="3/4" SymbolRate="3125" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11643000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11727000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11747000" Polarisation="H" FEC="5/6" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11766000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11785000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11804000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11843000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11862000" Polarisation="H" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11881000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11900000" Polarisation="H" FEC="5/6" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11919000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11938000" Polarisation="H" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11958000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11977000" Polarisation="H" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11996000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12015000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12034000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12073000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12130000" Polarisation="H" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12265000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12303000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12341000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12418000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12456000" Polarisation="V" FEC="7/8" SymbolRate="28000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12527000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12531000" Polarisation="V" FEC="3/4" SymbolRate="23340" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12563000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12607000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12643000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12687000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12718000" Polarisation="V" FEC="3/4" SymbolRate="18400" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12723000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12735000" Polarisation="V" FEC="5/6" SymbolRate="8800" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="4.0°W Amos 2,3 Middle East" OrbitalPosition="3560">
+        <Frequency_dvbs Frequency="10722000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10722000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10758000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10758000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10759000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10806000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10806000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10842000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10842000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10880000" Polarisation="V" FEC="2/3" SymbolRate="14166" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10890000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10925000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10972000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10986000" Polarisation="H" FEC="3/4" SymbolRate="6666" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11008000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11122000" Polarisation="H" FEC="2/3" SymbolRate="2083" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11163000" Polarisation="H" FEC="5/6" SymbolRate="12500" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11173000" Polarisation="H" FEC="5/6" SymbolRate="12500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11178000" Polarisation="H" FEC="3/4" SymbolRate="3390" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11222000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11258000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11260000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11289000" Polarisation="H" FEC="7/8" SymbolRate="1852" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11304000" Polarisation="H" FEC="3/4" SymbolRate="19540" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11319000" Polarisation="H" FEC="3/4" SymbolRate="2750" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11333000" Polarisation="H" FEC="3/4" SymbolRate="3500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11347000" Polarisation="H" FEC="5/6" SymbolRate="3350" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11352000" Polarisation="H" FEC="3/4" SymbolRate="3350" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11389000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11431000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11435000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11474000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11510000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11542000" Polarisation="H" FEC="3/4" SymbolRate="3700" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11562000" Polarisation="H" FEC="3/4" SymbolRate="3700" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11572000" Polarisation="H" FEC="3/4" SymbolRate="8888" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11592000" Polarisation="H" FEC="3/4" SymbolRate="8888" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11601000" Polarisation="H" FEC="3/4" SymbolRate="10000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11610000" Polarisation="H" FEC="3/4" SymbolRate="3600" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11625000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11630000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11635000" Polarisation="V" FEC="3/4" SymbolRate="1480" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11636000" Polarisation="H" FEC="5/6" SymbolRate="7925" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11637000" Polarisation="V" FEC="3/4" SymbolRate="2200" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11647000" Polarisation="V" FEC="3/4" SymbolRate="8518" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11647000" Polarisation="H" FEC="3/4" SymbolRate="9167" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11655000" Polarisation="H" FEC="3/4" SymbolRate="3350" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11658000" Polarisation="V" FEC="2/3" SymbolRate="8520" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11672000" Polarisation="V" FEC="3/4" SymbolRate="1844" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11672000" Polarisation="H" FEC="3/4" SymbolRate="11850" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11684000" Polarisation="H" FEC="7/8" SymbolRate="3350" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="AMC 21 125.0°W" OrbitalPosition="2350">
+        <Frequency_dvbs Frequency="11740000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11760000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11780000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11800000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11958000" Polarisation="H" FEC="3/4" SymbolRate="2528" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11980000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12072000" Polarisation="H" FEC="3/5" SymbolRate="16666" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12096000" Polarisation="V" FEC="3/4" SymbolRate="4340" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12104000" Polarisation="V" FEC="3/4" SymbolRate="4340" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12106000" Polarisation="V" FEC="2/3" SymbolRate="2398" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12112000" Polarisation="V" FEC="3/4" SymbolRate="8703" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12140000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12150000" Polarisation="H" FEC="3/4" SymbolRate="14029" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12163000" Polarisation="H" FEC="3/4" SymbolRate="4444" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12169000" Polarisation="H" FEC="3/4" SymbolRate="4444" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12175000" Polarisation="H" FEC="3/4" SymbolRate="4444" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12180000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="AfriStar 21.0°E" OrbitalPosition="210">
+        <Frequency_dvbs Frequency="1469000" Polarisation="R" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="1471000" Polarisation="L" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="1473000" Polarisation="L" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="1475000" Polarisation="R" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="1478000" Polarisation="R" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="1481000" Polarisation="L" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="1488000" Polarisation="L" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="1490000" Polarisation="R" FEC="1/2" SymbolRate="1840" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Arabsat 2B 30.5°E" OrbitalPosition="305">
+        <Frequency_dvbs Frequency="3872000" Polarisation="R" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3898000" Polarisation="R" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3913000" Polarisation="R" FEC="3/4" SymbolRate="8150" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4097000" Polarisation="R" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4114000" Polarisation="L" FEC="3/4" SymbolRate="3340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4116000" Polarisation="R" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4126000" Polarisation="R" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4134000" Polarisation="R" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4142000" Polarisation="R" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4172000" Polarisation="R" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4181000" Polarisation="R" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4196000" Polarisation="L" FEC="3/4" SymbolRate="3125" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12505000" Polarisation="H" FEC="3/4" SymbolRate="2892" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12507000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12508000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12515000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12520000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12525000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12529000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12534000" Polarisation="H" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12548000" Polarisation="H" FEC="3/4" SymbolRate="4800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12550000" Polarisation="H" FEC="3/4" SymbolRate="5800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12555000" Polarisation="H" FEC="3/4" SymbolRate="2400" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12560000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12564000" Polarisation="H" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12566000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12568000" Polarisation="H" FEC="3/4" SymbolRate="1900" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12573000" Polarisation="V" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12576000" Polarisation="H" FEC="3/4" SymbolRate="4800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12578000" Polarisation="V" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12582000" Polarisation="V" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12589000" Polarisation="V" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12604000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12620000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12629000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12635000" Polarisation="V" FEC="3/4" SymbolRate="2500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12636000" Polarisation="H" FEC="3/4" SymbolRate="1850" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12641000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12644000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12654000" Polarisation="H" FEC="3/4" SymbolRate="3900" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12658000" Polarisation="H" FEC="3/4" SymbolRate="3125" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12661000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12662000" Polarisation="H" FEC="3/4" SymbolRate="2340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12689000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12691000" Polarisation="V" FEC="3/4" SymbolRate="3600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12696000" Polarisation="V" FEC="3/4" SymbolRate="3600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12703000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12707000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12708000" Polarisation="H" FEC="3/4" SymbolRate="4800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12712000" Polarisation="V" FEC="3/4" SymbolRate="2894" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12718000" Polarisation="H" FEC="3/4" SymbolRate="4800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12722000" Polarisation="V" FEC="3/4" SymbolRate="2800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12726000" Polarisation="H" FEC="3/4" SymbolRate="4800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12728000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12732000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12740000" Polarisation="V" FEC="7/8" SymbolRate="5084" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Atlantic Bird 3 5.0°W" OrbitalPosition="3550">
+        <Frequency_dvbs Frequency="3633000" Polarisation="R" FEC="2/3" SymbolRate="5696" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3641000" Polarisation="R" FEC="7/8" SymbolRate="2480" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3646000" Polarisation="R" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3653000" Polarisation="R" FEC="7/8" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3656000" Polarisation="R" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3712000" Polarisation="L" FEC="5/6" SymbolRate="2785" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3727000" Polarisation="R" FEC="7/8" SymbolRate="29950" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4023000" Polarisation="R" FEC="7/8" SymbolRate="2018" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4157000" Polarisation="L" FEC="3/4" SymbolRate="8011" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4158000" Polarisation="R" FEC="2/3" SymbolRate="20330" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11591000" Polarisation="V" FEC="2/3" SymbolRate="20000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11607000" Polarisation="V" FEC="1/2" SymbolRate="6944" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12543000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12615000" Polarisation="H" FEC="5/6" SymbolRate="8789" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Badr 4/5/6 26.0°E" OrbitalPosition="260">
+        <Frequency_dvbs Frequency="3760000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3800000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3830000" Polarisation="V" FEC="2/3" SymbolRate="5612" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4093000" Polarisation="H" FEC="3/4" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4120000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10971000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11014000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11054000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11075000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11127000" Polarisation="V" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11165000" Polarisation="V" FEC="3/4" SymbolRate="4996" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11176000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11585000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11604000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11642000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11661000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11678000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11727000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11747000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11766000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11785000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11804000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11823000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11843000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11862000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11919000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11938000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="1" />
+        <Frequency_dvbs Frequency="11958000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11996000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12015000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12034000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12050000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12054000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12073000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12111000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12130000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12169000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12180000" Polarisation="H" FEC="3/4" SymbolRate="3340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12226000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12519000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12523000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12563000" Polarisation="H" FEC="7/8" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12596000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12688000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12710000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12711000" Polarisation="V" FEC="3/4" SymbolRate="3340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12718000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12724000" Polarisation="H" FEC="3/4" SymbolRate="3340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12725000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12728000" Polarisation="H" FEC="3/4" SymbolRate="3340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12732000" Polarisation="H" FEC="3/4" SymbolRate="3340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12738000" Polarisation="V" FEC="3/4" SymbolRate="2920" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12739000" Polarisation="H" FEC="3/4" SymbolRate="2400" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Bonum 1 56.0°E" OrbitalPosition="560">
+        <Frequency_dvbs Frequency="12226000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12245000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12303000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12322000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12399000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12456000" Polarisation="L" FEC="3/4" SymbolRate="5000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12476000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Eurobird 2 25.5°E" OrbitalPosition="255">
+        <Frequency_dvbs Frequency="11054000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11075000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11170000" Polarisation="V" FEC="3/4" SymbolRate="2960" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11175000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11585000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11604000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11623000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11632000" Polarisation="H" FEC="3/4" SymbolRate="14465" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11681000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Eurobird 3 33.0°E" OrbitalPosition="330">
+        <Frequency_dvbs Frequency="3898000" Polarisation="R" FEC="1/2" SymbolRate="6000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10960000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10965000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11126000" Polarisation="H" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11142000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11160000" Polarisation="H" FEC="7/8" SymbolRate="6666" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11513000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11513000" Polarisation="V" FEC="2/3" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11555000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11590000" Polarisation="H" FEC="3/4" SymbolRate="05787" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11596000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11596000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11638000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12522000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="10.0°E Eutelsat W1" OrbitalPosition="100" LastUpdate="2010-11-29">
+        <Frequency_dvbs Frequency="10712000" Polarisation="V" FEC="5/6" SymbolRate="4167" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10970000" Polarisation="V" FEC="5/6" SymbolRate="4167" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11144000" Polarisation="H" FEC="2/3" SymbolRate="2442" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11152000" Polarisation="H" FEC="2/3" SymbolRate="2269" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11158000" Polarisation="H" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11161000" Polarisation="H" FEC="5/6" SymbolRate="1320" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11163000" Polarisation="H" FEC="3/4" SymbolRate="2308" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11166000" Polarisation="H" FEC="2/3" SymbolRate="3616" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11172000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11175000" Polarisation="H" FEC="3/4" SymbolRate="2531" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11179000" Polarisation="H" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11182000" Polarisation="H" FEC="3/4" SymbolRate="1707" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11184000" Polarisation="H" FEC="8/9" SymbolRate="1698" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11221000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11278000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11305000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11554000" Polarisation="V" FEC="5/6" SymbolRate="3700" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11595000" Polarisation="V" FEC="1/2" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11624000" Polarisation="V" FEC="3/4" SymbolRate="2500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11630000" Polarisation="H" FEC="5/6" SymbolRate="1500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11638000" Polarisation="H" FEC="" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11654000" Polarisation="V" FEC="3/4" SymbolRate="2590" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11657000" Polarisation="V" FEC="3/4" SymbolRate="2592" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11663000" Polarisation="H" FEC="" SymbolRate="3830" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12611000" Polarisation="H" FEC="5/6" SymbolRate="9259" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12631000" Polarisation="V" FEC="2/3" SymbolRate="8888" Modulation="23" ScanSeed="0" SlowNit="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="7.0°E Eutelsat W3A" OrbitalPosition="70" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="10721000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10721000" Polarisation="H" FEC="3/4" SymbolRate="22000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10762000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10770000" Polarisation="H" FEC="2/3" SymbolRate="15731" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10804000" Polarisation="V" FEC="3/4" SymbolRate="29900" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10845000" Polarisation="H" FEC="5/6" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10887000" Polarisation="H" FEC="5/6" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10928000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10962000" Polarisation="H" FEC="2/3" SymbolRate="3255" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="10976000" Polarisation="H" FEC="5/6" SymbolRate="3333" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11105000" Polarisation="H" FEC="3/4" SymbolRate="4936" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11181000" Polarisation="H" FEC="7/8" SymbolRate="6666" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11192000" Polarisation="H" FEC="3/4" SymbolRate="3210" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11221000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11262000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11283000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11345000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11452000" Polarisation="V" FEC="2/3" SymbolRate="25066" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11471000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11492000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11513000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11534000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11554000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11575000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11596000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11617000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11637000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="11678000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12508000" Polarisation="H" FEC="3/4" SymbolRate="3400" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12513000" Polarisation="V" FEC="3/4" SymbolRate="3124" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12520000" Polarisation="H" FEC="1/2" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12558000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12566000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12600000" Polarisation="H" FEC="3/4" SymbolRate="3254" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12615000" Polarisation="V" FEC="7/8" SymbolRate="3214" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12617000" Polarisation="H" FEC="3/4" SymbolRate="3125" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12622000" Polarisation="H" FEC="3/4" SymbolRate="3125" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12624000" Polarisation="V" FEC="3/4" SymbolRate="3214" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12645000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12695000" Polarisation="H" FEC="1/2" SymbolRate="5425" Modulation="20" ScanSeed="0" SlowNit="1" />
+        <Frequency_dvbs Frequency="12728000" Polarisation="H" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="1" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Eutelsat W4 + Sesat 36.0°E" OrbitalPosition="360">
+        <Frequency_dvbs Frequency="10958000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10966000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10982000" Polarisation="V" FEC="7/8" SymbolRate="3500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11043000" Polarisation="H" FEC="7/8" SymbolRate="6666" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11053000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11062000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11070000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11079000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11089000" Polarisation="H" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11097000" Polarisation="H" FEC="7/8" SymbolRate="6666" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11104000" Polarisation="H" FEC="3/4" SymbolRate="2963" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11111000" Polarisation="H" FEC="3/4" SymbolRate="2963" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11476000" Polarisation="H" FEC="3/4" SymbolRate="29000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11559000" Polarisation="H" FEC="3/4" SymbolRate="29000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11679000" Polarisation="V" FEC="7/8" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11686000" Polarisation="H" FEC="3/4" SymbolRate="3254" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11727000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12073000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12173000" Polarisation="L" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12175000" Polarisation="L" FEC="3/4" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12190000" Polarisation="L" FEC="3/4" SymbolRate="20000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12214000" Polarisation="L" FEC="3/4" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12226000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12233000" Polarisation="L" FEC="3/4" SymbolRate="12000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12245000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12284000" Polarisation="H" FEC="1/2" SymbolRate="26480" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12303000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12322000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12322000" Polarisation="H" FEC="1/2" SymbolRate="26480" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12360000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12360000" Polarisation="H" FEC="1/2" SymbolRate="26480" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12380000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12399000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12399000" Polarisation="H" FEC="1/2" SymbolRate="26480" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12418000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12437000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12437000" Polarisation="H" FEC="3/4" SymbolRate="23438" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12456000" Polarisation="L" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12476000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12476000" Polarisation="H" FEC="2/3" SymbolRate="26040" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12511000" Polarisation="H" FEC="1/2" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12520000" Polarisation="H" FEC="1/2" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12533000" Polarisation="H" FEC="1/2" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12538000" Polarisation="H" FEC="3/4" SymbolRate="5787" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12560000" Polarisation="V" FEC="1/2" SymbolRate="4883" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12570000" Polarisation="V" FEC="2/3" SymbolRate="2848" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12596000" Polarisation="V" FEC="2/3" SymbolRate="2500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12625000" Polarisation="V" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12629000" Polarisation="V" FEC="3/4" SymbolRate="1000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12632000" Polarisation="V" FEC="3/4" SymbolRate="1333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12647000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12651000" Polarisation="H" FEC="3/4" SymbolRate="2222" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12653000" Polarisation="V" FEC="3/4" SymbolRate="2816" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12659000" Polarisation="V" FEC="3/4" SymbolRate="2816" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12686000" Polarisation="V" FEC="1/2" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12707000" Polarisation="V" FEC="1/2" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Eutelsat W5 70.5°E " OrbitalPosition="705">
+        <Frequency_dvbs Frequency="11225000" Polarisation="V" FEC="3/4" SymbolRate="20000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11240000" Polarisation="V" FEC="1/2" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11261000" Polarisation="H" FEC="5/6" SymbolRate="27345" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11305000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11305000" Polarisation="V" FEC="1/2" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11334000" Polarisation="V" FEC="1/2" SymbolRate="6511" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11640000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12647000" Polarisation="H" FEC="3/4" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12659000" Polarisation="H" FEC="3/4" SymbolRate="3500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11683000" Polarisation="H" FEC="3/4" SymbolRate="15000" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Eutelsat W6 21.6°E" OrbitalPosition="216">
+        <Frequency_dvbs Frequency="10957000" Polarisation="V" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10962000" Polarisation="V" FEC="1/2" SymbolRate="4068" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10972000" Polarisation="V" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10978000" Polarisation="V" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11015000" Polarisation="H" FEC="3/4" SymbolRate="2667" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11042000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11054000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11060000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11066000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11072000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11078000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11084000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11090000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11096000" Polarisation="H" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11100000" Polarisation="H" FEC="3/4" SymbolRate="1930" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11103000" Polarisation="H" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11108000" Polarisation="H" FEC="3/4" SymbolRate="2667" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11449000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11475000" Polarisation="V" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11480000" Polarisation="V" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11485000" Polarisation="V" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11490000" Polarisation="V" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11499000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11503000" Polarisation="V" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11508000" Polarisation="V" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11526000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11534000" Polarisation="V" FEC="3/4" SymbolRate="29950" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11554000" Polarisation="H" FEC="3/4" SymbolRate="3900" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11559000" Polarisation="H" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11583000" Polarisation="V" FEC="2/3" SymbolRate="13333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11671000" Polarisation="V" FEC="7/8" SymbolRate="2480" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12518000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12521000" Polarisation="V" FEC="3/4" SymbolRate="3215" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12528000" Polarisation="V" FEC="7/8" SymbolRate="4224" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12536000" Polarisation="V" FEC="7/8" SymbolRate="6285" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12546000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12628000" Polarisation="V" FEC="5/6" SymbolRate="1212" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12677000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12678000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12686000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12688000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12695000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12696000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12703000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12704000" Polarisation="V" FEC="1/2" SymbolRate="4096" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12712000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12713000" Polarisation="V" FEC="2/3" SymbolRate="3637" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12721000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12730000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Express AM 1 40.0°E" OrbitalPosition="400">
+        <Frequency_dvbs Frequency="3675000" Polarisation="R" FEC="7/8" SymbolRate="33483" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3865000" Polarisation="R" FEC="1/2" SymbolRate="4000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3873000" Polarisation="R" FEC="3/4" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4107000" Polarisation="R" FEC="3/4" SymbolRate="3215" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4112000" Polarisation="R" FEC="3/4" SymbolRate="4285" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4118000" Polarisation="R" FEC="3/4" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4125000" Polarisation="R" FEC="3/4" SymbolRate="3215" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4128000" Polarisation="R" FEC="3/4" SymbolRate="3230" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4131000" Polarisation="R" FEC="3/4" SymbolRate="3219" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4135000" Polarisation="R" FEC="3/4" SymbolRate="3240" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4142000" Polarisation="R" FEC="3/4" SymbolRate="3230" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10980000" Polarisation="V" FEC="7/8" SymbolRate="1800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10981000" Polarisation="V" FEC="5/6" SymbolRate="26585" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11037000" Polarisation="V" FEC="7/8" SymbolRate="1800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11057000" Polarisation="H" FEC="3/4" SymbolRate="20979" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11097000" Polarisation="H" FEC="3/4" SymbolRate="4000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11103000" Polarisation="H" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11115000" Polarisation="V" FEC="3/4" SymbolRate="3100" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11120000" Polarisation="V" FEC="3/4" SymbolRate="3100" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11131000" Polarisation="V" FEC="3/4" SymbolRate="3100" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11154000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11159000" Polarisation="V" FEC="3/4" SymbolRate="3332" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11168000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11186000" Polarisation="V" FEC="3/4" SymbolRate="4000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11193000" Polarisation="V" FEC="3/4" SymbolRate="4444" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11457000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11476000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11485000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11496000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11505000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11621000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11623000" Polarisation="V" FEC="2/3" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11629000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11669000" Polarisation="V" FEC="5/6" SymbolRate="39715" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Express AM 22 53.0°E" OrbitalPosition="530">
+        <Frequency_dvbs Frequency="10969000" Polarisation="V" FEC="7/8" SymbolRate="24128" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10974000" Polarisation="V" FEC="7/8" SymbolRate="29207" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10975000" Polarisation="V" FEC="3/4" SymbolRate="4000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10983000" Polarisation="V" FEC="3/4" SymbolRate="4000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10997000" Polarisation="H" FEC="7/8" SymbolRate="15500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11031000" Polarisation="H" FEC="3/4" SymbolRate="3750" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11044000" Polarisation="V" FEC="3/4" SymbolRate="44951" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11082000" Polarisation="V" FEC="3/4" SymbolRate="3750" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11096000" Polarisation="V" FEC="3/4" SymbolRate="6400" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11124000" Polarisation="V" FEC="3/4" SymbolRate="7593" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11158000" Polarisation="V" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11184000" Polarisation="H" FEC="3/4" SymbolRate="11111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11481000" Polarisation="H" FEC="3/4" SymbolRate="41250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11534000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11543000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11548000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11612000" Polarisation="V" FEC="7/8" SymbolRate="3125" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11616000" Polarisation="H" FEC="1/2" SymbolRate="8110" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11620000" Polarisation="V" FEC="7/8" SymbolRate="6250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11626000" Polarisation="V" FEC="7/8" SymbolRate="3125" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11643000" Polarisation="V" FEC="3/4" SymbolRate="2500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11682000" Polarisation="V" FEC="3/4" SymbolRate="5000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12631000" Polarisation="V" FEC="3/4" SymbolRate="2530" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12632000" Polarisation="H" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12637000" Polarisation="H" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12639000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12652000" Polarisation="H" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12664000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12708000" Polarisation="H" FEC="8/9" SymbolRate="26665" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12716000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Hellas Sat 2 (39.0E)" OrbitalPosition="390" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="10956000" Polarisation="V" FEC="7/8" SymbolRate="4123" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="10984000" Polarisation="V" FEC="5/6" SymbolRate="5000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11012000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11052000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11078000" Polarisation="V" FEC="7/8" SymbolRate="4070" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11104000" Polarisation="V" FEC="3/4" SymbolRate="14400" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11135000" Polarisation="V" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11142000" Polarisation="V" FEC="3/4" SymbolRate="2953" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11146000" Polarisation="V" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11188000" Polarisation="V" FEC="7/8" SymbolRate="4070" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11460000" Polarisation="H" FEC="3/4" SymbolRate="2950" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11473000" Polarisation="H" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11512000" Polarisation="H" FEC="7/8" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12524000" Polarisation="V" FEC="7/8" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12565000" Polarisation="V" FEC="7/8" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12598000" Polarisation="V" FEC="7/8" SymbolRate="14050" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12606000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12615000" Polarisation="V" FEC="3/4" SymbolRate="15000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12647000" Polarisation="V" FEC="7/8" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12688000" Polarisation="V" FEC="7/8" SymbolRate="30000" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12729000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Insat 3E + Intelsat 702 55.0°E" OrbitalPosition="550">
+        <Frequency_dvbs Frequency="3871000" Polarisation="H" FEC="3/4" SymbolRate="2250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3875000" Polarisation="H" FEC="3/4" SymbolRate="2250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3880000" Polarisation="V" FEC="3/4" SymbolRate="3690" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3886000" Polarisation="H" FEC="3/4" SymbolRate="2250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3970000" Polarisation="V" FEC="3/4" SymbolRate="4250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4000000" Polarisation="V" FEC="3/4" SymbolRate="4250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4150000" Polarisation="V" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11121000" Polarisation="V" FEC="5/6" SymbolRate="3152" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11131000" Polarisation="V" FEC="5/6" SymbolRate="3152" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11135000" Polarisation="V" FEC="5/6" SymbolRate="3152" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11139000" Polarisation="V" FEC="5/6" SymbolRate="3152" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11608000" Polarisation="V" FEC="2/3" SymbolRate="40692" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11664000" Polarisation="V" FEC="2/3" SymbolRate="40692" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Intelsat 704 66.0°E" OrbitalPosition="660">
+        <Frequency_dvbs Frequency="3807000" Polarisation="L" FEC="1/2" SymbolRate="4991" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4055000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Intelsat 4 72.0°E" OrbitalPosition="720">
+        <Frequency_dvbs Frequency="3709000" Polarisation="V" FEC="5/6" SymbolRate="2083" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3712000" Polarisation="V" FEC="5/6" SymbolRate="2083" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3729000" Polarisation="V" FEC="3/4" SymbolRate="10500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3741000" Polarisation="V" FEC="3/4" SymbolRate="2205" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3850000" Polarisation="V" FEC="3/4" SymbolRate="40000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3857000" Polarisation="V" FEC="3/4" SymbolRate="40000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11515000" Polarisation="V" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11521000" Polarisation="V" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11533000" Polarisation="V" FEC="3/4" SymbolRate="4220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12506000" Polarisation="H" FEC="5/6" SymbolRate="2500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12518000" Polarisation="V" FEC="3/4" SymbolRate="8232" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12544000" Polarisation="H" FEC="3/4" SymbolRate="1480" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12591000" Polarisation="V" FEC="5/6" SymbolRate="39067" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12657000" Polarisation="V" FEC="3/4" SymbolRate="3200" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12519000" Polarisation="V" FEC="3/4" SymbolRate="8232" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12596000" Polarisation="H" FEC="3/4" SymbolRate="6620" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12666000" Polarisation="H" FEC="3/4" SymbolRate="7272" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12670000" Polarisation="V" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12673000" Polarisation="V" FEC="3/4" SymbolRate="2314" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12722000" Polarisation="V" FEC="3/4" SymbolRate="43407" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12730000" Polarisation="H" FEC="3/4" SymbolRate="6620" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12740000" Polarisation="H" FEC="3/4" SymbolRate="6620" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Intelsat 7 + Intelsat 10 68.5°E" OrbitalPosition="685">
+        <Frequency_dvbs Frequency="3516000" Polarisation="V" FEC="1/2" SymbolRate="4444" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3661000" Polarisation="V" FEC="3/4" SymbolRate="14070" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10970000" Polarisation="H" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10970000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11010000" Polarisation="H" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11010000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11038000" Polarisation="H" FEC="3/4" SymbolRate="8888" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11044000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11050000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11080000" Polarisation="H" FEC="3/4" SymbolRate="14875" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11090000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11130000" Polarisation="V" FEC="5/6" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11170000" Polarisation="V" FEC="5/6" SymbolRate="26652" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11567000" Polarisation="V" FEC="5/6" SymbolRate="2380" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11594000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11625000" Polarisation="V" FEC="3/4" SymbolRate="15000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11674000" Polarisation="V" FEC="5/6" SymbolRate="26652" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3716000" Polarisation="H" FEC="3/4" SymbolRate="20770" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3716000" Polarisation="V" FEC="3/4" SymbolRate="20600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3744000" Polarisation="H" FEC="1/2" SymbolRate="16180" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3744000" Polarisation="V" FEC="3/4" SymbolRate="20600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3765000" Polarisation="V" FEC="3/4" SymbolRate="2941" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3768000" Polarisation="H" FEC="3/4" SymbolRate="6500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3774000" Polarisation="H" FEC="2/3" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3774000" Polarisation="V" FEC="3/4" SymbolRate="2940" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3777000" Polarisation="V" FEC="3/4" SymbolRate="2940" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3782000" Polarisation="V" FEC="3/4" SymbolRate="1471" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3783000" Polarisation="H" FEC="2/3" SymbolRate="3250" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3787000" Polarisation="V" FEC="3/4" SymbolRate="3617" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3797000" Polarisation="V" FEC="2/3" SymbolRate="3003" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3808000" Polarisation="V" FEC="3/4" SymbolRate="12857" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3810000" Polarisation="H" FEC="2/3" SymbolRate="3312" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3836000" Polarisation="H" FEC="3/4" SymbolRate="19850" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3836000" Polarisation="V" FEC="3/4" SymbolRate="20600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3863000" Polarisation="V" FEC="3/4" SymbolRate="20600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3864000" Polarisation="H" FEC="3/4" SymbolRate="19850" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3900000" Polarisation="V" FEC="3/4" SymbolRate="12300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3913000" Polarisation="V" FEC="3/4" SymbolRate="6510" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3920000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3924000" Polarisation="V" FEC="2/3" SymbolRate="3003" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3927000" Polarisation="H" FEC="5/6" SymbolRate="26500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3974000" Polarisation="H" FEC="3/4" SymbolRate="19500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3974000" Polarisation="V" FEC="3/4" SymbolRate="19850" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4034000" Polarisation="H" FEC="2/3" SymbolRate="20500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4034000" Polarisation="V" FEC="3/4" SymbolRate="19559" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4054000" Polarisation="V" FEC="3/4" SymbolRate="4400" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4059000" Polarisation="V" FEC="3/4" SymbolRate="3529" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4064000" Polarisation="H" FEC="7/8" SymbolRate="19850" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4064000" Polarisation="V" FEC="2/3" SymbolRate="4610" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4075000" Polarisation="V" FEC="2/3" SymbolRate="4000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4085000" Polarisation="V" FEC="3/4" SymbolRate="3428" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4087000" Polarisation="H" FEC="3/4" SymbolRate="9375" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4103000" Polarisation="H" FEC="3/4" SymbolRate="5720" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4114000" Polarisation="H" FEC="3/4" SymbolRate="2573" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4118000" Polarisation="H" FEC="3/4" SymbolRate="3435" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4122000" Polarisation="H" FEC="3/4" SymbolRate="2532" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4124000" Polarisation="V" FEC="3/4" SymbolRate="19850" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4132000" Polarisation="H" FEC="2/3" SymbolRate="2573" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4143000" Polarisation="H" FEC="3/4" SymbolRate="3306" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4164000" Polarisation="H" FEC="2/3" SymbolRate="4600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4173000" Polarisation="V" FEC="2/3" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4178000" Polarisation="V" FEC="2/3" SymbolRate="4000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4185000" Polarisation="H" FEC="3/4" SymbolRate="20000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4192000" Polarisation="V" FEC="3/4" SymbolRate="8680" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12522000" Polarisation="H" FEC="3/4" SymbolRate="3125" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12575000" Polarisation="V" FEC="3/4" SymbolRate="3378" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12640000" Polarisation="V" FEC="3/4" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12682000" Polarisation="H" FEC="1/2" SymbolRate="26657" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12722000" Polarisation="H" FEC="1/2" SymbolRate="26657" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12722000" Polarisation="V" FEC="1/2" SymbolRate="26657" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Intelsat 12 45.0°E" OrbitalPosition="450">
+        <Frequency_dvbs Frequency="11451000" Polarisation="H" FEC="7/8" SymbolRate="3254" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11452000" Polarisation="V" FEC="3/4" SymbolRate="3200" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11456000" Polarisation="H" FEC="7/8" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11464000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11500000" Polarisation="V" FEC="7/8" SymbolRate="4340" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11506000" Polarisation="V" FEC="3/4" SymbolRate="2894" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11513000" Polarisation="H" FEC="5/6" SymbolRate="19923" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11513000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11521000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11536000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11544000" Polarisation="V" FEC="3/4" SymbolRate="2816" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11548000" Polarisation="V" FEC="7/8" SymbolRate="1860" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11556000" Polarisation="V" FEC="3/4" SymbolRate="5860" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11561000" Polarisation="V" FEC="7/8" SymbolRate="1700" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11578000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11586000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11591000" Polarisation="V" FEC="3/4" SymbolRate="27687" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11595000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11604000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11617000" Polarisation="V" FEC="7/8" SymbolRate="1860" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11627000" Polarisation="V" FEC="7/8" SymbolRate="1320" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11644000" Polarisation="V" FEC="3/4" SymbolRate="2170" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11659000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11668000" Polarisation="V" FEC="3/4" SymbolRate="6111" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11673000" Polarisation="V" FEC="5/6" SymbolRate="27687" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11678000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11685000" Polarisation="H" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11687000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12514000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12523000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12532000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12541000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12569000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12580000" Polarisation="H" FEC="3/4" SymbolRate="6600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12597000" Polarisation="V" FEC="3/4" SymbolRate="3254" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12655000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12664000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12675000" Polarisation="V" FEC="7/8" SymbolRate="3300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12685000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12704000" Polarisation="V" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Intelsat 902 62.0°E" OrbitalPosition="620">
+        <Frequency_dvbs Frequency="3655000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3814000" Polarisation="L" FEC="3/4" SymbolRate="3852" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3837000" Polarisation="L" FEC="3/4" SymbolRate="2466" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3927000" Polarisation="L" FEC="3/4" SymbolRate="2466" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3967000" Polarisation="L" FEC="3/4" SymbolRate="9326" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3996000" Polarisation="L" FEC="3/4" SymbolRate="26667" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4177000" Polarisation="L" FEC="2/3" SymbolRate="31532" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10973000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11018000" Polarisation="V" FEC="3/4" SymbolRate="3100" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11042000" Polarisation="V" FEC="2/3" SymbolRate="3600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11068000" Polarisation="V" FEC="2/3" SymbolRate="3610" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11073000" Polarisation="V" FEC="2/3" SymbolRate="3600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11078000" Polarisation="V" FEC="2/3" SymbolRate="3610" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11083000" Polarisation="V" FEC="2/3" SymbolRate="3600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11088000" Polarisation="V" FEC="2/3" SymbolRate="3610" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11093000" Polarisation="V" FEC="2/3" SymbolRate="3600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11101000" Polarisation="V" FEC="3/4" SymbolRate="4105" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11103000" Polarisation="V" FEC="2/3" SymbolRate="10000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11106000" Polarisation="H" FEC="3/4" SymbolRate="5425" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11137000" Polarisation="H" FEC="3/4" SymbolRate="2893" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11142000" Polarisation="H" FEC="3/4" SymbolRate="2963" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11148000" Polarisation="H" FEC="5/6" SymbolRate="2710" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11152000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11155000" Polarisation="H" FEC="3/4" SymbolRate="5926" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11161000" Polarisation="H" FEC="7/8" SymbolRate="2963" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11176000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11186000" Polarisation="H" FEC="7/8" SymbolRate="2046" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11189000" Polarisation="H" FEC="5/6" SymbolRate="2221" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11490000" Polarisation="V" FEC="3/4" SymbolRate="5788" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11498000" Polarisation="V" FEC="7/8" SymbolRate="3900" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11505000" Polarisation="V" FEC="7/8" SymbolRate="3900" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11519000" Polarisation="V" FEC="3/4" SymbolRate="12000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11555000" Polarisation="H" FEC="5/6" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11595000" Polarisation="V" FEC="7/8" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11595000" Polarisation="H" FEC="7/8" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Intelsat 904 60.0°E" OrbitalPosition="600">
+        <Frequency_dvbs Frequency="3655000" Polarisation="R" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11000000" Polarisation="H" FEC="7/8" SymbolRate="2975" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11003000" Polarisation="H" FEC="7/8" SymbolRate="2975" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11007000" Polarisation="H" FEC="7/8" SymbolRate="2975" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11011000" Polarisation="H" FEC="7/8" SymbolRate="2975" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11015000" Polarisation="H" FEC="7/8" SymbolRate="2975" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11059000" Polarisation="V" FEC="7/8" SymbolRate="1240" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11093000" Polarisation="V" FEC="3/4" SymbolRate="3980" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11101000" Polarisation="V" FEC="3/4" SymbolRate="4105" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11142000" Polarisation="H" FEC="3/4" SymbolRate="2963" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11155000" Polarisation="H" FEC="3/4" SymbolRate="5926" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11161000" Polarisation="H" FEC="7/8" SymbolRate="2963" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11490000" Polarisation="V" FEC="3/4" SymbolRate="5788" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11515000" Polarisation="V" FEC="1/2" SymbolRate="7300" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11555000" Polarisation="H" FEC="5/6" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11595000" Polarisation="V" FEC="7/8" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11595000" Polarisation="H" FEC="5/6" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11635000" Polarisation="V" FEC="7/8" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11635000" Polarisation="H" FEC="5/6" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11675000" Polarisation="V" FEC="7/8" SymbolRate="30000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11675000" Polarisation="H" FEC="5/6" SymbolRate="29270" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Intelsat 906 64.2°E" OrbitalPosition="642">
+        <Frequency_dvbs Frequency="3630000" Polarisation="R" FEC="3/4" SymbolRate="2440" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3634000" Polarisation="R" FEC="3/4" SymbolRate="5730" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3642000" Polarisation="R" FEC="2/3" SymbolRate="13330" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3651000" Polarisation="R" FEC="3/4" SymbolRate="5730" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3654000" Polarisation="R" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3721000" Polarisation="R" FEC="2/3" SymbolRate="4883" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3778000" Polarisation="R" FEC="2/3" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3884000" Polarisation="L" FEC="3/4" SymbolRate="3271" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3891000" Polarisation="L" FEC="1/2" SymbolRate="4445" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3938000" Polarisation="L" FEC="2/3" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3962000" Polarisation="R" FEC="3/4" SymbolRate="9100" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3966000" Polarisation="R" FEC="3/4" SymbolRate="10166" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4080000" Polarisation="L" FEC="2/3" SymbolRate="3680" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="NSS 703 57.0°E" OrbitalPosition="570">
+        <Frequency_dvbs Frequency="3750000" Polarisation="R" FEC="3/4" SymbolRate="13500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3792000" Polarisation="R" FEC="1/2" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3910000" Polarisation="L" FEC="3/4" SymbolRate="2894" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3980000" Polarisation="R" FEC="3/4" SymbolRate="28000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4055000" Polarisation="R" FEC="1/2" SymbolRate="26000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4065000" Polarisation="L" FEC="1/2" SymbolRate="6600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4195000" Polarisation="R" FEC="3/4" SymbolRate="5632" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10995000" Polarisation="H" FEC="3/4" SymbolRate="4120" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11141000" Polarisation="V" FEC="7/8" SymbolRate="1500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11144000" Polarisation="V" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11178000" Polarisation="V" FEC="3/4" SymbolRate="15600" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11179000" Polarisation="V" FEC="3/4" SymbolRate="14000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11507000" Polarisation="V" FEC="2/3" SymbolRate="2917" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12551000" Polarisation="V" FEC="3/4" SymbolRate="9404" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12555000" Polarisation="V" FEC="5/6" SymbolRate="3125" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Astra 1G (31.5E)" OrbitalPosition="315" LastUpdate="2010-11-27">
+        <Frequency_dvbs Frequency="11739000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11778000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11798000" Polarisation="H" FEC="7/8" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="11817000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12012000" Polarisation="V" FEC="9/10" SymbolRate="27500" Modulation="23" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12090000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12148000" Polarisation="H" FEC="7/8" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12168000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" SlowNit="0" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="H" FEC="3/4" SymbolRate="30000" Modulation="23" ScanSeed="0" SlowNit="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Paksat 1 38.0°E" OrbitalPosition="380">
+        <Frequency_dvbs Frequency="3411000" Polarisation="H" FEC="3/4" SymbolRate="13000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3424000" Polarisation="H" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3428000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3433000" Polarisation="H" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3800000" Polarisation="H" FEC="5/6" SymbolRate="27902" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3864000" Polarisation="H" FEC="3/4" SymbolRate="3800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3888000" Polarisation="H" FEC="3/4" SymbolRate="2990" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3945000" Polarisation="H" FEC="3/4" SymbolRate="4700" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3951000" Polarisation="H" FEC="3/4" SymbolRate="3240" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3967000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3975000" Polarisation="H" FEC="3/4" SymbolRate="3000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4031000" Polarisation="H" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4035000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4049000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4053000" Polarisation="H" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4104000" Polarisation="H" FEC="3/4" SymbolRate="3333" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4110000" Polarisation="H" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4120000" Polarisation="H" FEC="3/4" SymbolRate="3358" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Türksat 1B 31.3°E" OrbitalPosition="313">
+        <Frequency_dvbs Frequency="11556000" Polarisation="V" FEC="3/4" SymbolRate="5000" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Yamal 202 49.0°E" OrbitalPosition="490">
+        <Frequency_dvbs Frequency="3668000" Polarisation="L" FEC="7/8" SymbolRate="11025" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3706000" Polarisation="L" FEC="3/4" SymbolRate="15550" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3740000" Polarisation="L" FEC="7/8" SymbolRate="38000" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3784000" Polarisation="L" FEC="3/4" SymbolRate="1555" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3788000" Polarisation="L" FEC="3/4" SymbolRate="3255" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3792000" Polarisation="L" FEC="3/4" SymbolRate="1800" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3856000" Polarisation="L" FEC="3/4" SymbolRate="2222" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3921000" Polarisation="L" FEC="3/4" SymbolRate="6430" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3940000" Polarisation="L" FEC="3/4" SymbolRate="7500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3945000" Polarisation="L" FEC="7/8" SymbolRate="1555" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3948000" Polarisation="L" FEC="7/8" SymbolRate="2220" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3952000" Polarisation="L" FEC="3/4" SymbolRate="4500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3960000" Polarisation="L" FEC="3/4" SymbolRate="8570" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3962000" Polarisation="L" FEC="3/4" SymbolRate="8570" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3970000" Polarisation="L" FEC="3/4" SymbolRate="4275" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3976000" Polarisation="L" FEC="3/4" SymbolRate="4285" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="3982000" Polarisation="L" FEC="3/4" SymbolRate="4285" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="4066000" Polarisation="L" FEC="7/8" SymbolRate="29763" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+    <Frequencies_dvbs Country="Nilesat / Atlatic Bird 4A 7.0°W" OrbitalPosition="3530">
+        <Frequency_dvbs Frequency="10719000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10723000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10758000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10775000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10796000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10815000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10834000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10853000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10873000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10892000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10911000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10930000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10949000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10971000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="10992000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11034000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11075000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11219000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11240000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11258000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11278000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11296000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11317000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11334000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11355000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11373000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11393000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11411000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11432000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11449000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11470000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11487000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11508000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11585000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11727000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11746000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11765000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11785000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11804000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11823000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11843000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11862000" Polarisation="V" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11881000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11900000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11919000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11938000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11958000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11977000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="11996000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12015000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12034000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12054000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12073000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12092000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12111000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12130000" Polarisation="V" FEC="5/6" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12149000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12168000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12188000" Polarisation="H" FEC="5/6" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12207000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12226000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12245000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12265000" Polarisation="H" FEC="2/3" SymbolRate="27500" Modulation="23" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12284000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12303000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12341000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12360000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12380000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12399000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12418000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12437000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12456000" Polarisation="V" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+        <Frequency_dvbs Frequency="12476000" Polarisation="H" FEC="3/4" SymbolRate="27500" Modulation="20" ScanSeed="0" />
+    </Frequencies_dvbs>
+</FrequencyTable>

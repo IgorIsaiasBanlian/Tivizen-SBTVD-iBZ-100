@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xxx_device_not_selected">Kein gerät ausgewählt</string>
+    <string name="xxx_no_favorites">Keine Sender gefunden</string>
+    <string name="text_tivizen_found_n_channels" formatted="false">%s hat %d Sender gefunden.</string>
+    <string name="progress_bar_title">Verbinde...</string>
+    <string name="button_back">Zurück</string>
+    <string name="button_cancel">Abbrechen</string>
+    <string name="button_edit">Editieren</string>
+    <string name="button_scan">Suchlauf</string>
+    <string name="button_done">Fertig</string>
+    <string name="button_save">Speichern</string>
+    <string name="button_delete">Löschen</string>
+    <string name="button_sort">Sortieren</string>
+    <string name="button_ok">OK</string>
+    <string name="button_tell_us">Bericht senden</string>
+    <string name="text_scanning">Suchlauf...</string>
+    <string name="error_failed_to_initialize_device">Gerät konnte nicht initialisiert werden.</string>
+    <string name="error_autoscan">Sendersuchlauf-Fehler</string>
+    <string name="error_d">Fehler %d</string>
+    <string name="appinfo_url">www.elgato.com</string>
+    <string name="appinfo_slogan"><b>EyeTV macht Ihr Android-Gerät zum beliebtesten Fernseher im Haus.</b></string>
+    <string name="appinfo_copyright">© 2009-2012 Elgato Systems. All rights reserved. EyeTV, the EyeTV logo, Elgato and the Elgato logo are trademarks of Elgato Systems, registered in the US and other countries.</string>
+    <string name="caption_autoscan">Sendersuchlauf</string>
+    <string name="caption_favorites">Favoriten</string>
+    <string name="caption_guide">Programm</string>
+    <string name="caption_nodevice">Kein Gerät</string>
+    <string name="caption_livetv">Live-Fernsehen</string>
+    <string name="caption_recordings">Filmarchiv</string>
+    <string name="caption_schedules">Programm</string>
+    <string name="caption_settings">Einstellungen</string>
+    <string name="caption_select_device">Gerät auswählen</string>
+    <string name="caption_appinfo">App</string>
+    <string name="caption_device_info">Info</string>
+    <string name="caption_home_mode">Heimnetz-Modus</string>
+    <string name="caption_details">Details</string>
+    <string name="subcaption_device">Gerät</string>
+    <string name="subcaption_app">App</string>
+    <string name="caption_recinfo">Aufnahme-Info</string>
+    <string name="caption_sort_channels">Sender sortieren</string>
+    <string name="caption_location">Ort auswählen</string>
+    <string name="caption_playview">Player</string>
+    <string name="caption_play_audio_in_background">Ton im Hintergrund</string>
+    <string name="settings_select_device">Geräte-Auswahl</string>
+    <string name="settings_app_timeshift_buffer">Timeshift-Puffer</string>
+    <string name="settings_app_play_in_bg">Ton im Hintergrund abspielen</string>
+    <string name="settings_app_about">Über</string>
+    <string name="settings_device_wifi_name">Netzwerkname</string>
+    <string name="settings_device_wifi_security">Wi-Fi-Sicherheit</string>
+    <string name="settings_device_wifi_sleep_timer">Ruhezustand</string>
+    <string name="settings_device_wifi_usb_mode">USB-Modus</string>
+    <string name="settings_device_wifi_battery">Batterie</string>
+    <string name="settings_device_wifi_home_mode">Heimnetz-Modus</string>
+    <string name="device_info_firmware_version">Firmware</string>
+    <string name="device_info_serial_no">Seriennummer</string>
+    <string name="device_info_tuner_types">Tunertyp</string>
+    <string name="device_info_ip_address">IP Adresse</string>
+    <string name="device_info_manufacturer">Hersteller</string>
+    <string name="device_info_model">Modell</string>
+    <string name="no_channels">Keine Sender</string>
+    <string name="no_recordings">Keine Aufnahmen</string>
+    <string name="loading">Lädt...</string>
+    <string name="connecting">Verbinden...</string>
+    <string name="folder_live_tv">Live-Fernsehen</string>
+    <string name="folder_recordings">Filmarchiv</string>
+    <string name="folder_guide">Programm</string>
+    <string name="folder_settings">Einstellungen</string>
+    <string name="duration_template">%.0f s</string>
+    <string name="recinfo_play_now">Jetzt abspielen</string>
+    <string name="recinfo_delete_recording">Löschen</string>
+    <string name="dialog_btn_back">Zurück</string>
+    <string name="dialog_btn_cancel">Abbrechen</string>
+    <string name="dialog_btn_ok">OK</string>
+    <string name="dialog_btn_settings">Einstellungen</string>
+    <string name="dialog_no_network">Network is not available. You need a working network connection.</string>
+    <string name="dialog_unknown_error_title">Unbekannter Fehler</string>
+    <string name="dialog_unknown_error_message">Unknown error has happend. Sorry for the inconvenience.</string>
+    <string name="dialog_btn_grab">Verwenden</string>
+    <string name="tuner_in_use_text_1">Wird derzeit von %s verwendet</string>
+    <string name="tuner_in_use_text_2" formatted="false">Wird derzeit verwendet von %s und %s</string>
+    <string name="tuner_in_use_text_1_pin">"Wird derzeit verwendet von %s
+PIN eingeben, um den Tuner zu übernehmen"</string>
+    <string name="tuner_in_use_text_2_pin" formatted="false">"Wird derzeit verwendet von %s und %s
+PIN eingeben, um den Tuner zu übernehmen"</string>
+    <string name="tuner_in_use_text_more_pin">"Dieses Gerät wird derzeit von anderen Benutzern verwendet.
+PIN eingeben, um das Gerät zu übernehmen."</string>
+    <string name="tuner_in_use_text_more">Dieses Gerät wird derzeit von anderen Benutzern verwendet.</string>
+    <string name="sort_data_newest_first">Nach Datum, absteigend</string>
+    <string name="sort_data_oldest_first">Nach Datum, aufsteigend</string>
+    <string name="sort_title_AZ">Nach Titel, A-Z</string>
+    <string name="sort_title_ZA">Nach Titel, Z-A</string>
+    <string name="sort_duration_shorttest_first">Nach Dauer, aufsteigend</string>
+    <string name="sort_duration_longest_first">Nach Dauer, absteigend</string>
+    <string name="misc_next">Es folgt</string>
+    <string name="caption_satellite">Satellit</string>
+    <string name="subcaption_channels">Sender</string>
+    <string name="settings_channel_sort">Sender sortieren</string>
+    <string name="settings_channels_scan">Sender suchen</string>
+    <string name="settings_channels_location">Ort</string>
+    <string name="caption_device_settings">Einstellungen</string>
+    <string name="home_mode_description">Im Heimnetz-Modus benutzt Tivizen Ihr lokales Wi-Fi-Netzwerk. Tivizen bleibt weiterhin durch sein eigenes Wi-Fi-Netzwerk erreichbar, falls keine lokalen Netzwerke verfügbar sind.</string>
+    <string name="subcaption_nearby_networks">Netzwerke in der Nähe</string>
+    <string name="subcaption_know_networks">Bekannte Netzwerke</string>
+    <string name="caption_sleep_timer">Ruhezustand</string>
+    <string name="sleep_timer_5_minutes">5 Minuten</string>
+    <string name="sleep_timer_10_minutes">10 Minuten</string>
+    <string name="sleep_timer_30_minutes">30 Minuten</string>
+    <string name="sleep_timer_never">Nie</string>
+    <string name="caption_usb_mode">USB-Modus</string>
+    <string name="usb_mode_description">"Bei aktiviertem USB-Modus lässt sich Tivizen mit einem USB-Kabel an Mac oder PC anschliessen, um es als USB-Tuner mit EyeTV oder THC Software zu verwenden.
+
+Beachten Sie, dass Tivizen im USB-Modus Wi-Fi nicht benutzen kann, während es mit einem USB-Anschluss am Computer verbunden ist."</string>
+    <string name="msg_sent_success">Bericht wurde übermittelt</string>
+    <string name="msg_sent_failure">Bericht konnte nicht übermittelt werden</string>
+    <string name="misc_charging">Lädt</string>
+    <string name="details_name">Titel</string>
+    <string name="details_city">Stadt</string>
+    <string name="details_created">Erstellt</string>
+    <string name="details_modified">Geändert</string>
+    <string name="details_channels">Sender</string>
+    <string name="settings_playview_caption_audio">Ton</string>
+    <string name="settings_playview_caption_subtitle">Untertitel</string>
+    <string name="settings_playview_caption_teletext">Teletext</string>
+    <string name="settings_playview_caption_share">Bereitstellen</string>
+    <string name="device_print">Drucken</string>
+    <string name="option_off">Aus</string>
+    <string name="on">An</string>
+    <string name="off">Aus</string>
+    <string name="caption_timeshift_buffer">Timeshift-Puffer</string>
+    <string name="timeshift_buffer_text">Timeshift-Puffer Größe:</string>
+    <string name="timeshift_buffer_value">%1$s MBytes (etwa %2$s Minuten)</string>
+    <string name="settings_app_play_background">Ton im Hintergrund abspielen</string>
+    <string name="caption_play_background">Ton im Hintergrund abspielen</string>
+    <string name="background_audio_text">Ton im Hintergrund:</string>
+    <string name="background_audio_notify_on">"Wenn die Option „Ton im Hintergrund“ aktiviert ist, können Sie den Ton der Sendung auch nach Betätigen des Home-Buttons weiter hören.
+
+Der Ton lässt sich über den Sperrbildschirm steuern."</string>
+    <string name="background_audio_notify_off">Wenn die Option „Ton im Hintergrund“ deaktiviert ist, beendet das Betätigen des Home-Buttons die Wiedergabe von Bild und Ton.</string>
+    <string name="recording_options_email_details">Details per E-Mail senden</string>
+    <string name="recording_options_print_details">Details drucken</string>
+    <string name="autotune_explanation_before">%s sucht nach Sendern an Ihrem Standort.</string>
+    <string name="no_devices_found">Keine Geräte gefunden.</string>
+    <string name="device_not_supported">Ihr Gerät erfüllt nicht die Systemvorraussetzungen.</string>
+</resources>

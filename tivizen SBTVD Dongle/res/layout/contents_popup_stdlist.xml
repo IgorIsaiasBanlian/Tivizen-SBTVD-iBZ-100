@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ListView android:id="@id/stdlist" android:layout_width="@dimen/popup_stdlist_width" android:layout_height="wrap_content" style="@style/stdlist"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

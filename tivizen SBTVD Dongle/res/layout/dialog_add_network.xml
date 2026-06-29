@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/bg_grayblue_with_rounded_corners" android:layout_width="@dimen/dialog_add_network_width" android:layout_height="@dimen/dialog_add_network_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:src="@drawable/icon_remote_2x" style="@style/wrap2" />
+    <LinearLayout android:paddingTop="@dimen/x1_5" android:paddingRight="@dimen/x1_5" style="@style/vertical_and_fill_parent">
+        <TextView android:textSize="@dimen/std_text" android:textStyle="bold" android:id="@id/caption" android:padding="@dimen/x0_5" android:text="@string/dialog_add_network" style="@style/wrap2" />
+        <TextView android:textSize="@dimen/std_text" android:padding="@dimen/x0_5" android:text="@string/dialog_add_network_text" style="@style/wrap2" />
+        <TableLayout android:padding="@dimen/x0_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="1">
+            <TableRow android:id="@id/row_name">
+                <TextView android:textSize="@dimen/std_text" android:textStyle="bold" android:text="@string/dialog_row_name" style="@style/wrap2" />
+                <EditText android:id="@id/ssid" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x0_5" android:inputType="textPersonName" />
+            </TableRow>
+            <TableRow android:paddingTop="@dimen/x0_25" android:paddingBottom="@dimen/x0_25">
+                <TextView android:textSize="@dimen/std_text" android:textStyle="bold" android:text="@string/dialog_row_security" style="@style/wrap2" />
+                <TextView android:textStyle="bold" android:gravity="center" android:id="@id/security" android:background="@drawable/btn_rounded_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x0_5" />
+            </TableRow>
+            <TableRow>
+                <TextView android:textSize="@dimen/std_text" android:textStyle="bold" android:text="@string/dialog_row_password" style="@style/wrap2" />
+                <EditText android:id="@id/password" android:layout_marginLeft="@dimen/x0_5" android:inputType="textPassword" style="@style/form_input_field" />
+            </TableRow>
+        </TableLayout>
+        <LinearLayout android:paddingTop="@dimen/x1" style="@style/row_of_items">
+            <Button android:id="@id/btn_cancel" android:text="@string/dialog_btn_cancel" style="@style/form_compact_wide_button" />
+            <Button android:id="@id/btn_switch" android:text="@string/dialog_btn_switch" style="@style/form_compact_wide_button" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

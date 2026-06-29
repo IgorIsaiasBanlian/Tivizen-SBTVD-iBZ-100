@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/epgpanel" android:background="@drawable/control_background_info_style" android:layout_width="match_parent" android:layout_height="@dimen/playview_epg_panel_height" android:layout_margin="@dimen/playview_epg_panel_padding" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/epgpanel_left_part" />
+    <View android:layout_gravity="center_vertical" android:background="@drawable/white_rectangle" android:layout_width="@dimen/playview_epg_panel_divider_width" android:layout_height="match_parent" android:layout_marginTop="@dimen/playview_epg_panel_divider_vertical_padding" android:layout_marginBottom="@dimen/playview_epg_panel_divider_vertical_padding" />
+    <include layout="@layout/epgpanel_middle_part" />
+    <View android:layout_gravity="center_vertical" android:background="@drawable/white_rectangle" android:layout_width="@dimen/playview_epg_panel_divider_width" android:layout_height="match_parent" android:layout_marginTop="@dimen/playview_epg_panel_divider_vertical_padding" android:layout_marginBottom="@dimen/playview_epg_panel_divider_vertical_padding" />
+    <include layout="@layout/epgpanel_right_part" />
+</LinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/bg_darkblue_with_rounded_corners" android:layout_width="@dimen/popup_settings_player_width" style="@style/complete_column_of_items"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

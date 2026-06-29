@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <FrameLayout style="@style/rounded_corners_frame">
+        <ListView android:id="@id/stdlist" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="#ff000000" android:dividerHeight="1.0dp" style="@style/stdlist" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/password_ui" android:layout_marginTop="0.0dp" style="@style/rounded_corners_frame">
+        <LinearLayout android:background="@drawable/listitem_monotone_background" android:paddingTop="@dimen/x0_25" android:paddingRight="@dimen/x0_5" android:paddingBottom="@dimen/x0_25" android:layout_height="wrap_content" android:minHeight="@dimen/x2" style="@style/horizontal_and_fill_parent">
+            <TextView android:textColor="#fff" android:gravity="center_vertical" android:paddingLeft="@dimen/x0_5" android:paddingRight="@dimen/x1" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/password" style="@style/SubtitleTextLine" />
+            <EditText android:gravity="center_vertical" android:id="@id/pin_edit" android:background="#fff" android:padding="@dimen/x0_1" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/required" android:maxLines="1" android:singleLine="true" android:maxLength="64" android:inputType="textPassword" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

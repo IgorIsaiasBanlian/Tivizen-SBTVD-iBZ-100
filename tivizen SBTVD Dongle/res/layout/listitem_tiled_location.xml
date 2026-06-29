@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/small_listitem"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon_left" android:padding="@dimen/x0_5" android:src="@drawable/button_remove" style="@style/wrap2" />
+    <TextView android:textColor="#fff" android:layout_gravity="left" android:id="@id/label" android:padding="@dimen/x0_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@id/label" style="@style/small_listitem_textview" />
+    <View android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <TextView android:textColor="#aaa" android:layout_gravity="right" android:id="@id/value" android:padding="@dimen/x0_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@id/value" style="@style/small_listitem_textview" />
+    <ImageView android:id="@id/icon_right" android:padding="@dimen/x0_5" android:src="@drawable/chevron_next" style="@style/wrap2" />
+    <Button android:id="@id/confirm" android:text="@string/button_delete" style="@style/remove_button_confirm" />
+</LinearLayout>

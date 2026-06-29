@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <EditText android:id="@id/text" android:layout_margin="@dimen/x1" android:inputType="textPersonName" style="@style/form_input_field" />
+</LinearLayout>

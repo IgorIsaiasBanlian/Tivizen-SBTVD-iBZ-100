@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/frag_playview_pager" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.elgato.eyetv.ui.PlayViewPager android:id="@id/pager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true" />
+    <include android:layout_alignParentTop="true" layout="@layout/titlebar_playview" />
+</RelativeLayout>

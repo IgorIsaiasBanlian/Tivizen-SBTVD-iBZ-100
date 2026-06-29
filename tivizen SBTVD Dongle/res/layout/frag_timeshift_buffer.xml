@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/stdscreen_black_background">
+        <include layout="@layout/titlebar_with_navi" />
+        <LinearLayout android:padding="@dimen/x3_0" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/vertical_and_fill_parent">
+            <TextView android:textStyle="normal" android:textColor="#fff" android:id="@id/timeshift_buffer_text" android:paddingBottom="@dimen/x0_5" android:text="@string/timeshift_buffer_text" style="@style/SubtitleTextLine" />
+            <com.elgato.eyetv.ui.SeekBar android:id="@id/timeshift_buffer_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/volume_bar_height" android:progressDrawable="@drawable/volume_bar" android:minHeight="@dimen/volume_bar_height" android:thumb="@drawable/av_slider_knob_small" android:thumbOffset="0.0dp" style="?android:attr/progressBarStyleHorizontal" />
+            <TextView android:textStyle="normal" android:id="@id/timeshift_buffer_value" android:paddingTop="@dimen/x0_5" android:text="@string/timeshift_buffer_value" style="@style/SubtitleTextLine" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

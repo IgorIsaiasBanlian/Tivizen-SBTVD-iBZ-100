@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_gravity="center" android:layout_width="@dimen/playview_epg_panel_left_width" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/playview_epg_panel_left_channel_number_text_size" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/channel_number" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

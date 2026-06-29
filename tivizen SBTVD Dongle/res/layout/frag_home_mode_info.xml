@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <LinearLayout style="@style/vertical_and_fill_parent">
+        <TextView android:textSize="@dimen/very_big_text" android:textStyle="bold" android:layout_gravity="center_horizontal" android:padding="@dimen/x3_0" android:text="@string/caption_home_mode" style="@style/wrap2" />
+        <TextView android:textSize="@dimen/big_text" android:padding="@dimen/x0_5" android:text="@string/home_mode_description" style="@style/wrap2" />
+        <TextView android:textSize="@dimen/big_text" android:textStyle="bold" android:padding="@dimen/x0_5" android:text="@string/subcaption_know_networks" style="@style/wrap2" />
+        <TextView android:textSize="@dimen/big_text" android:padding="@dimen/x0_5" android:text="@string/home_mode_know_networks" style="@style/wrap2" />
+        <TextView android:textSize="@dimen/big_text" android:textStyle="bold" android:padding="@dimen/x0_5" android:text="@string/subcaption_nearby_networks" style="@style/wrap2" />
+        <TextView android:textSize="@dimen/big_text" android:padding="@dimen/x0_5" android:text="@string/home_mode_nearby_networks" style="@style/wrap2" />
+    </LinearLayout>
+</LinearLayout>

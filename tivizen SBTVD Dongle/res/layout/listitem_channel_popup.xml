@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/channel_item_popup"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View style="@style/channel_item_popup_padding" />
+    <ImageView android:id="@id/channel_icon" style="@style/channel_item_popup_icon" />
+    <View style="@style/channel_item_popup_padding" />
+    <TextView android:id="@id/title" style="@style/channel_item_popup_text" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/navigation_bar"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/btn_left" android:visibility="gone" android:layout_alignParentLeft="true" style="@style/navigation_bar_button_back" />
+    <Button android:id="@id/btn_right" android:visibility="gone" android:layout_alignParentRight="true" style="@style/navigation_bar_button_black" />
+    <TextView android:id="@id/caption" android:layout_toLeftOf="@id/btn_right" android:layout_toRightOf="@id/btn_left" style="@style/navigation_bar_caption" />
+</RelativeLayout>

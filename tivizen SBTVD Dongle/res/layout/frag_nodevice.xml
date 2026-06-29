@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/splash_screen_inner" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/large_text" android:textColor="@android:color/transparent" android:paddingTop="40.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dummy" />
+        <ImageView android:id="@id/device_logo" android:paddingLeft="30.0dp" android:paddingTop="10.0dp" android:paddingRight="30.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/dummy" />
+        <ImageView android:id="@id/device_welcome" android:paddingLeft="30.0dp" android:paddingTop="10.0dp" android:paddingRight="30.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/dummy" />
+        <TextView android:textSize="@dimen/large_text" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:paddingBottom="40.0dp" android:layout_width="wrap_content" android:layout_height="100.0dp" android:text="@string/no_devices_found" />
+    </LinearLayout>
+</LinearLayout>

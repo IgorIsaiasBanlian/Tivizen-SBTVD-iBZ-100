@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/channel_item"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/channel_number" style="@style/channel_item_channel_number" />
+    <ImageView android:id="@id/left_image" style="@style/channel_item_channel_icon" />
+    <LinearLayout style="@style/channel_item_channel_name_and_epg_container">
+        <TextView android:id="@id/title" style="@style/channel_item_channel_name" />
+        <TextView android:id="@id/epg1" style="@style/channel_item_epg" />
+        <TextView android:id="@id/epg2" style="@style/channel_item_epg" />
+    </LinearLayout>
+    <ImageView android:id="@id/right_image" style="@style/channel_item_chevron" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_autoscan" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/uibox" android:paddingBottom="@dimen/autoscan_button_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <TextView android:textSize="@dimen/autoscan_text_size" android:textStyle="bold" android:gravity="center" android:id="@id/scan_results" android:layout_width="match_parent" android:layout_height="@dimen/autoscan_text_view_height" />
+            <ProgressBar android:id="@id/progress" android:padding="@dimen/autoscan_progressbar_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/autoscan_progressbar_height" android:progressDrawable="@drawable/progressbar_volume" android:minHeight="@dimen/autoscan_progressbar_height" style="@android:style/Widget.ProgressBar.Horizontal" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:id="@id/button_country" android:layout_weight="1.0" style="@style/autoscan_button_country" />
+                <View android:layout_width="@dimen/autoscan_button_spacing" android:layout_height="0.0dp" />
+                <Button android:id="@id/button_scan" android:layout_weight="1.0" style="@style/autoscan_button_scan" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:padding="@dimen/autoscan_logo_padding" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/autoscan_logo" android:layout_above="@id/uibox" android:contentDescription="@android:string/untitled" />
+    </RelativeLayout>
+</LinearLayout>

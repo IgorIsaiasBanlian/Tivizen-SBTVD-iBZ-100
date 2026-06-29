@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SeekBar android:id="@id/volbar" android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:layout_width="@dimen/volume_bar_width" android:layout_height="wrap_content" android:maxHeight="@dimen/volume_bar_height" android:progressDrawable="@drawable/volume_bar" android:minHeight="@dimen/volume_bar_height" android:thumb="@drawable/av_slider_knob_small" android:thumbOffset="5.0dp" style="?android:attr/progressBarStyleHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

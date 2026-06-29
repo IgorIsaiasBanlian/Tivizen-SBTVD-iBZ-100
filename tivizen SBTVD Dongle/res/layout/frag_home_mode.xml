@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdscreen_black_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <ScrollView style="@style/fill_parent">
+        <LinearLayout style="@style/vertical_and_fill_parent">
+            <LinearLayout android:orientation="vertical" android:background="@drawable/listitem_visible_corner" android:paddingLeft="@dimen/x0_5" android:paddingTop="@dimen/x1" android:paddingRight="@dimen/x0_5" android:paddingBottom="@dimen/x0_25" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/x1">
+                <TextView android:id="@id/home_mode_description" android:text="@string/home_mode_description" style="@style/frag_home_mode_text" />
+                <ImageButton android:layout_gravity="right" android:id="@id/btn_info" android:src="@drawable/tspt_info" style="@style/image_button" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/layout_home_mode_btn" android:background="@drawable/listitem_visible_corner" android:padding="@dimen/x0_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/x1">
+                <TextView android:textSize="@dimen/std_text" android:layout_gravity="left|center" android:id="@id/labelHomeModeStatus" android:layout_width="0.0dp" android:layout_weight="1.0" style="@style/frag_home_mode_text" />
+                <include android:id="@id/btn_home_mode" layout="@layout/ipad_toggle" />
+            </LinearLayout>
+            <LinearLayout android:layout_margin="@dimen/x1" style="@style/vertical_and_fill_parent">
+                <TextView android:id="@id/subcaption_know_networks" android:paddingLeft="@dimen/x1" android:text="@string/subcaption_know_networks" style="@style/SubtitleTextLine" />
+                <include android:id="@id/rel_knownetwork" layout="@layout/listview_with_rounded_corners" />
+            </LinearLayout>
+            <LinearLayout android:layout_margin="@dimen/x1" style="@style/vertical_and_fill_parent">
+                <TextView android:id="@id/subcaption_nearby_networks" android:paddingLeft="@dimen/x1" android:text="@string/subcaption_nearby_networks" style="@style/SubtitleTextLine" />
+                <include android:id="@id/rel_nearbynetwork" layout="@layout/listview_with_rounded_corners" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

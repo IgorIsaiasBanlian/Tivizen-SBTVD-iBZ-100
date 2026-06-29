@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/vertical_and_fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/titlebar" layout="@layout/titlebar_with_navi" />
+    <ScrollView android:layout_below="@id/titlebar" style="@style/stdscreen_background">
+        <LinearLayout android:padding="@dimen/std_padding" style="@style/vertical_and_fill_parent">
+            <RelativeLayout android:gravity="center" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/preview_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/details_preview_top" android:layout_alignParentTop="true" />
+                <ImageView android:id="@id/preview_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/details_preview_left" android:layout_below="@id/preview_top" />
+                <ImageView android:id="@id/preview_center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/details_preview_center" android:layout_toRightOf="@id/preview_left" android:layout_below="@id/preview_top" />
+                <ImageView android:id="@id/preview_real_thumbnail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_alignLeft="@id/preview_center" android:layout_alignTop="@id/preview_center" android:layout_alignRight="@id/preview_center" android:layout_alignBottom="@id/preview_center" android:visible="false" />
+                <ImageView android:id="@id/preview_playbutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/playbutton" android:scaleType="center" android:layout_alignLeft="@id/preview_center" android:layout_alignTop="@id/preview_center" android:layout_alignRight="@id/preview_center" android:layout_alignBottom="@id/preview_center" />
+                <ImageView android:id="@id/preview_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/details_preview_right" android:layout_toRightOf="@id/preview_center" android:layout_below="@id/preview_top" />
+                <ImageView android:id="@id/preview_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/details_preview_bottom" android:layout_below="@id/preview_left" android:layout_alignLeft="@id/preview_left" />
+            </RelativeLayout>
+            <LinearLayout style="@style/row_of_items">
+                <TextView android:textSize="@dimen/std_text" android:layout_gravity="center_vertical" android:id="@id/duration" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <ImageView android:layout_gravity="center_vertical" android:paddingLeft="10.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/clock_glow_small" />
+                <TextView android:textSize="@dimen/std_text" android:layout_gravity="center_vertical" android:id="@id/startTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+            </LinearLayout>
+            <ImageView android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/line_horiz" />
+            <TextView android:textSize="@dimen/std_text" android:gravity="center_horizontal" android:id="@id/recordingTitle" android:padding="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/RecTitle" />
+            <ImageView android:paddingTop="2.0dp" android:paddingBottom="@dimen/x0_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/line_horiz" />
+            <LinearLayout style="@style/row_of_items">
+                <Button android:id="@id/remove" android:text="@string/recinfo_delete_recording" style="@style/form_compact_wide_button" />
+                <Button android:id="@id/play_now" android:text="@string/recinfo_play_now" style="@style/form_compact_wide_button" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/std_text" android:id="@id/episodeTitle" android:paddingTop="@dimen/one_and_quoter_padding" android:paddingBottom="@dimen/one_and_quoter_padding" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/ImportantText" />
+            <TextView android:textSize="@dimen/std_text" android:id="@id/description" android:paddingBottom="@dimen/one_and_quoter_padding" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TableLayout android:layout_gravity="center_horizontal" android:id="@id/table" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+        </LinearLayout>
+    </ScrollView>
+    <FrameLayout android:id="@id/popup" android:background="@drawable/popup_bubble" android:paddingTop="25.0dp" android:paddingBottom="25.0dp" android:visibility="gone" android:layout_alignParentRight="true" style="@style/wrap2">
+        <FrameLayout android:id="@id/fragment_of_popup" style="@style/wrap2" />
+    </FrameLayout>
+</RelativeLayout>

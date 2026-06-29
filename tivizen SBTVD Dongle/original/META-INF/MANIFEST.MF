@@ -1,0 +1,2763 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android)
+
+Name: res/drawable/channellogos_antena3.png
+SHA1-Digest: SJkw0WbkSpda7Czw5RmS0b1amBU=
+
+Name: res/drawable/device_logo_nl.png
+SHA1-Digest: SLfYPmKFRZziumlo9OCLUjOpKRs=
+
+Name: res/drawable-xlarge/listicon_eyetv.xml
+SHA1-Digest: vXc3YuQ9bxB/zssE2SE97ygr1G8=
+
+Name: res/drawable-xlarge/listicon_guide.xml
+SHA1-Digest: lV/a/TuT9sFmBgXtpUK1UNj3a4M=
+
+Name: res/drawable/channellogos_televisibadalona.png
+SHA1-Digest: hkwg19iTaCQEpsd3GqRHtQmrOUg=
+
+Name: res/drawable/channellogos_lasextahd.png
+SHA1-Digest: 2eA8d6qMqd3QDXjPyUPwEEOJWoU=
+
+Name: res/drawable/channellogos_film41.png
+SHA1-Digest: G7eJ1Fi1+aVl9FcuwBeJPlrnESU=
+
+Name: res/layout/titlebar_playview.xml
+SHA1-Digest: A8FBPs/+fP0UBALmCy1QoTLmW14=
+
+Name: res/drawable/channellogos_omroepzeeland.png
+SHA1-Digest: NHSoaRV/QQmmTlsdtmbYRmmPwjw=
+
+Name: res/drawable/channellogos_community.png
+SHA1-Digest: 585BUgeucCHY0OW3HLCB57v7eJM=
+
+Name: res/drawable/details_preview_right.png
+SHA1-Digest: jh1LD0NLnmsh4fEv6H1YrqA26Bo=
+
+Name: res/drawable/channellogos_telecinco.png
+SHA1-Digest: HXMxMh3QkP9jjGbgIgqv6EbbSEE=
+
+Name: res/layout/frag_appinfo.xml
+SHA1-Digest: Br0dBNfmDQbnrbYYYRwQK0gBCK4=
+
+Name: res/drawable/btn_rec10.png
+SHA1-Digest: iDj9i+Tsqu/kWSq3O8/SCYUJPl0=
+
+Name: res/drawable/channellogos_aljazeera.png
+SHA1-Digest: wa4pYKW5rTicT+55iuM+LOK1uY8=
+
+Name: res/drawable/channellogos_spreeradio.png
+SHA1-Digest: f3t7G8/LAkUGDqsuqOBDipld/0A=
+
+Name: res/drawable/channellogos_antennebayern.png
+SHA1-Digest: QOgpra5hAtm50evD7RY4sLy2txg=
+
+Name: res/drawable/channellogos_infotvleipzig.png
+SHA1-Digest: NSpnl2MX5S8zRMFZ2lv0Ij7BYNc=
+
+Name: res/drawable/channellogos_arteeinsextra.png
+SHA1-Digest: REGq2tfDFzp3nFRV3m3HMDrI9WU=
+
+Name: res/drawable/channellogos_at5.png
+SHA1-Digest: XstEuCVgfXp7gygaQesDi05QjQE=
+
+Name: res/drawable/btn_rounded_bg_selected.9.png
+SHA1-Digest: VgxDCi/GSd2YMpbDRvquLqNWh7I=
+
+Name: res/drawable/channellogos_thecw.png
+SHA1-Digest: 1sE4vt4uWCVcSZ0wFuBplS5sYys=
+
+Name: res/drawable/channellogos_tvncnbc.png
+SHA1-Digest: k5pVN89ir2oL0g+JZD1GrB3xIXA=
+
+Name: res/drawable/zoom_x1.xml
+SHA1-Digest: m0Voy0iXuil4yfNGtPrEU6PZciI=
+
+Name: res/drawable/country_nl.png
+SHA1-Digest: J/hpR377NaQPGfe4sJfVgBwaMYU=
+
+Name: res/xml/frequencies.xml
+SHA1-Digest: S43UWsIn43GWVIZZz9ygNQbFBqU=
+
+Name: res/drawable/channellogos_icatfm.png
+SHA1-Digest: RM23QlBTqlMYAml4H47PwUYYNpU=
+
+Name: res/layout/epgpanel_right_part.xml
+SHA1-Digest: DgYm3F08ayNXNSsbqQWhNK0AIms=
+
+Name: res/drawable/channellogos_bluemovie.png
+SHA1-Digest: ChVL0XGhI/eMUZft6hQ3vr72IoE=
+
+Name: res/drawable/channellogos_laune.png
+SHA1-Digest: 9OOa6ZbTUN9wbNirdg3vcxldVCw=
+
+Name: res/drawable/channellogos_la7d.png
+SHA1-Digest: XEMPKJhzw7gUcsN/bzy9ZfjPCY8=
+
+Name: res/layout/listitem_tiled_info.xml
+SHA1-Digest: WUIwa7ex2RA50BaCDH5MZ/kgvYc=
+
+Name: res/drawable/channellogos_idealworld.png
+SHA1-Digest: 33Ylv3uAxeygQhIgBPbGCLMJbbk=
+
+Name: res/drawable/channellogos_france.png
+SHA1-Digest: IgDz1ocQ+aMDBw8wVrtyO2x/US8=
+
+Name: res/drawable/channellogos_drupdate.png
+SHA1-Digest: U5Sbumrzp8XyaFQjF9P+WlUheUk=
+
+Name: res/drawable/av_btn_pause_hilite.png
+SHA1-Digest: z4Ken8JYscotx2XV1x4yu9rbBHo=
+
+Name: res/drawable/channellogos_sbsradio.png
+SHA1-Digest: CJnMKohTbxZE+1wmmAP4yk/oyFY=
+
+Name: res/drawable/channellogos_country.png
+SHA1-Digest: Etx9izVdzKmgm/ASuRH1Tte6bvg=
+
+Name: res/layout/frag_playview_pager.xml
+SHA1-Digest: NLvTnlJrutzijaiYZPeJQ6DxIrA=
+
+Name: res/drawable/channellogos_rai2.png
+SHA1-Digest: StXULIiUXsmNl1BGr0WRirfQgck=
+
+Name: res/drawable/channellogos_rheinmaintv.png
+SHA1-Digest: GLKlyLNodN4g1sP8mJdC1jbkc+A=
+
+Name: res/layout/listitem_channel_popup.xml
+SHA1-Digest: RQhZGYybgqEEbRxUVQP2jgNxF54=
+
+Name: res/drawable/btn_rec13.png
+SHA1-Digest: ZU63nBJb11fd5nxhPPqgAbsyGMc=
+
+Name: res/drawable/channellogos_joi.png
+SHA1-Digest: 2WjX0tqW4c4CXOGhxC26vrLYQAY=
+
+Name: res/drawable/listitem_category.xml
+SHA1-Digest: fjFf3+LHdTOUoTCbAxBspxhZ4lo=
+
+Name: res/drawable/country_nz.png
+SHA1-Digest: wRpCyuA0HAsLcSnOv7QY+3U60u4=
+
+Name: res/drawable/channellogos_la2.png
+SHA1-Digest: rqYm8rm+Hx/LP/+7xaLHWZ3TRb8=
+
+Name: res/drawable/channellogos_la5.png
+SHA1-Digest: vttnX8gHYCas1ci9xirG+5oZsz0=
+
+Name: res/drawable/channellogos_einsextra.png
+SHA1-Digest: Oo9SykPiblCrOMS44PGiK400Nkc=
+
+Name: res/drawable/country_jp.png
+SHA1-Digest: s6/kM3zJdlqS7+fJ6iSRDf1RW4Q=
+
+Name: res/drawable/tspt_battery.png
+SHA1-Digest: GkYpPFfNpqCtUjz7W3tVOZslWvw=
+
+Name: res/drawable/country_au.png
+SHA1-Digest: SYZsmIsfv5sngfepu7c36NDBHiE=
+
+Name: res/drawable/channellogos_mnchentv.png
+SHA1-Digest: mFWbavuTUNIpJG+RfSfb3IGslwE=
+
+Name: res/drawable/channellogos_tvpkultura.png
+SHA1-Digest: fEawkH4XaXWR0QrcQBzbANZ7pso=
+
+Name: res/drawable/appicon.png
+SHA1-Digest: 4+XVmfnc9uZ1FhVRXQTc8rDYE+c=
+
+Name: res/drawable/channellogos_rttr.png
+SHA1-Digest: 56wexT0Xph14VqIr7CuvPvy/xvo=
+
+Name: res/drawable/channellogos_13tv.png
+SHA1-Digest: Uf5taec3a4P+BvohVRKrZRc9E9o=
+
+Name: res/drawable/channellogos_bralpha.png
+SHA1-Digest: DccRIzhBsGfvz561UKkked34I74=
+
+Name: res/drawable/channellogos_france2.png
+SHA1-Digest: CArJstCn3a8o37CINr1TVdcoUnE=
+
+Name: res/drawable/channellogos_e4.png
+SHA1-Digest: Q1N3OYBsQHKH1Wckx6qbvJPG+40=
+
+Name: res/drawable/channellogos_bbc5lsx.png
+SHA1-Digest: M3VlyZx1bOBtRU99STcSWCafp4E=
+
+Name: res/drawable/channellogos_purefm.png
+SHA1-Digest: dS+oGvba1DgQ88NHLGF21gCmlkw=
+
+Name: res/drawable/channellogos_comrdio.png
+SHA1-Digest: joeEKb2x/jNZ2yzn+PYWpHlAPm0=
+
+Name: res/drawable/channellogos_hamburg1.png
+SHA1-Digest: ZAD7exfgQpDhxEsdhfQzYGgZMZg=
+
+Name: res/drawable/channellogos_boing1.png
+SHA1-Digest: 0nnwbf5bbNlBa+HGXJDk6Wox5dc=
+
+Name: res/drawable/channellogos_5usa.png
+SHA1-Digest: ggeYswtmZWPAA4eMb3Delle1NB8=
+
+Name: res/drawable/channellogos_sfzwei.png
+SHA1-Digest: s1VdoJxUw09K0bWa2u/wrE31fys=
+
+Name: res/drawable/zoom_mini_normal.png
+SHA1-Digest: nWOWhAaSv48COCEPztDkAwWEZ68=
+
+Name: res/drawable/btn_rec38.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/layout/listview_with_rounded_corners.xml
+SHA1-Digest: nfeCfGdgu/5i54HY7VYXX8NWMq8=
+
+Name: res/drawable/channellogos_drk.png
+SHA1-Digest: +vJeQg4VHAoYqMQ3Ar76Na/3/p8=
+
+Name: res/drawable/channellogos_esport3.png
+SHA1-Digest: ng094B1M+mA/3tualNZE/gOjWLs=
+
+Name: res/drawable/channellogos_tvpsport.png
+SHA1-Digest: nNsC/uKqn4Dz72iygj6rPV+wMqQ=
+
+Name: res/drawable/channellogos_comingsoon.png
+SHA1-Digest: +sT3i4x0y/2smWsLrTO3CIrKNdI=
+
+Name: res/drawable-xlarge/listicon_recordings_selected.png
+SHA1-Digest: 7jPh5m9IURpRx8tJH46kd+E8B2M=
+
+Name: res/drawable/channellogos_divinity.png
+SHA1-Digest: dWFOEhxTuH3dxURN706WDrSVAT4=
+
+Name: res/drawable/button_blue_normal.9.png
+SHA1-Digest: NBYCRK7tLKGv3GrxnRwDd/1QDIc=
+
+Name: res/layout/listitem_recording.xml
+SHA1-Digest: o0wsGa257XmxZdMK88k9rIuyxFI=
+
+Name: res/drawable/channellogos_5.png
+SHA1-Digest: gGsTHY0rnoH9suYk+Ss2ri7hTws=
+
+Name: res/drawable/bg_gray_with_rounded_corners.xml
+SHA1-Digest: NZZjHASzuWf0qg23bR9MFbQ2gWA=
+
+Name: res/drawable/channellogos_s4cclirlun.png
+SHA1-Digest: MVhH1oEkMkmMaOeMIo4yWWpVddg=
+
+Name: res/drawable/country_ca.png
+SHA1-Digest: fIKjDIljR6EOyzc+NI/w9GCWz7w=
+
+Name: res/drawable/country_334.png
+SHA1-Digest: 6IonOGxUNf9r0/2Le4awd9D6sps=
+
+Name: res/drawable/button_back_pressed.9.png
+SHA1-Digest: Tr4SntH4pFZQrs6JB/UmC40r9xY=
+
+Name: res/drawable/channellogos_lcp.png
+SHA1-Digest: Pwul+FMztbONDvPWf7l4LioiZVc=
+
+Name: res/anim/shrink_to_middle_horizontal.xml
+SHA1-Digest: BDBOJ58tnvLXD2gvZhm54vH06jQ=
+
+Name: res/drawable/channellogos_rtvflevoland.png
+SHA1-Digest: Vv3cAL5hEGJipixouTGrol9U3jM=
+
+Name: res/layout/act_simple_frag_container.xml
+SHA1-Digest: ZQ541rM/b6OdONj2NO6ZLcuCJ7k=
+
+Name: res/drawable/channellogos_omroepbrabant.png
+SHA1-Digest: 0dVDe1wCKIWuByz6fYi92D/B2So=
+
+Name: res/layout/ipad_toggle.xml
+SHA1-Digest: 3OCuBsOzTbUsc/BUNdmQ0EVkc1Q=
+
+Name: res/layout/frag_printers.xml
+SHA1-Digest: KxrPDofzjHqNUUejxm51Bhxme5w=
+
+Name: res/drawable/channellogos_radio6.png
+SHA1-Digest: V/M+/OtbeEnhPTT3aPRq2Lcgr4I=
+
+Name: res/drawable/channellogos_itele.png
+SHA1-Digest: NOUBz1fK18CgOVS3tdiUYq0SgtY=
+
+Name: res/drawable/channellogos_channel21.png
+SHA1-Digest: Iv2OBKusoF+Pc2UgZFAQ3AtQU+I=
+
+Name: res/drawable/channellogos_abccountry.png
+SHA1-Digest: MJz0MEKB2YROsY626wRDJztGblA=
+
+Name: res/drawable/btn_rec22.png
+SHA1-Digest: akr/8KkOeiinrCOMKA+kvfgOYUU=
+
+Name: res/anim/hyperspace_jump.xml
+SHA1-Digest: WVkxmn77qYYA1zRa2F2I+93IpXw=
+
+Name: res/drawable/table_row_background_51.9.png
+SHA1-Digest: JQmoE6WDpHw0tJIqRCJbqbPSSv8=
+
+Name: res/drawable/channellogos_ntv.png
+SHA1-Digest: s9/b+Czvk0jxrbdxc1Jvw2qzrxY=
+
+Name: res/drawable/country_be.png
+SHA1-Digest: s/ZLFQJQ/4yqupu3qBN+rRYtdC8=
+
+Name: res/drawable/channellogos_premierradio.png
+SHA1-Digest: kpBnVSsU6XLo5sXZkg0lC0ivBFQ=
+
+Name: res/drawable/btn_rec43.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/channellogos_funx.png
+SHA1-Digest: S6dWS/owpaT2I1FA5mgZp/Cx+AI=
+
+Name: res/drawable/country_it.png
+SHA1-Digest: 3zwf4wdR8T07h5OWNIZZM85RhBU=
+
+Name: res/drawable/tspt_signal_4.png
+SHA1-Digest: fw87XyPZ3vrMQN2G14cRWwYYDDw=
+
+Name: res/drawable/channellogos_raiyoyo.png
+SHA1-Digest: /dLIhokPsMRsCi68H39lrfo5yUA=
+
+Name: res/drawable/channellogos_rtvutrecht.png
+SHA1-Digest: Vxi0+0KVC7LEWCFLMD0t0ZnoOLk=
+
+Name: res/drawable/channellogos_zdfinfokanal.png
+SHA1-Digest: VZcZ+m2IHPpp+SebyAlMbBo4o+4=
+
+Name: res/drawable/channellogos_channel5.png
+SHA1-Digest: 0y8qMA82XH9ck2nbGQxmU1pTaeI=
+
+Name: res/layout/dialog_add_network.xml
+SHA1-Digest: Hg6nkbJU9RDsn0MZt2TaovArbDg=
+
+Name: res/drawable/channellogos_abcdigmusic.png
+SHA1-Digest: TC+U+D065rPgcwXuOs+E79qIXdw=
+
+Name: res/drawable/channellogos_cope.png
+SHA1-Digest: YpY5+z4E+Zqx1qviVkvTLVaCF2o=
+
+Name: res/drawable/channellogos_k2.png
+SHA1-Digest: eFpArKcO0BaUTe/Zw/PZ0ankJ/k=
+
+Name: res/drawable/autoscan_logo.png
+SHA1-Digest: LJ5wp1iynUlBpfz7bBM4r5BlBhQ=
+
+Name: res/drawable/channellogos_premiumcinemahd.png
+SHA1-Digest: w2Xa1+PXXPhggpYEU9AMoSsVi/Y=
+
+Name: res/drawable/listitem_monotone_background_normal.xml
+SHA1-Digest: Lfpo9n99pKZW4iWNTpNviyt5Ivo=
+
+Name: res/drawable/ipad_toggle_off.png
+SHA1-Digest: kaI58T9IKPYfUC5G9Vt5bK1yUbA=
+
+Name: res/color/listitem_tiled_text_color_left.xml
+SHA1-Digest: bfO66NQOW0Q7kN01TRl0gglpmfk=
+
+Name: res/drawable/channellogos_bbcradio4extra.png
+SHA1-Digest: QGrh8hqTXcffOE24eqk7D7K1nbU=
+
+Name: res/drawable/listicon_recordings.png
+SHA1-Digest: 7JbCEZpB/aPj2tqwxwUfesQ1phM=
+
+Name: res/drawable/channellogos_m6hd.png
+SHA1-Digest: HYGgbOASjoEb9n2uG+KJRjnHiWI=
+
+Name: res/drawable-xlarge/chevron_next.png
+SHA1-Digest: 4uc+KH1AuOATD0CswZFW9BHaF/s=
+
+Name: res/layout/frag_stdlist.xml
+SHA1-Digest: kvkXwJrzAV7u3oNrHTRZ9JWL8/I=
+
+Name: res/drawable/arrow_moreinfo_normal_2x.png
+SHA1-Digest: 7uAB+rQGn+OL3htdw6pJqNCbvYk=
+
+Name: res/drawable/channellogos_rtvgelderland.png
+SHA1-Digest: Sl8eQguEVtY0f64J8UV+9PI47fc=
+
+Name: res/drawable/btn_rec20.png
+SHA1-Digest: gY6JwLdlWxTrEOL1rxRkv1RExNo=
+
+Name: res/drawable/bg_white_with_corners_and_border.xml
+SHA1-Digest: qkOPdQfb69twZ3JMEtBS145vPNQ=
+
+Name: res/drawable/channellogos_rbb.png
+SHA1-Digest: 8QBY8o3e7Ag0CeZ4MYI8E/HX3HM=
+
+Name: res/drawable/icon_volume1_normal.png
+SHA1-Digest: KTk+jcu25DLOizA4qN8i6bx56Z8=
+
+Name: res/layout/button_inc_dec.xml
+SHA1-Digest: 0gTDvS8yhc1qjHdssDMVtZfwOtA=
+
+Name: res/drawable/channellogos_ab1.png
+SHA1-Digest: 3iDS+bAGQw4JRXXIWCzTGVwQcS0=
+
+Name: res/anim/grow_spin.xml
+SHA1-Digest: d+owtl5tpnCVcEpsz1KI4cU3OtM=
+
+Name: res/drawable/btn_rec19.png
+SHA1-Digest: gY6JwLdlWxTrEOL1rxRkv1RExNo=
+
+Name: res/drawable/country_th.png
+SHA1-Digest: z4ClcKqD81yTQv0zex9/8TIbbKo=
+
+Name: res/drawable/channellogos_raiscuola.png
+SHA1-Digest: KQLfaYLbxbhm9hI6lyZ7BFO4yGQ=
+
+Name: res/drawable/channellogos_playhousedisney.png
+SHA1-Digest: bxz8OGJPFPUo96Ek1CGsuq0eP2Y=
+
+Name: res/drawable/country_ru.png
+SHA1-Digest: mromUtOn7UZMq27G2/LN0CUZsho=
+
+Name: res/drawable/channellogos_sportitalia24.png
+SHA1-Digest: VmO3tlbFKb5GCfZRAIInLyPHkvg=
+
+Name: res/layout/titlebar_guide.xml
+SHA1-Digest: 4wy9qE3NUvMIsNzNMpaC6yEIAwg=
+
+Name: res/drawable/channellogos_erfradio.png
+SHA1-Digest: Dpyg7qAjhZTm/MNTkFxGtADy2O8=
+
+Name: res/drawable/btn_rew.xml
+SHA1-Digest: 7X1VDePrJjbthWyR7Ckc1mGkt1U=
+
+Name: res/anim/sliderightshow.xml
+SHA1-Digest: 8Zstx5jUn3Z1HfPAI4MBEEbqOPI=
+
+Name: res/drawable/channellogos_altoadigetv.png
+SHA1-Digest: 7X8szIkhbwgZKJmFTpqx7HyTFkE=
+
+Name: res/drawable/av_btn_pause.png
+SHA1-Digest: lVv8zR6qemmT6mLhxCgloB4JgLg=
+
+Name: res/layout/listitem_category_tablet.xml
+SHA1-Digest: fgYoyd+JWY/9bwdbrIKBeCYx/8A=
+
+Name: res/layout/listitem_text_with_icons.xml
+SHA1-Digest: UqnkaHd+DLSxhyl1qiYw3VxPALA=
+
+Name: res/drawable/channellogos_31digital.png
+SHA1-Digest: 0dok0583/nX+Dn6XtozZtOrKas0=
+
+Name: res/drawable/channellogos_u105.png
+SHA1-Digest: M+/xL7ioo3epaiU2o3dOq0Tgy78=
+
+Name: res/drawable/btn_rec1.png
+SHA1-Digest: ze1tDWSAs8QyBhNt6VdCwjKAhfc=
+
+Name: res/drawable/channellogos_radiointereconoma.png
+SHA1-Digest: BkJRNMAkf96YqBd4thkljzObTQI=
+
+Name: res/drawable/channellogos_bbcradio.png
+SHA1-Digest: e6hqaYm1qowaK3cmG9w9uRMjtis=
+
+Name: res/drawable/country_tr.png
+SHA1-Digest: aCQsFVoBOA9SQCUW9sldQ0zUKNM=
+
+Name: res/drawable/channellogos_plugrtl.png
+SHA1-Digest: fs8rg1ihdE1T6Wa6X7HnHogfSME=
+
+Name: res/drawable/channellogos_studiobrussel.png
+SHA1-Digest: DjwjM5CHB3yKB5MEGrOKZkkFlHw=
+
+Name: res/drawable/channellogos_mdr.png
+SHA1-Digest: nj7aBpUUI3PsbH4O5mC0vtXcZNg=
+
+Name: res/drawable/channellogos_25tv.png
+SHA1-Digest: 3M4WZtLlzioDUC72RvGyuMehD/4=
+
+Name: res/drawable/channellogos_einsfestival.png
+SHA1-Digest: qQn35PAMDA6F4OBFYv6I8I07Kxo=
+
+Name: res/drawable/channellogos_hse24.png
+SHA1-Digest: jrvRDtA5gM8YrD6/pd9uC3uJjhQ=
+
+Name: res/drawable/channellogos_canaleitalia3.png
+SHA1-Digest: rzIvQV6HKYJ8p91+rM7ZN4f+vqg=
+
+Name: res/drawable/channellogos_go.png
+SHA1-Digest: Mlcx2SbWCXQucF7GzR6oVLptfH8=
+
+Name: res/drawable/channellogos_w9.png
+SHA1-Digest: OQKkvSsCHx3wgFeOJu0z57Hraeg=
+
+Name: res/drawable/channellogos_lapremire.png
+SHA1-Digest: 0NFaTVarbCm1uyIh0kcO8DLlfPg=
+
+Name: res/drawable/topbar_button_normal.xml
+SHA1-Digest: QFkfhC5DgBjMnwiQg9mdEkBCutw=
+
+Name: res/drawable/arrow_moreinfo_pressed_2x.png
+SHA1-Digest: fU6r5KjVxk0D8jRlmgaVPafs18A=
+
+Name: res/drawable/channellogos_nederland1.png
+SHA1-Digest: oyHaySuwVoYFJ1hV1q+mB5KjQos=
+
+Name: res/drawable/country_pt.png
+SHA1-Digest: EBn/o/vOC5frgb6LKKix77pW32w=
+
+Name: res/drawable/volume_level_list.xml
+SHA1-Digest: p/YMKyTZRsUOBR7E6xkwr+bZb6k=
+
+Name: res/drawable/channellogos_rairadio3.png
+SHA1-Digest: jlomEhvw5O87LTpN2NwMSCBJC7c=
+
+Name: res/drawable/channellogos_coolturafm.png
+SHA1-Digest: nZjjedF4V8ZI+IzCxKRknzaK54o=
+
+Name: res/drawable/btn_rec26.png
+SHA1-Digest: LI4F+rGwX/JIWy79WjU/d7Yvs3E=
+
+Name: res/drawable/channellogos_ketnet.png
+SHA1-Digest: fsRBVL0DOZgFEv8fxvxMivmdiLo=
+
+Name: res/drawable/channellogos_orfiii.png
+SHA1-Digest: BY6GG+c3866p9xUX/vVqAHUavws=
+
+Name: res/drawable/channellogos_polsatsportnews.png
+SHA1-Digest: ns7eV4zMa63Z+C06S7CWVqeQHtU=
+
+Name: res/drawable/channellogos_skynews.png
+SHA1-Digest: ck3kCUzIelT30/kINIb6ameAeGY=
+
+Name: res/drawable/channellogos_starfm.png
+SHA1-Digest: u8mMy0Du6L0X0hruPUo5s4uNe2k=
+
+Name: res/drawable/channellogos_radio1.png
+SHA1-Digest: zyVXO+pGUUbCDj/YqVU+SCk3olw=
+
+Name: res/drawable/btn_rec12.png
+SHA1-Digest: Ibmhn1YEUOV/WXzjfsmyS+QM2vQ=
+
+Name: res/drawable/zoom_black_bars_pressed.png
+SHA1-Digest: XIpsCvOjKcBUE4nZi6JU6Klayf0=
+
+Name: res/layout/listitem_category.xml
+SHA1-Digest: 6uH6oIs0kb8oTma1UGhZj75thK4=
+
+Name: res/drawable/channellogos_drhd.png
+SHA1-Digest: Ju4YIEIiodVgyfVaz7jGmEak1r4=
+
+Name: res/drawable/channellogos_food.png
+SHA1-Digest: 8KCjO58teNOZUsYpwCITqY27sIY=
+
+Name: res/drawable/channellogos_catradio.png
+SHA1-Digest: WJnefi864mcU9Q1vrt300lx+nyM=
+
+Name: res/drawable/popup_bubble_triangle_top.png
+SHA1-Digest: g6UMMlFPtPGLnF8Jh5b080HwrSQ=
+
+Name: res/drawable/listicon_settings.png
+SHA1-Digest: v5e9X2Ij7eRmFX5ophtKRgAP57E=
+
+Name: res/drawable/ipad_toggle_on_full.png
+SHA1-Digest: O6kBXf35pgy1rBYnKKUt77noFHc=
+
+Name: res/drawable/channellogos_raigulp.png
+SHA1-Digest: CJ2BJN3Uxmdj2o80byx9vUybMsU=
+
+Name: res/drawable/channellogos_tvphistoria.png
+SHA1-Digest: MJjKlUCfP+TnngAlCHULbxXCegM=
+
+Name: res/drawable/browser_back_button.png
+SHA1-Digest: ECtajfPLanRDunLjEx8HEoVqQJM=
+
+Name: res/drawable/channellogos_prosieben.png
+SHA1-Digest: qxvOuLesiZMTiC850BD+Y+3UP4w=
+
+Name: res/drawable/btn_rec25.png
+SHA1-Digest: vOVkw4hqbvl/yPrcJyH7LlTBOsw=
+
+Name: res/drawable/country_ie.png
+SHA1-Digest: mJvUmPJlfUKQP9RS+MI96oQ1SDM=
+
+Name: res/drawable/channellogos_orf2s.png
+SHA1-Digest: BMXiBLKKElCa2j0LZgw3atHvePc=
+
+Name: res/drawable/channellogos_rai3.png
+SHA1-Digest: qvs9qKajEbdFiP7Nb0+i5RYA1Dc=
+
+Name: res/drawable/channellogos_direct8.png
+SHA1-Digest: VJG5E5DBLhFWunaYHss7w5QayMw=
+
+Name: res/drawable/channellogos_abc1.png
+SHA1-Digest: mCrnxT2S6R/p8LPeplVVtRbr/Rw=
+
+Name: res/drawable/listitem_satellite.xml
+SHA1-Digest: yM2G4aXnBzt3mROH934a4U4ImC4=
+
+Name: res/drawable/popup_bubble.xml
+SHA1-Digest: 9cSANFT8xYzosiVAY9wPrH3a/5M=
+
+Name: res/drawable/channellogos_ondameloda.png
+SHA1-Digest: XWFoYJN+/MIsJd6+4NpgNFPKuC4=
+
+Name: res/drawable/channellogos_lfdigital.png
+SHA1-Digest: IBFFIgSK9NNZAo9PbjHzWA0kKow=
+
+Name: res/drawable/channellogos_daserste.png
+SHA1-Digest: /ImIw+GJAp39ZVELLCQR30CHoUo=
+
+Name: res/layout/frag_text_edit.xml
+SHA1-Digest: RFfmhX+V/jCcn/9n0HUf4xeMrQw=
+
+Name: res/drawable/channellogos_7mate.png
+SHA1-Digest: MNNxhu7j8sfwBZ/aMkCGWek+vCg=
+
+Name: res/drawable/btn_rec40.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable-hdpi/tspt_signal_2.png
+SHA1-Digest: NeVrDt40aaxB2yFdDvUlyrkRchc=
+
+Name: res/drawable/btn_rec15.png
+SHA1-Digest: vOVkw4hqbvl/yPrcJyH7LlTBOsw=
+
+Name: res/drawable/channellogos_nrjparis.png
+SHA1-Digest: NxcrvOboH7SeVOLQ1DWkMi1sq0Q=
+
+Name: res/drawable/channellogos_comedycentral.png
+SHA1-Digest: Dwlker59W+GFaBhdl7zAQ7o5ygo=
+
+Name: res/drawable/channellogos_sbs4.png
+SHA1-Digest: RlBJiGiTqd+EiSVdAWoMd1Tx0Mc=
+
+Name: res/drawable/black_background.xml
+SHA1-Digest: z8mzvHcyODtXB31A41bquV9EUaU=
+
+Name: res/drawable/channellogos_golt.png
+SHA1-Digest: iDxN8uVFhR1YEOs+1tgmbnc5YKY=
+
+Name: res/drawable/channellogos_raimovie.png
+SHA1-Digest: zXvIXsWl4KtWWn9g0lEIfTU59/E=
+
+Name: res/drawable/channellogos_bbconehd.png
+SHA1-Digest: ZPvMLWhSN4/tTOuFPa7EiSCQncg=
+
+Name: res/drawable/channellogos_concertzender.png
+SHA1-Digest: 9+OpWsn5RYKSkg3otw4XqqPIND4=
+
+Name: res/drawable/channellogos_daystar.png
+SHA1-Digest: qacoSXp/U3JQOVmcyxLhh2fIwNw=
+
+Name: res/drawable/channellogos_food_w.png
+SHA1-Digest: bIiOdrdECckaSBNDLEuEDSqcP9I=
+
+Name: res/drawable/channellogos_canal9.png
+SHA1-Digest: 6T0Ee5PeOS9y/YSbTNj4u31Ruuw=
+
+Name: res/drawable/country_lu.png
+SHA1-Digest: Igy9Qi6206ZUnE86S2bx/wBTufs=
+
+Name: res/anim/slideup_fast.xml
+SHA1-Digest: OSBzZgmZGhmD1L6IV8VRZKsK+p0=
+
+Name: res/layout/frag_guide.xml
+SHA1-Digest: WnXYtKVkCDQTW6EZhVUJiyNgeUU=
+
+Name: res/drawable/channellogos_nrj12.png
+SHA1-Digest: XCUa8GiofzZEP3qrxAH3WiHSV94=
+
+Name: res/drawable/channellogos_rairadio1.png
+SHA1-Digest: n6mDiAANTUGbDdch00jtuyNc0Uk=
+
+Name: res/drawable/channellogos_en.png
+SHA1-Digest: ZlhxeVbtqvROrQQ6DmIciLjSoqs=
+
+Name: res/drawable/channellogos_vaughanradio.png
+SHA1-Digest: Cfn12ZAEKftpSygUhvyFj2A+oO8=
+
+Name: res/anim/grow_from_middle.xml
+SHA1-Digest: E1DU2HwGVIVub6fKOzIWd4lyIwA=
+
+Name: res/drawable/channellogos_onehd.png
+SHA1-Digest: 42fgPIPogHb+bg74ubttST0i/4o=
+
+Name: res/drawable/channellogos_tv3.png
+SHA1-Digest: 5cURGKFipeqr0dqeM7fsj0YTO+s=
+
+Name: res/drawable/channellogos_tdp.png
+SHA1-Digest: j93ZJNfq/wkKP670JNe7+ZN5HbE=
+
+Name: res/layout/listitem_channel.xml
+SHA1-Digest: NDcMUyY13hUYk80VI2Y7xICQntk=
+
+Name: res/drawable/channellogos_rairadiofd4.png
+SHA1-Digest: gc9PS2iiiRq0qO7c7BQrcw+r0mo=
+
+Name: res/drawable/channellogos_eleven.png
+SHA1-Digest: yNCVmWTaTVD2svy5GfLROJ0NTH0=
+
+Name: res/drawable/av_btn_rew.png
+SHA1-Digest: nSb6ZmTM1BmryebmRfB6/74FoEA=
+
+Name: res/drawable/channellogos_rete4.png
+SHA1-Digest: slA3yp1dJl1gB7BoHenl1wBBumY=
+
+Name: res/drawable/share_button_icon.png
+SHA1-Digest: QPRXGXmpaSFExVoqmsNnxSQxRY0=
+
+Name: res/layout/frag_home_mode_info.xml
+SHA1-Digest: 6/XGPUo6xiGPoihMxLRtogOuP7Q=
+
+Name: res/drawable/channellogos_frisbee.png
+SHA1-Digest: 5IlkZQ1hUSD6JI7RRIx7u4a/AVQ=
+
+Name: res/drawable/channellogos_canalj.png
+SHA1-Digest: 4ozfrik4OAJhKImvPcdDw6t9As0=
+
+Name: res/drawable/listitem_channel.xml
+SHA1-Digest: QyeKlJuo1wFby9ylpMvZJTlhTPM=
+
+Name: res/drawable/channellogos_ilch33.png
+SHA1-Digest: TPO7m2c2OvZrTK2aizIuLSJJXlY=
+
+Name: res/drawable/channellogos_40latino.png
+SHA1-Digest: /wNvEVn4Wb3PiM5U5cJdEduoL4Y=
+
+Name: res/drawable/icon_volume0.xml
+SHA1-Digest: CST5fSyKpqPsZ2Y0xaFc2T7k1kw=
+
+Name: res/drawable-hdpi/tspt_signal_0.png
+SHA1-Digest: YhZY5J5Jw+UBc3NBhykgqsjRuEM=
+
+Name: res/drawable/button_red_normal.9.png
+SHA1-Digest: ff+kTfDXW0s/7VrwLC/ocKRo4rc=
+
+Name: res/drawable/channellogos_bbcone.png
+SHA1-Digest: n+HA5Jl09jFnvhRGBgfrlZ6zNI0=
+
+Name: res/drawable/epgpanel_progress_bar.xml
+SHA1-Digest: 05Pn0GTlYHR+5QRK6cNO+qfWGas=
+
+Name: res/drawable/channellogos_radiomaria.png
+SHA1-Digest: ug5sz/mZ3vTG49yBsSBCkPFCiH8=
+
+Name: res/drawable/channellogos_radio2.png
+SHA1-Digest: pMqsdBxR3KaaoyNURXTG5aB6JW0=
+
+Name: res/drawable/country_mx.png
+SHA1-Digest: fL2hygjZ2cMNKKRV1bvfLv9928k=
+
+Name: res/drawable/channellogos_frankenfernsehen.png
+SHA1-Digest: jxk7+mgI8fVrdTERLfG/f/eU1DQ=
+
+Name: res/drawable/channellogos_abcnews24.png
+SHA1-Digest: I3vcUjPVjf/ji2IOolRZJyCeAQ0=
+
+Name: res/drawable/channellogos_tvn.png
+SHA1-Digest: 5gLJVvm6mhxQd3tRTZ60/7ML7hY=
+
+Name: res/drawable/btn_rec3.png
+SHA1-Digest: ze1tDWSAs8QyBhNt6VdCwjKAhfc=
+
+Name: res/drawable/channellogos_energyberlin.png
+SHA1-Digest: l/ZwvOS94dI887aqShIWqg//cjE=
+
+Name: res/drawable/arrow_moreinfo_2x.xml
+SHA1-Digest: D2YL5bneH7ngCg7UYtMWC5OfmHc=
+
+Name: res/layout/contents_popup_settings.xml
+SHA1-Digest: L73M44n6QoJX9CI9puoyKpI/QJs=
+
+Name: res/drawable/channellogos_magic.png
+SHA1-Digest: gFOrQw1qTK9hT19bwjuv/TDOEz8=
+
+Name: res/drawable/btn_rec5.png
+SHA1-Digest: XBAqhNcnpT25r+EjvaCW+C3xj/4=
+
+Name: res/drawable/channellogos_canaleitalia.png
+SHA1-Digest: i7KNCwWMm+AatR+iI43d9GNGN+k=
+
+Name: res/drawable/listitem_background_selected.xml
+SHA1-Digest: 4FgP5mzzcr212fFtFuqAZYX5pDE=
+
+Name: res/drawable/country_ph.png
+SHA1-Digest: dKFEZ3PDwBAi67Ysl+CCKio/osM=
+
+Name: res/drawable/tspt_signal_5.png
+SHA1-Digest: kiRIBD8jn/vdjjFKRx00bW7pBMQ=
+
+Name: res/drawable/channellogos_radiomariaa.png
+SHA1-Digest: kBnevdx+5AGQpvU/ylSIs+IdR/c=
+
+Name: res/layout/listitem_empty.xml
+SHA1-Digest: W398K45ef8S8WQLOcL/nhNv3EII=
+
+Name: res/drawable/channellogos_tv4.png
+SHA1-Digest: iT3t6FMg+UF6gZGDDnY7e/JfwkY=
+
+Name: res/drawable/channellogos_disneychannel.png
+SHA1-Digest: gn8MwBAgxm1Wpvjb/v3+wD+hYKg=
+
+Name: res/drawable/country_id.png
+SHA1-Digest: tebsDZcTY5dESrn8qIoI9qb1u8U=
+
+Name: res/drawable/channellogos_channelm.png
+SHA1-Digest: mq8wkM6ZWKxJNwVY2qwT7pDtUbo=
+
+Name: res/drawable/channellogos_sbstwo.png
+SHA1-Digest: +vSfa4ZhAekJ1TAS32VYrtv6ZKo=
+
+Name: res/layout/frag_autoscan.xml
+SHA1-Digest: r5k9n659nKmDopvKvB7hNabdeJk=
+
+Name: res/drawable/channellogos_polsathd.png
+SHA1-Digest: 4yPQnRrBhAFBo8cs53KHST1fFgI=
+
+Name: res/drawable/btn_rec9.png
+SHA1-Digest: VFiNE1Mx/0fFhIk6s45vcjUYcPI=
+
+Name: res/drawable/channellogos_france24.png
+SHA1-Digest: JhInSw9IRHYY5JkulgUqHoLvgvA=
+
+Name: res/drawable/channellogos_clantve.png
+SHA1-Digest: gfY5ipRPXQQgD6lPox5u74SP2tc=
+
+Name: res/layout/frag_playview_outer.xml
+SHA1-Digest: gcrxyR8IYTEIxb0q/7DGZ5h1Qrs=
+
+Name: res/drawable/channellogos_passion.png
+SHA1-Digest: FXA5XUvd4Gob//DwmqrypN7vQFI=
+
+Name: res/drawable/channellogos_nt1.png
+SHA1-Digest: ET+mDZWECf+6+Wy0d8XT20Ms0sw=
+
+Name: res/drawable/button_red_pressed.9.png
+SHA1-Digest: ZF3whLPFPPQL0iFj1/7h9awH+mM=
+
+Name: res/drawable/channellogos_bigdeal.png
+SHA1-Digest: eb8b/1l+xXJFmf862/x1CJOYNBM=
+
+Name: res/drawable/dialog_btn_bg_pressed.xml
+SHA1-Digest: NF1yCWt8iNcOozlIoNm0LMqvtyU=
+
+Name: res/drawable/channellogos_bbcworldservice.png
+SHA1-Digest: xTxGZbjR+X1uKxZA5w7OnbzSPJY=
+
+Name: res/drawable/channellogos_bbchd.png
+SHA1-Digest: I6Gw7fNmqW7ZBEnq9383wsg75ts=
+
+Name: res/drawable/tspt_info_selected.png
+SHA1-Digest: 8I+E9OyRraC+e6KlRNxDtXYJPQA=
+
+Name: res/drawable/country_il.png
+SHA1-Digest: 3P0ifDwcR1FfpckvOC9gttLjHsY=
+
+Name: res/drawable/channellogos_wdr.png
+SHA1-Digest: 2y11EOr7421F9Gd5BlpWrOJMvMY=
+
+Name: res/drawable/channellogos_monatv.png
+SHA1-Digest: NyhHq2qBbEFNx1KIDDBZldshOso=
+
+Name: res/drawable/channellogos_bfmtv.png
+SHA1-Digest: PhdufRbjswD8/YOVOfL8/xaDg1g=
+
+Name: res/drawable/country_mo.png
+SHA1-Digest: 5euoUdEUstT0TgZooHPHOQVjwm8=
+
+Name: res/drawable/channellogos_superrtl.png
+SHA1-Digest: C54CSSbZJ7EB032ynwNrO/rZZ1E=
+
+Name: res/drawable/channellogos_tvpolonia.png
+SHA1-Digest: LWsq/0AuHkdhmZ3/SJ0IAL4FiEA=
+
+Name: res/drawable/channellogos_3sat.png
+SHA1-Digest: zmIuO3A2r14lQc4zpBPibW5Rpq4=
+
+Name: res/drawable/details_preview43_right.png
+SHA1-Digest: xfixO6ApuMpSSG2ynzWtNMtMcW8=
+
+Name: res/drawable/channellogos_france5.png
+SHA1-Digest: x8U+IMJrdeMj4xGD/WpiBe6kU9A=
+
+Name: res/drawable/channellogos_sdwestbw.png
+SHA1-Digest: xczYQdkUUtIV0iOZ4FipcNvLlrs=
+
+Name: res/drawable-hdpi/tspt_battery_full.png
+SHA1-Digest: +0KHysJDG6fVhQ8NYBCe/wGhnEE=
+
+Name: res/drawable/channellogos_kabel1.png
+SHA1-Digest: wFffl4UF6/8dHKcqAYKuEjT/zIc=
+
+Name: res/drawable/country_vn.png
+SHA1-Digest: OkjoRiOXVEfniDADcI69Y+FSk1U=
+
+Name: res/drawable/table_row_selected_61.9.png
+SHA1-Digest: pKAD2XshqH2acNpJSpEZydvDn30=
+
+Name: lib/armeabi-v7a/libportable.so
+SHA1-Digest: HG8nXsNjaw2uicDc5c3DsSY6Rzg=
+
+Name: res/drawable/channellogos_classnews.png
+SHA1-Digest: TEwp/csPv/C+bqodVzrhwHHa8qI=
+
+Name: res/drawable/channellogos_heat.png
+SHA1-Digest: /tY8+AOkRfadlzpba8bM11/CE7c=
+
+Name: res/drawable/country_cn.png
+SHA1-Digest: p/vOIR36UBL2tB/QhON+r9kniAw=
+
+Name: res/drawable/channellogos_foodnetwork.png
+SHA1-Digest: XEJJ72qAUDEeRjVw7emLmQ5v2VM=
+
+Name: res/layout/titlebar_main.xml
+SHA1-Digest: bKzvL1J6QD1S1H8/FdNt24T+zlg=
+
+Name: res/drawable/channellogos_rsila1.png
+SHA1-Digest: cSHGsni9vXeFnmu9t7QItvNgZFU=
+
+Name: res/drawable/channellogos_europafm.png
+SHA1-Digest: I2ZV8RBg0g/jBnQun7MBhsoSW0U=
+
+Name: res/drawable/channellogos_drramasjang.png
+SHA1-Digest: bM7pfFn57rL7Q8UC/whRJ3MOS1c=
+
+Name: res/drawable/country_pl.png
+SHA1-Digest: Sy5kalpNAwSop2ZsNOu++JCxsP0=
+
+Name: res/drawable-xlarge/listicon_debug.xml
+SHA1-Digest: YOxuir1hz0/h8m7E7RMt6DVoM3o=
+
+Name: res/drawable/tspt_battery_loading.png
+SHA1-Digest: N1A97D0iOX285iOHSOAd5EB/0wY=
+
+Name: res/drawable/channellogos_dr2.png
+SHA1-Digest: /Q4Kez39yNH6oN6GDrgRNJPBpuM=
+
+Name: res/drawable/btn_rec42.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/btn_rec2.png
+SHA1-Digest: ze1tDWSAs8QyBhNt6VdCwjKAhfc=
+
+Name: res/drawable/channellogos_radio2_be.png
+SHA1-Digest: c3V65hSbWmzOzssy0FmYu1F8AR8=
+
+Name: res/drawable/topbar_blue_button.xml
+SHA1-Digest: 7Bn1as0+HxIlh8AtQPCyMuSWV40=
+
+Name: res/drawable/channellogos_super3.png
+SHA1-Digest: 6FQpZbrklgyaHhHBs925k54ZhYw=
+
+Name: res/anim/slideleftshow.xml
+SHA1-Digest: Vwour/rmTmjKxxinYjKyYOf0ga4=
+
+Name: res/drawable/button_blue.xml
+SHA1-Digest: e+6OAESaR1pjehQ+v00GK4lZ0Z0=
+
+Name: res/drawable/channellogos_rtl5.png
+SHA1-Digest: ixT7EJlD1XjunFPf6RmYI7E3/GY=
+
+Name: res/drawable/bg_blue_with_rounded_corners.xml
+SHA1-Digest: UyGXRT5uxFx+v/xK72y7b/1mR+U=
+
+Name: res/drawable/channellogos_lasexta2.png
+SHA1-Digest: oWBbU1z3nXy3K6lJnYU8H7Znd4U=
+
+Name: res/drawable/channellogos_sport1.png
+SHA1-Digest: AwcwMq2x9HKtX5Z9ZxRC7JSaMVc=
+
+Name: res/drawable/channellogos_rneradio3.png
+SHA1-Digest: +7zySj8P86plm6hCbh72Oul5cIg=
+
+Name: res/anim/shrink_to_middle.xml
+SHA1-Digest: 7F0TVDfdiFBbOcIgbMg/dvWWkr0=
+
+Name: res/drawable/topbar_channel_button.xml
+SHA1-Digest: lvcnePX1sIQb+GO6ROR3VQNjzpY=
+
+Name: res/drawable/button_remove.png
+SHA1-Digest: GvzEqP7VmnAVVWRa3gtuEEac9aQ=
+
+Name: res/layout/listitem_country.xml
+SHA1-Digest: EfJ9JLOiR2BnNUVE3hfnQgSw+o4=
+
+Name: res/drawable/channellogos_radio4.png
+SHA1-Digest: ITfb44w7iPKDHcv8QnFhRCk8I2U=
+
+Name: res/drawable/btn_rec29.png
+SHA1-Digest: f/hxaq8uYZTj7WmU4nSieU74fiU=
+
+Name: res/drawable/listitem_corner2.xml
+SHA1-Digest: 9lBxQ+vwIo5tYuOIg/f9I4vG/XU=
+
+Name: res/drawable/channellogos_bbcradio1.png
+SHA1-Digest: sxdk3zUBL+cWSnG9P802NtFWaBg=
+
+Name: res/drawable/channellogos_itv21.png
+SHA1-Digest: 21LmJ8QR8a/iuH3lSESIqpUtkUA=
+
+Name: res/drawable/country_fr.png
+SHA1-Digest: Z0r+z9GzbzFcF9IsZldPWLl+5fw=
+
+Name: res/drawable/channellogos_bbcalba.png
+SHA1-Digest: wxXxe4m1jPRVHdsYlwC9rANrrgM=
+
+Name: res/layout/listitem_tiled_motive_channel.xml
+SHA1-Digest: YifmyCNRZSNbO7TQbybwmtiFrJc=
+
+Name: res/layout/frag_wifi_security.xml
+SHA1-Digest: B0g9eGvTIAta6USzxVIvJ1w+eAI=
+
+Name: res/drawable-xlarge/listicon_guide_normal.png
+SHA1-Digest: 29cHhigXs++PMc3G9Ff8OhvovYE=
+
+Name: res/drawable-hdpi/chevron.png
+SHA1-Digest: 550gY+Sa2xtQWsq4i2lgqtdutIE=
+
+Name: res/drawable/btn_rec16.png
+SHA1-Digest: wZlauviMQNedHOYC04S3KZRJqtU=
+
+Name: res/anim/none.xml
+SHA1-Digest: vZaxqHl4EMNfkBVwDZv3GCtWLCU=
+
+Name: res/drawable/channellogos_tv10.png
+SHA1-Digest: z6zxdO5TosGCEvs7t4AF1gz0eaA=
+
+Name: res/drawable/channellogos_ilch2.png
+SHA1-Digest: VjOn5zifBI5199yolhjIHJg22+c=
+
+Name: res/drawable/btn_pause.xml
+SHA1-Digest: tlPVqxNCqsUMlCIrBNZr+MLY9yA=
+
+Name: res/drawable/btn_dec.xml
+SHA1-Digest: bax6bLLcTNt+jMEvr5WBwZClbOM=
+
+Name: res/layout/listitem_tiled_debug.xml
+SHA1-Digest: tsZaDdBl6luVpjXsG2XCGDV166U=
+
+Name: res/drawable/country_gb.png
+SHA1-Digest: /AJYv02asb6ddp6X2xzKI63pUlI=
+
+Name: res/drawable/av_btn_rew_hilite.png
+SHA1-Digest: RR3EhF8j5B9cUlmlfq6YbltkhL0=
+
+Name: res/drawable/channellogos_la10.png
+SHA1-Digest: GsTfjoohzZD0aYWZUnkGQggcCoI=
+
+Name: res/drawable/channellogos_canalcatala.png
+SHA1-Digest: dgEa2CDhhMs4NFv7PTIIjw6+BCU=
+
+Name: res/drawable/channellogos_bbcradio4.png
+SHA1-Digest: RZZPVLD2EES0rrfczF/Lj/vHs1g=
+
+Name: res/drawable/country_my.png
+SHA1-Digest: DcR+L8UXNE6k9Fr3V8r1YitJbJ0=
+
+Name: res/drawable/channellogos_tf6.png
+SHA1-Digest: EWBkjwEaXrZKRz6H0KfqL/vXE+s=
+
+Name: res/drawable/appicon_ipad.png
+SHA1-Digest: N9+VWLLzP3pbBUNpEK1OapyX/9k=
+
+Name: res/anim/sliderighthide.xml
+SHA1-Digest: gzy8IHcS2tmE/Ax/NNWfXfCrlC4=
+
+Name: res/drawable/channellogos_repubblicatv.png
+SHA1-Digest: aeaaMD3zYx7QC8j573JEIbCEqtE=
+
+Name: res/drawable/channellogos_directstar.png
+SHA1-Digest: JvhFmdC1FCHGl8EPZhchT7ar9z4=
+
+Name: res/drawable/zoom_no_bars_pressed.png
+SHA1-Digest: QsRnao8IP8lIh0kkC+gAIGLjN+o=
+
+Name: res/drawable/popup_bubble_triangle_bottom.png
+SHA1-Digest: EVwGLQ5lFE9DenhYEQLsmITWPGA=
+
+Name: res/layout/frag_toggle_with_text.xml
+SHA1-Digest: zaXhYIFne/kJjcH3rhJWrrdnvbw=
+
+Name: res/drawable/btn_rec36.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/icon_volume3_normal.png
+SHA1-Digest: uD6L9M4mTrSj157YwnkE+ub+D34=
+
+Name: res/drawable/icon_volume3.xml
+SHA1-Digest: NUTfCFn1ysM4qdITYZUNCw78Gkc=
+
+Name: res/drawable/channellogos_rneradionacional.png
+SHA1-Digest: bbYyH2jwTMCVVcp43wUx0noJST8=
+
+Name: res/drawable/channellogos_esradio.png
+SHA1-Digest: BBMAVFEwYgS8N+HdBvoYtbbBfEw=
+
+Name: res/drawable/channellogos_los40.png
+SHA1-Digest: zuRAyqxP/btMZyVWVA6cgS7IesQ=
+
+Name: res/drawable/channellogos_premiumcalcio.png
+SHA1-Digest: Dm27QqpIsN+XAN0U6R992cf9tuY=
+
+Name: res/drawable/tspt_info.xml
+SHA1-Digest: cI76NPpcYPw0SpL1X4vPTtbac88=
+
+Name: res/drawable/listicon_eyetv.png
+SHA1-Digest: O0h8M9VKFQfnbFn2+xOzB+xSTQQ=
+
+Name: res/drawable/channellogos_7gold.png
+SHA1-Digest: KhdvueQywcELH9WB3e65Yg+AxvA=
+
+Name: res/drawable/device_welcome_2x.png
+SHA1-Digest: hRTVsYgebF+kFLIElpys+JyzWbc=
+
+Name: res/drawable/channellogos_bayerischesfs.png
+SHA1-Digest: WNoSiXowPeILxfbOCgEme1Azdxo=
+
+Name: res/drawable/details_preview43_bottom.png
+SHA1-Digest: r8jUAmGKme+7gLQPvol7oSPJbaM=
+
+Name: res/drawable/channellogos_tvhalle.png
+SHA1-Digest: UIkbsTLpS9KsNTcCzqw4PDMKh9w=
+
+Name: res/drawable/channellogos_24h.png
+SHA1-Digest: 8OLyI+MlfArcmVOjcu2oLk8GH6I=
+
+Name: res/drawable/channellogos_sunshinelive.png
+SHA1-Digest: eJkQX2xg3pQVSpRelQmIYYVKZw4=
+
+Name: res/drawable-xlarge/listicon_debug_normal.png
+SHA1-Digest: +eqCSc9ZgXh1cOYQIwQ6eKggPH0=
+
+Name: res/drawable/topbar_next_button.xml
+SHA1-Digest: Ai+3VrvW8zbYLD16l1Hd0mpEeyw=
+
+Name: res/drawable/channellogos_rtlcrime.png
+SHA1-Digest: 1jjA+G4NfmSQw+19/Q2w6XA2iqs=
+
+Name: res/drawable/channel_prev_background.png
+SHA1-Digest: w//OgkemVlOUUT5ZIZPKJQaWjXU=
+
+Name: res/drawable/channellogos_tvpinfo.png
+SHA1-Digest: vSTacTdRkl4xJL8HTWu8OFt4Xgs=
+
+Name: res/drawable/av_btn_fwd_hilite.png
+SHA1-Digest: T2kUmJ03mvYdkrfp0dn0VX9OWZs=
+
+Name: res/drawable/channellogos_rtl1025tv.png
+SHA1-Digest: euOPoVa0Dl69E9duqFpQ5j1TLwo=
+
+Name: res/drawable/channellogos_cbbc.png
+SHA1-Digest: 4nAt+aW0KgtqNiYXQ9jkEfr8O9s=
+
+Name: res/drawable/country_hr.png
+SHA1-Digest: xtJIWNPWPjafOcq1a/qcaYP9hHQ=
+
+Name: res/drawable/channellogos_nova.png
+SHA1-Digest: IU1uNJlvZi02Jq1q60m8lramsV4=
+
+Name: res/layout/frag_playview_inner.xml
+SHA1-Digest: 0Gt3ssC6kMEKFCJFQiV6zl7ALSg=
+
+Name: res/drawable/btn_rec21.png
+SHA1-Digest: gY6JwLdlWxTrEOL1rxRkv1RExNo=
+
+Name: res/drawable/channellogos_qtq.png
+SHA1-Digest: RG/SJEumC89DBHbUDPH9GxE8xsU=
+
+Name: res/drawable/channellogos_smoothfm.png
+SHA1-Digest: z7YWbjuBDzCBpIYLwMmTzrrifvc=
+
+Name: res/drawable/channellogos_sbs3.png
+SHA1-Digest: GxTUDjuqg2ZuQrKThX7+n6QA0eQ=
+
+Name: res/drawable/channellogos_gem.png
+SHA1-Digest: KOf0EQvVxInPHPXxqUNZYKkYJsk=
+
+Name: res/drawable/channellogos_omroepfryslan.png
+SHA1-Digest: BVGsYmICrRs3ZmKoekYOEPduDC0=
+
+Name: res/drawable/channellogos_rtl8.png
+SHA1-Digest: UwObtkZVUbxY3D7jpvgWMWUYG/o=
+
+Name: res/drawable/channellogos_orf2.png
+SHA1-Digest: BMXiBLKKElCa2j0LZgw3atHvePc=
+
+Name: res/drawable/channellogos_rtltelevision.png
+SHA1-Digest: n92fWytFp6Gd8tZdvEj4RO5vGYE=
+
+Name: res/drawable/channellogos_orf1.png
+SHA1-Digest: ppk32dVFaXORL91O3Nd166435q4=
+
+Name: res/drawable/channellogos_vox.png
+SHA1-Digest: 3b/WEFldtCRzvxjJHw1PXvkhRx8=
+
+Name: res/layout/contents_popup_scale.xml
+SHA1-Digest: 4YwEB96bHgdgAxeLpVJfAhevU08=
+
+Name: res/drawable/channellogos_puls2.png
+SHA1-Digest: 0vOrIq+jaK9yqjpdJmMHiHejYHk=
+
+Name: res/drawable/channellogos_lasexta3.png
+SHA1-Digest: nCC57vI13nMnlFrT7Xq1W9ezkO4=
+
+Name: res/drawable/button_blue_pressed.9.png
+SHA1-Digest: Jrp5mfWvpQBq0zb1AVfSDD/WZMw=
+
+Name: res/drawable/navbar_background.png
+SHA1-Digest: OS503GCnSK5sfbX//5hnx/QTkEM=
+
+Name: res/drawable/channellogos_tsr1.png
+SHA1-Digest: kkqh65eE4uMJEtuGeq/vZxDr5l0=
+
+Name: res/drawable/btn_rec34.png
+SHA1-Digest: 4pjGBecFWKtZLR+j/qfENUKcO88=
+
+Name: res/drawable/channellogos_abc3.png
+SHA1-Digest: kVYti3rMPloIqcxCGxMZegczAEA=
+
+Name: res/drawable/channellogos_wdrfernsehen.png
+SHA1-Digest: hNmHxk0sMKtu8pMIGwxQ559mPhg=
+
+Name: res/drawable/channellogos_capital.png
+SHA1-Digest: en5btidMHNjsBjgm3b1idDHRC8Q=
+
+Name: res/drawable/tablecheckmark_sel.png
+SHA1-Digest: DiR2XQOcOY0Sj7KqTehd2fwRIVc=
+
+Name: res/drawable/channellogos_qvc.png
+SHA1-Digest: DnLCdEru8n0mUCId9ZE2nTx2WiU=
+
+Name: res/drawable/channellogos_rocksco1.png
+SHA1-Digest: gJaA1RU+KVkwG2tOlcqqReY+Wv8=
+
+Name: res/drawable/zoom_x2_normal.png
+SHA1-Digest: S7qlk5l6/dFpX00t3MUSa/h1ifw=
+
+Name: res/drawable/channellogos_rdiosellars.png
+SHA1-Digest: +BrVtmyTLv5mp3tFZelwPFwsauA=
+
+Name: res/drawable/channellogos_bloomberg.png
+SHA1-Digest: MQdPvQV0Qb4yPGd5TrJIHUsPFdc=
+
+Name: res/drawable-xlarge/listicon_eyetv_normal.png
+SHA1-Digest: PgdNjRsDj7cL7gx+p/iKC+XJbU0=
+
+Name: res/drawable/channellogos_ninedigital.png
+SHA1-Digest: RG/SJEumC89DBHbUDPH9GxE8xsU=
+
+Name: res/layout/frag_printer_options.xml
+SHA1-Digest: DlfXFigkUg5f0amCDGJwEL7yAqM=
+
+Name: res/drawable-xlarge/clock_glow_small.png
+SHA1-Digest: vmwgeKkLuVq59f6/tGwl3lyMEy8=
+
+Name: res/drawable/select_printer_background.xml
+SHA1-Digest: Ioh3VCMoORhTcfMDj0BvPTEGXew=
+
+Name: res/drawable/channellogos_abcjazz.png
+SHA1-Digest: ygYMuyntDTSNHQ3DXi3DCtGLmpk=
+
+Name: res/anim/fadein.xml
+SHA1-Digest: qWHFXfWJMRTtfVHSuEifyCXpT+I=
+
+Name: res/drawable/channellogos_talksport.png
+SHA1-Digest: WZ4eohd06Oocnn1xSaQ5hiAUYL0=
+
+Name: res/drawable/channellogos_tvs.png
+SHA1-Digest: 1CRu84UGmiXy+xrwvIA1cEgMN2s=
+
+Name: res/layout/main.xml
+SHA1-Digest: u5K83nsyjyuxnEn8Ui/qXkVBjU4=
+
+Name: res/drawable/channellogos_canald.png
+SHA1-Digest: 8GhpYQf05cpPNRqTqcNt0O72aZw=
+
+Name: res/drawable/channellogos_qvcbeauty.png
+SHA1-Digest: ikK7ROPtoQLd0aASzgzdLBhJqnk=
+
+Name: res/drawable/channellogos_dasvierte.png
+SHA1-Digest: qqdBZC/XG68+/184ESM2djRM/zU=
+
+Name: res/layout/contents_popup_volume.xml
+SHA1-Digest: SladO45+qzhg6UhduZYtjmZZTYs=
+
+Name: res/drawable/channellogos_steel.png
+SHA1-Digest: GtOUQSxPGl3Q8ZlAmaNsvoX2sWw=
+
+Name: res/drawable/btn_rec30.png
+SHA1-Digest: iDj9i+Tsqu/kWSq3O8/SCYUJPl0=
+
+Name: res/drawable/button_back.xml
+SHA1-Digest: vcFaIz8JCw513gH4a29aLv0cqW0=
+
+Name: res/drawable/listitem_visible_corner.xml
+SHA1-Digest: NMmgsYF6BSw1q8jajqedReQ1jEI=
+
+Name: res/drawable/zoom_x15_normal.png
+SHA1-Digest: o7BEEH+MXFP+DymKEPlPo0ZI/Hg=
+
+Name: res/drawable/listicon_guide.png
+SHA1-Digest: eMJil74PxxN/IEy+OPwBFL3U6a0=
+
+Name: res/drawable/channellogos_ib3.png
+SHA1-Digest: PRWFh9SbySShqle9UCGfyqK0ruo=
+
+Name: res/drawable/channellogos_rtlteleletz.png
+SHA1-Digest: eY0aOH/QJt6Liwp0ExLb+HoOm1A=
+
+Name: res/drawable/country_ch.png
+SHA1-Digest: iG/BGCftSHhefYg2+RKCluLdATk=
+
+Name: res/drawable/channellogos_raistoria.png
+SHA1-Digest: FwGWM+Sp+mHysBs9lxre5cseK1Y=
+
+Name: res/drawable/channellogos_myapremium.png
+SHA1-Digest: 9N7+/Or9J2Ig/NlMiOpEA/a/EpY=
+
+Name: res/drawable/channellogos_radioleipzig.png
+SHA1-Digest: Df3FEhKG7JgJQYEryZ2qAEKj/eo=
+
+Name: res/drawable/channellogos_sdfsdtiroldigital.png
+SHA1-Digest: +cVcRCM1eOatL/8cQrQjGXLsrAg=
+
+Name: res/drawable/channellogos_1046rtl.png
+SHA1-Digest: G+bdDY4fDlzijwgx2fbXQ1lgn84=
+
+Name: res/drawable/channellogos_itv1hd.png
+SHA1-Digest: T0IJbZmFKH3v75Ii7hoaxqJDTOU=
+
+Name: res/drawable/country_tw.png
+SHA1-Digest: /aY/T0cpt7/rYLgSqjNhG1v8nVw=
+
+Name: res/drawable/channellogos_itv4.png
+SHA1-Digest: uP4qOjYSRg/QsO5q107/iTAALC4=
+
+Name: res/drawable/icon_volume1.xml
+SHA1-Digest: w9QBxhXPcFRE19dQDawiJGOy+J8=
+
+Name: res/drawable/channellogos_rac105.png
+SHA1-Digest: 6uarpTmL/ERqwHjZ4+0NM87xHug=
+
+Name: res/drawable/channellogos_classic21.png
+SHA1-Digest: ertfWH2QBWtVygNMBuIa9kxFajo=
+
+Name: res/drawable/channel_select_background.png
+SHA1-Digest: nGi70OmrDegry8DF4rVIlbEoLk8=
+
+Name: res/drawable/country_cl.png
+SHA1-Digest: nGqeMfIcy92Xy+m1m+FuPceIk2E=
+
+Name: res/drawable/channellogos_tvpuls.png
+SHA1-Digest: 2leU9F9ht/4KFlQ0JlNvM8YKaE0=
+
+Name: res/drawable/zoom_black_bars_normal.png
+SHA1-Digest: MpEBrx0RnHfyHWITZerxvjn7VYQ=
+
+Name: res/drawable/edittext_background.9.png
+SHA1-Digest: POdL3SjS0ZeCBt7e72hcIFsI/wo=
+
+Name: res/drawable/channellogos_324.png
+SHA1-Digest: relRDhgTX5359yt+S1tQ99lgNbM=
+
+Name: res/drawable/channellogos_thistv.png
+SHA1-Digest: lV2sLGMWNC2zDdrGPGw4AJKP8Wo=
+
+Name: res/drawable/channellogos_parispremiere.png
+SHA1-Digest: UDxZVjNwH5zwRQmQm+/RHAdQCvk=
+
+Name: res/drawable/channellogos_brf1.png
+SHA1-Digest: oEgzCPS24bk0sjJzV89QVP1pGYo=
+
+Name: res/drawable/channellogos_topuptv.png
+SHA1-Digest: umEXE0yRnbqnnF49znC+SlgJwkI=
+
+Name: res/drawable/btn_inc_pressed.png
+SHA1-Digest: xjtrnOCQTgkR7Ml0mdi6EHDGid8=
+
+Name: res/drawable/channellogos_boing.png
+SHA1-Digest: 78K6eEeo3CxukmPSY1nJd53DT7M=
+
+Name: res/drawable/channellogos_bbcradio3.png
+SHA1-Digest: tOO2MYf990TUT40do9ZY/ywTO9U=
+
+Name: res/drawable/channellogos_tv2.png
+SHA1-Digest: G4qvDVTm6F6BVEyIcfyPTR1bb4o=
+
+Name: res/drawable/band.png
+SHA1-Digest: tECoHEdz+ZJEKNuwo2lXuwK6tuU=
+
+Name: res/drawable/channellogos_w9hd.png
+SHA1-Digest: Kj8unKGRq2Pz2eEMaWJ/LwMAN5s=
+
+Name: res/drawable/av_slider_loading.9.png
+SHA1-Digest: VLGOSpkSarmDaKKieAcfhfLV5V8=
+
+Name: res/drawable/channellogos_raihd.png
+SHA1-Digest: 2drPIKLZrwqaVxWPg7UxmC4VFIk=
+
+Name: res/drawable/channellogos_3fm.png
+SHA1-Digest: 2xgzVr00oMX+HZLqCYof4C3bqc0=
+
+Name: res/drawable/channellogos_kika.png
+SHA1-Digest: PUjBoCK0g3irU7Ixn0xVr/hNVL4=
+
+Name: res/drawable/channellogos_marcatv.png
+SHA1-Digest: clSjADPSvtzKCSGBGEsYENFrjAw=
+
+Name: res/drawable/channellogos_nederland2.png
+SHA1-Digest: KNl4BajjGeNCBiyFd+sJwVVgsuQ=
+
+Name: res/drawable/btn_rounded_bg.xml
+SHA1-Digest: 2CR1ccSQAkfSO/GivNB6YqwHLu4=
+
+Name: res/drawable/settings_gear_icon_pressed.png
+SHA1-Digest: RRmmFTeB3jArMx8um9Ju20mMyyk=
+
+Name: res/anim/btn_rec.xml
+SHA1-Digest: YetVrDvt6cSsYTbzXzpneX1Y3cE=
+
+Name: res/drawable/table_row_background_41.9.png
+SHA1-Digest: G3JBu4uSW/NfByqEyAJDYj8OGTc=
+
+Name: res/drawable/btn_rec18.png
+SHA1-Digest: gY6JwLdlWxTrEOL1rxRkv1RExNo=
+
+Name: res/drawable/channellogos_sdwestrp.png
+SHA1-Digest: UY/OI1FkpqEwq19ZXqVOj1DurUo=
+
+Name: res/layout/splashscreen.xml
+SHA1-Digest: OeLZljVdOxbI09yXZ1ZB6FAI+hs=
+
+Name: res/drawable/topbar_background.xml
+SHA1-Digest: ct+0qLr5bnjFiveNYCWUxq2DOJU=
+
+Name: res/drawable/icon_volume0_pressed.png
+SHA1-Digest: iG2C7h73Kuvc1SqSkJpZUIaRlRg=
+
+Name: res/drawable/channellogos_7two.png
+SHA1-Digest: UKe1C00NGLVCTTondBApVN+pSLA=
+
+Name: res/drawable/details_preview_center.png
+SHA1-Digest: xNB6eVq9ifoEt1WDQKYnhC+H8ZM=
+
+Name: res/drawable/channellogos_rneradioclasica.png
+SHA1-Digest: rjceeKLpHxvjDYil3RFNnIbLqUA=
+
+Name: res/drawable/country_si.png
+SHA1-Digest: r71Dqy+wtF//xC3vjvXwZshrOTs=
+
+Name: res/drawable/channellogos_bbcparliament.png
+SHA1-Digest: 7BWyOFcB9QQ/2POtKOOa3Fw7R50=
+
+Name: res/drawable/channellogos_canvasplus.png
+SHA1-Digest: QbIgfRrHTWEm57bTgJ6U9Ax4VUM=
+
+Name: res/layout/popup_bubble.xml
+SHA1-Digest: HMRXuudAtTwI/mYLKiGNddHB/74=
+
+Name: res/drawable/tspt_battery_full.png
+SHA1-Digest: XvmD0oNi81Nqn/LPbQztnlUWQVc=
+
+Name: res/drawable/channellogos_bbcradio2.png
+SHA1-Digest: YMwM6HeiLfl21PZotc72alS5uhY=
+
+Name: res/drawable/channellogos_thehitsradio.png
+SHA1-Digest: TW3RLW7LfQXPV5NLuWDbjL6pzNs=
+
+Name: res/drawable/progressbar_volume.xml
+SHA1-Digest: mqVlODc/IjIAD5vHftHjR7RPcIk=
+
+Name: res/layout/frag_sattelite.xml
+SHA1-Digest: ElkMkZwLAojuX9/vRMpJcKq87Ak=
+
+Name: res/drawable/channellogos_kiss.png
+SHA1-Digest: dBTIAAU9N4y90UjOfUMiBCuE8S8=
+
+Name: res/drawable/channellogos_tv4me.png
+SHA1-Digest: 8191qbRkZhINDJK7AeSxYPyKRdY=
+
+Name: res/drawable/channellogos_motogp.png
+SHA1-Digest: AQwSAb+Mv/KNiTZV6u2FcH3sdPU=
+
+Name: res/drawable-xlarge/listicon_settings_selected.png
+SHA1-Digest: 9BN01ZoMsuahbpzwcdJo8Zme5Yc=
+
+Name: res/drawable/channellogos_mundointeractivo.png
+SHA1-Digest: qAflNSUD69FfIEVGd8FUfSTVA9A=
+
+Name: res/drawable/channellogos_clubrtl.png
+SHA1-Digest: swuLhJamSmANfBAPlU+oYB0SGWg=
+
+Name: res/drawable/country_at.png
+SHA1-Digest: WA45C3Ou6SGdEWFSW/60pHBpgtU=
+
+Name: res/drawable/channellogos_sbsone.png
+SHA1-Digest: wW3Fb1OGC6EZLMepRv6Fcv4BBQI=
+
+Name: res/drawable/channellogos_france3.png
+SHA1-Digest: q9j0G8SLLUXxck4qJHgICjToSqQ=
+
+Name: res/drawable/btn_play_and_pause.xml
+SHA1-Digest: h869mwRr4e9+XkpON+VzvSIZPtU=
+
+Name: res/drawable/device_logo_nl_2x.png
+SHA1-Digest: rb8z+uAPOOzyURlgVsLIO1i9Dgg=
+
+Name: res/drawable/channellogos_dr.png
+SHA1-Digest: JHiwsV2xkVFaKA5msmfrhBmzgiA=
+
+Name: res/drawable/channellogos_sbs.png
+SHA1-Digest: D7bCWDIlmxfXVFLInwM81ZfWmT0=
+
+Name: res/drawable/channellogos_bbcasiannetwork.png
+SHA1-Digest: 8d3K7eiCaPVzNhvvbQMKxzKKptQ=
+
+Name: res/drawable-xlarge/listicon_settings_normal.png
+SHA1-Digest: Gc9wY3NO8fjPQrDj69587fnajdA=
+
+Name: res/drawable/channellogos_rneradio5.png
+SHA1-Digest: w+2XUUV2qpxf0n88dA0wUxt08c8=
+
+Name: res/drawable/channellogos_itv3.png
+SHA1-Digest: x4LrMFVWE4N82hTZsdGUzYcMvgM=
+
+Name: res/drawable/btn_rec27.png
+SHA1-Digest: ZU63nBJb11fd5nxhPPqgAbsyGMc=
+
+Name: res/drawable/channellogos_sat1bayern.png
+SHA1-Digest: EyyQh/hgUd6k1QPGqzlAw7hlBqo=
+
+Name: res/drawable/dummy.png
+SHA1-Digest: WCdiGyVgn03QhzSGnngtzxSNDB0=
+
+Name: res/drawable/zoom_mini.xml
+SHA1-Digest: TJrPmXGBVcV87qioT2CGVE1nb3Y=
+
+Name: res/drawable/country_ae.png
+SHA1-Digest: RpG6/dLdWMpJtZXxGtfi1atkNRQ=
+
+Name: res/drawable/channellogos_rbtv.png
+SHA1-Digest: ouWZTUZCNkyZ70aJnECzNvZLAxg=
+
+Name: res/drawable/channellogos_radiomarca.png
+SHA1-Digest: 2/iNHAnhLjK7JVVgqV1CbmxOv54=
+
+Name: res/drawable/strip_background.xml
+SHA1-Digest: b6ZjYPk3nN1AbZF5ZxgpxBXJHlI=
+
+Name: res/drawable/channellogos_sportitalia2.png
+SHA1-Digest: Ao0H5ErYMYHwdIeha80z1+EqQGo=
+
+Name: lib/armeabi-v7a/libiconv.so
+SHA1-Digest: 01MjCqDN/n6ZOzLZyIXBosgiFrI=
+
+Name: res/drawable/channellogos_sportitalia.png
+SHA1-Digest: fuTesLEECnYRg8ykY7Uxu2+P1ko=
+
+Name: res/drawable/channellogos_rtl4.png
+SHA1-Digest: 1bpTXAb++hGi0k4TmA0fl2kiXRA=
+
+Name: res/drawable/btn_rec37.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/channellogos_super33xl.png
+SHA1-Digest: +F6G3sUEoz5t26sNetltt+m4MUo=
+
+Name: res/drawable/country_hk.png
+SHA1-Digest: bHniIy1ZRfh2s3881XdOif1r3+w=
+
+Name: res/drawable/button_black.xml
+SHA1-Digest: zzy3poeKCZ4auI4HS9ifOE3TyTQ=
+
+Name: res/drawable/zoom_x1_pressed.png
+SHA1-Digest: 7ZLkrQ+iQbquyCHt9XGaF4lO/Xo=
+
+Name: res/drawable/channellogos_nuvolari.png
+SHA1-Digest: QukyN8pL5M6dV4HI/K8O50BfZao=
+
+Name: res/drawable/btn_rec23.png
+SHA1-Digest: iMo2wDhCYFKsfCjAhkvhOlrqV8E=
+
+Name: res/drawable/country_is.png
+SHA1-Digest: y8DBIB8z4akkTwK/zNs9sAd5Quo=
+
+Name: res/drawable/channel_prev_pressed.png
+SHA1-Digest: 3goPo+S80ydF61Ib3KVDtnZg6PM=
+
+Name: res/layout/listitem_tiled_location.xml
+SHA1-Digest: 2fQP7p2A1X5RcDzGFcOit0/Mbm8=
+
+Name: res/drawable/channellogos_ib3rdio.png
+SHA1-Digest: d4IzJSMl1AT82rxxzpjwhmDXcHc=
+
+Name: res/drawable/channellogos_neokika.png
+SHA1-Digest: PUjBoCK0g3irU7Ixn0xVr/hNVL4=
+
+Name: res/drawable/channellogos_bibeltv.png
+SHA1-Digest: 7hqu9vA3BRcCinFCaSfPWg30jxI=
+
+Name: res/drawable/av_btn_play.png
+SHA1-Digest: mREqSoBw+GIufPZiTeSVZaowYqY=
+
+Name: res/drawable/channellogos_nrj.png
+SHA1-Digest: Cq6l4Ygk4MGGHEzEyVyf0gjQvYk=
+
+Name: res/layout/frag_empty.xml
+SHA1-Digest: pLBz1vmijYMJBcu2H6u6sUnvBxQ=
+
+Name: res/drawable/tspt_signal_1.png
+SHA1-Digest: EgDzUrMKHRwWHbpmMyxIyqATovw=
+
+Name: res/drawable/channellogos_radio5.png
+SHA1-Digest: QSrnliOdJEdlUlyf5qOfDLcQqcY=
+
+Name: res/drawable/btn_rec39.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/channellogos_arteeinsfestival.png
+SHA1-Digest: az/LzpOmAZYCHx2HrN+jZFZmDZg=
+
+Name: res/drawable/settings_gear_icon_normal.png
+SHA1-Digest: drX0/JVG2VnoBJq9wpFuMVNzzoc=
+
+Name: res/drawable/channellogos_ksnv.png
+SHA1-Digest: UBqDUE/QzMET7UEyzd2ARXoGeZg=
+
+Name: res/drawable/channellogos_tvlhospitalet.png
+SHA1-Digest: A2P5vrCZkJqPCNBV8v50o78YT20=
+
+Name: res/drawable/channellogos_lasexta.png
+SHA1-Digest: sa3Y+lNvVPbw+2BPs5jKx9dfONc=
+
+Name: res/drawable/av_btn_fwd.png
+SHA1-Digest: gne6Ekk0Cbjh2L+xFTpGNVHQ6X4=
+
+Name: res/drawable/channellogos_klaracontinuo.png
+SHA1-Digest: 9pd/C27dRTXu3yKe7TzIlUQ/a58=
+
+Name: res/drawable/channellogos_m6.png
+SHA1-Digest: bovEmctJOuNVN8jziuqTh7GrsdI=
+
+Name: res/drawable/channellogos_canalsport.png
+SHA1-Digest: O82VGH7H+M4caUAaVn71K62ZHig=
+
+Name: res/anim/fadeout.xml
+SHA1-Digest: Ub/5Qqh1TWkEAAmNt9z63dwMPKQ=
+
+Name: res/layout/titlebar_autoscan.xml
+SHA1-Digest: z8/D+a5z6zcVNfmgh3v+rB8zJ3k=
+
+Name: res/drawable/channellogos_muenchentv.png
+SHA1-Digest: mFWbavuTUNIpJG+RfSfb3IGslwE=
+
+Name: res/drawable/channellogos_tele5.png
+SHA1-Digest: p82OC/r4WGpN/UxyttQnVLGlcQ4=
+
+Name: res/drawable/tspt_info_normal.png
+SHA1-Digest: /YvzPdhp3UafTOKc0rFgMjgkGLM=
+
+Name: res/drawable/channellogos_film4.png
+SHA1-Digest: LjCYTbJi7Riwa7h3Npkd+oHNlGU=
+
+Name: res/drawable/control_background_info_style.9.png
+SHA1-Digest: Rqjx3UGIaanfd+x/ZeeM5U769yI=
+
+Name: res/drawable/btn_inc.xml
+SHA1-Digest: Kjdwlq8lpLPBvln5/xwBf/rpHU4=
+
+Name: res/drawable/channellogos_france4.png
+SHA1-Digest: sgvfk3wKDy4+SUbVCws560LtsuM=
+
+Name: res/drawable/channellogos_canvas.png
+SHA1-Digest: i1JldFeUIGpIetx6NRks5segnv8=
+
+Name: res/drawable/channellogos_catmusic.png
+SHA1-Digest: 2OW65ufos22st/otsvpHwftBoC0=
+
+Name: res/drawable/channellogos_l1.png
+SHA1-Digest: 3YEIA5xzdm6/zF9LoU4ggc0k/TU=
+
+Name: res/drawable/button_back_normal.9.png
+SHA1-Digest: pSH5eQpnL/k8kAxR6Lw597/5bd8=
+
+Name: res/drawable/channellogos_tv6.png
+SHA1-Digest: Xw3EGgsnlEzGOeCL2iQ4pULcmYM=
+
+Name: res/drawable/channellogos_8tv.png
+SHA1-Digest: SS8xRynA9u6rtI+QVpZAiVTZ/NQ=
+
+Name: res/drawable/settings_gear_icon.xml
+SHA1-Digest: Tkarzbnps1LAFRhmXVQAnzFfDWI=
+
+Name: res/drawable/table_row_selected_41.9.png
+SHA1-Digest: rX/4lvr9SzbCj9y+nyRX32FM8NA=
+
+Name: res/drawable/topbar_prev_button.xml
+SHA1-Digest: iSyG5rzl902TYpU+mHJbLg7EQvU=
+
+Name: res/drawable/channellogos_rdiohospitalet.png
+SHA1-Digest: XZUCR6DrYmQmVoelwFUu34T8esQ=
+
+Name: res/drawable/country_br.png
+SHA1-Digest: OakgzG7UiLugsHbCvyo5p8XerBE=
+
+Name: res/layout/frag_timeshift_buffer.xml
+SHA1-Digest: RHILaanZldIuhIyXSmURyYCHSfU=
+
+Name: res/drawable/channellogos_bbc1xtra.png
+SHA1-Digest: TQWRgRH8oyDklV7743Z2vISqY+4=
+
+Name: res/drawable/channellogos_rtl7.png
+SHA1-Digest: SZ4Rh01EwKyWTX62blcA6daDyz8=
+
+Name: res/layout/playview_section_setting.xml
+SHA1-Digest: tLeW8z1p4KYcUOGC36Gspoh/VDQ=
+
+Name: res/drawable/channellogos_mytv.png
+SHA1-Digest: rk08Q6m/igRsosl9NVvjeCZq07c=
+
+Name: res/drawable/channellogos_vivacit.png
+SHA1-Digest: 870TdgY8UNHy1zzJU3tEYIgtyXo=
+
+Name: res/drawable/channellogos_really.png
+SHA1-Digest: 2o3KGMx7lmieVKvSbNhEJXJ8J7c=
+
+Name: res/layout/alert_dialog_ex.xml
+SHA1-Digest: Nyjw954h4ZwsV5UFegKCsVWKNAQ=
+
+Name: res/drawable/channellogos_mnmhits.png
+SHA1-Digest: T/TUO39XTxeYE1tDGF8++T6wQlU=
+
+Name: res/drawable/channellogos_nitro.png
+SHA1-Digest: Po+xzGvoO1vJFb+RCFt87EUi9hI=
+
+Name: res/drawable/channellogos_tvp2.png
+SHA1-Digest: nnPzAh4kV6ouD40v04BeXUM1yEU=
+
+Name: res/drawable/button_black_normal.9.png
+SHA1-Digest: b0ti4V04QUMSSAA23nzGllxw+O4=
+
+Name: res/drawable/channellogos_tvn24.png
+SHA1-Digest: y1Mb49u1v4kL4Cd1il7AN143wH4=
+
+Name: res/drawable/channellogos_tpsstar.png
+SHA1-Digest: B0O7yS3Q6VokzB9QZ9Ppf7cXwNM=
+
+Name: res/drawable/zoom_mini_pressed.png
+SHA1-Digest: odAt3iHacbBWoivMerEcy7vTvu4=
+
+Name: res/drawable/channellogos_channel4.png
+SHA1-Digest: jUzJgU/3c4mncQQy+EUrJP+jCVw=
+
+Name: res/drawable/channellogos_cnn.png
+SHA1-Digest: O14fspAANU8dV5hXRRsIwMTCHHs=
+
+Name: res/drawable/channellogos_n24.png
+SHA1-Digest: 0Xp7fSmUXaXlzQGZ1UuGSUaXN3w=
+
+Name: res/drawable/channellogos_canaleitalia2.png
+SHA1-Digest: day9Nd6qrJwzc/B7ElQ6673M42E=
+
+Name: res/drawable/channellogos_orfsportplus.png
+SHA1-Digest: 5+tskDEDRwJEC3HM0uA4wH+7o+k=
+
+Name: res/drawable/popup_bubble_background.9.png
+SHA1-Digest: C4R1geyudlqIimRyVMferzCNB0A=
+
+Name: res/drawable/channellogos_estil9.png
+SHA1-Digest: peVtwUZSWrzECJ9xSppSov4XmYU=
+
+Name: res/drawable/btn_rec28.png
+SHA1-Digest: Ibmhn1YEUOV/WXzjfsmyS+QM2vQ=
+
+Name: AndroidManifest.xml
+SHA1-Digest: w76jtml9ZS2xkfZ34Qzy6lJ2Re8=
+
+Name: res/drawable/channellogos_e41.png
+SHA1-Digest: bVn9VN7Mi1KQ50I5Nd9HmCRCSRs=
+
+Name: res/drawable/playbutton.png
+SHA1-Digest: SLbixDa0vS+Hq8w6jXhGBQkcjiw=
+
+Name: res/drawable/channellogos_itv11.png
+SHA1-Digest: HCzuHToDZJoFoJGEV7U5jEve4dI=
+
+Name: res/drawable/channellogos_klara.png
+SHA1-Digest: LnmbsYn/OAeUlNo0Zmgc00XFN/g=
+
+Name: res/drawable/channellogos_einsplus.png
+SHA1-Digest: veZUxI1GzosJ3tvh5RePQlF8hSc=
+
+Name: res/drawable/channellogos_deejay.png
+SHA1-Digest: st3/oVJTa+7sNRGNb3iiRwvIMr4=
+
+Name: res/drawable-xlarge/listicon_settings.xml
+SHA1-Digest: zyxrj3rdjIvbnIsa0ZCrTAZ5zGc=
+
+Name: res/drawable/channellogos_gulli.png
+SHA1-Digest: C0avLbDH56dyMzZwUhPMoTgNBaw=
+
+Name: res/drawable/av_slider_full.9.png
+SHA1-Digest: 8rq9sjOJiXSs4QxLJ4FCTuVWTyk=
+
+Name: res/drawable/btn_play.xml
+SHA1-Digest: lHpWtsFKrOfjIabkm5C4pjRAs4I=
+
+Name: res/drawable/zoom_no_bars_normal.png
+SHA1-Digest: Jd6CEUaV2rKZh9OhcIXw18xAo2o=
+
+Name: res/drawable/channellogos_ser.png
+SHA1-Digest: yVYZT6wuWi+E/6qukXG7xFwM7lc=
+
+Name: classes.dex
+SHA1-Digest: yt5/agH3jqnWZrbtRU5g/0Tb5xw=
+
+Name: res/drawable/channellogos_tvnsiedem.png
+SHA1-Digest: MBt77Pp3+lmxXdQwUZfzNoyH6rs=
+
+Name: res/drawable/channellogos_neox.png
+SHA1-Digest: 9IeZdDupGPp/RKoZtGv1PsxKA+w=
+
+Name: res/drawable/channellogos_sixx.png
+SHA1-Digest: hjjxWhylR5qfA5qmV3trHyLI1oc=
+
+Name: res/drawable/table_row_background_81.9.png
+SHA1-Digest: gpxXcgaijd1Y/5UkELT68ih2KaI=
+
+Name: res/drawable/ipad_toggle_frame.png
+SHA1-Digest: tWDQx9b99HJanBAkaifg5172RYQ=
+
+Name: res/drawable/country_no.png
+SHA1-Digest: morr8QXkf2WRQkII5LcQ4WAHcZI=
+
+Name: res/drawable/channellogos_lci.png
+SHA1-Digest: /rcxOTRgqtV0oVWiFJ4Eu4t5JEc=
+
+Name: res/drawable-xlarge/listicon_debug_selected.png
+SHA1-Digest: +eqCSc9ZgXh1cOYQIwQ6eKggPH0=
+
+Name: res/drawable-hdpi/tspt_signal_5.png
+SHA1-Digest: DtDSj8q+etaA6GHB3dh6SO8BVlc=
+
+Name: res/drawable/channellogos_ilch1.png
+SHA1-Digest: t50+5TCrDuPnOHzuun/HxSUEC9Y=
+
+Name: res/drawable/zoom_x1_normal.png
+SHA1-Digest: D2TXMY81VRbfThw7L/CrXlw5G7s=
+
+Name: res/drawable/channellogos_hr.png
+SHA1-Digest: RJGEZRNg5I++/1eijTyIn2AEg8k=
+
+Name: res/drawable/channellogos_berlinmix1.png
+SHA1-Digest: vyRCMuAmrunucqKbJWnEB4o7UkA=
+
+Name: res/drawable/white_rectangle.xml
+SHA1-Digest: GoVBJDnav+FQsj5nrDrTh4w0Ud8=
+
+Name: res/drawable/tspt_signal_0.png
+SHA1-Digest: a9tWOr/+cTSFnpUJBmh6ghrVc9U=
+
+Name: res/drawable/channellogos_lt1.png
+SHA1-Digest: 1BcS/EH4IScHs6EKioh/C7mgUBA=
+
+Name: res/drawable/channellogos_rac1.png
+SHA1-Digest: yPM9kGzxtCY/V26YWfV2BXkwpDM=
+
+Name: res/drawable-hdpi/tspt_signal_3.png
+SHA1-Digest: gYrqZueve1ifFzW3zW28+jClW04=
+
+Name: res/drawable/tspt_signal_3.png
+SHA1-Digest: xfFKoSt2IpZ+lzGgRbueWGCrtTE=
+
+Name: res/layout/titlebar_appinfo.xml
+SHA1-Digest: 4wy9qE3NUvMIsNzNMpaC6yEIAwg=
+
+Name: res/drawable/channellogos_bbcworld.png
+SHA1-Digest: XxUU3KMikj2jp3iKwFsKp0cKwNs=
+
+Name: res/drawable-hdpi/tspt_signal_1.png
+SHA1-Digest: Yfirblp3sgsymumIp+HTFSiexak=
+
+Name: res/layout/titlebar_with_navi.xml
+SHA1-Digest: 0ihfnR4QW6j9txCdDj6lJaLmDso=
+
+Name: res/drawable/channellogos_iris.png
+SHA1-Digest: 4AMqP9ZNKDhtRzYHS4crk5B02UM=
+
+Name: res/drawable/channellogos_arte.png
+SHA1-Digest: ZckPgE1rG4v8OP+215VAL1Gxh8s=
+
+Name: res/drawable/channellogos_absoluteradio.png
+SHA1-Digest: Dm6TkKVyNuNz3mWG8Hhqdzyd6Ng=
+
+Name: res/drawable/channellogos_rtvrijnmond.png
+SHA1-Digest: LXs7ysk6kBsw8z/nenCcoTZqF64=
+
+Name: res/drawable/channellogos_tf1hd.png
+SHA1-Digest: 3Ma8k7KBOiymbygJYt0XXeO0W9Y=
+
+Name: res/drawable/browser_forward_button.png
+SHA1-Digest: iJlW6Ir3cIuSxBAG52eCS8zcDDY=
+
+Name: res/drawable/channellogos_ladeux.png
+SHA1-Digest: mSdgXEdM5ZFQxx9DgPyEYFly61U=
+
+Name: res/drawable/details_preview43_left.png
+SHA1-Digest: Ic8u3qSkQ/FQS5bqlFMT6qGO34w=
+
+Name: res/drawable/channellogos_abc2.png
+SHA1-Digest: Pjy0or+yMHmF5TLQWMf/QrGKFA0=
+
+Name: res/drawable/channellogos_gtv.png
+SHA1-Digest: mg8PcwdtTVymbGmGiHF+WZQIBuI=
+
+Name: res/drawable/ipad_toggle_button.png
+SHA1-Digest: NG7zc/bn2d6NenRIL6osGaz6UqA=
+
+Name: res/drawable/channellogos_intereconoma.png
+SHA1-Digest: 3Y2msM5VNfiRogvs1o6al6Qaq9s=
+
+Name: res/drawable/channel_next_pressed.png
+SHA1-Digest: pIeUGifC2g5q4yUGcSdyvbXoDUw=
+
+Name: res/drawable/channellogos_dr1.png
+SHA1-Digest: x/E2rDtdM82VyKzsnSD645CjZI8=
+
+Name: res/drawable/btn_rec33.png
+SHA1-Digest: h7Ek3jxbUZW9YzpPtqNjp9ddOg0=
+
+Name: res/drawable/icon_volume2_pressed.png
+SHA1-Digest: 79wDWDgI2gtI2ujvfRBlaovCtpE=
+
+Name: res/drawable/country_gr.png
+SHA1-Digest: TWPKRhYa6dTdKDnHOI//eeTDJKM=
+
+Name: res/drawable/listitem_background_normal_piece.png
+SHA1-Digest: ab3Ip+G1LpHFYUEi5Dhpf1Nq18U=
+
+Name: res/drawable/av_slider_knob_small.png
+SHA1-Digest: Zojq+LlJ2Y7h2NCRdzQsTrsIuLc=
+
+Name: res/drawable/channellogos_movies4men.png
+SHA1-Digest: ee/1QE8DKYyX8Fypa4FFEcq84rk=
+
+Name: res/drawable-hdpi/tspt_battery_loading_full.png
+SHA1-Digest: ttfehA7jNs4BxZtSARtFXN0fv4U=
+
+Name: res/drawable/channellogos_ketnetplus.png
+SHA1-Digest: w3bMfdDeL2DtzgqCcJ+t44VVAwo=
+
+Name: res/drawable/btn_rec24.png
+SHA1-Digest: wZlauviMQNedHOYC04S3KZRJqtU=
+
+Name: res/drawable/dialog_btn_bg_normal.xml
+SHA1-Digest: hQl4BB6Iyq1bG6wbGZbIKYygMB8=
+
+Name: res/color/listitem_tiled_text_color_right.xml
+SHA1-Digest: vLWul+z5qo75FKB7FioevQgSaN0=
+
+Name: res/drawable/button_red.xml
+SHA1-Digest: g6Ff6TYDMwCto1/zo9NIZNuFbJc=
+
+Name: res/drawable/details_preview43_center.png
+SHA1-Digest: ib9GlKfbyndhOZVr+o8ErxqAcmQ=
+
+Name: res/drawable/table_row_background_61.9.png
+SHA1-Digest: fDJhH1U4ud/IO3VKU9sLahIabDg=
+
+Name: res/drawable/channellogos_russiatoday.png
+SHA1-Digest: N6f1Qow+cy4dwobKbinCZu7KxEE=
+
+Name: res/drawable/zoom_x15.xml
+SHA1-Digest: CgU4nW7iR1XUeHwli/ZdVRkQBg0=
+
+Name: res/drawable/channellogos_lasiete.png
+SHA1-Digest: 5rjWdw6N98efci0fqyE7j+l1Qco=
+
+Name: res/drawable/channellogos_puls4.png
+SHA1-Digest: OoLSSWA8nMqqXR54gtRoahCEM2w=
+
+Name: res/drawable/channellogos_itv1.png
+SHA1-Digest: dRTTB9q7NbnHt4QFQi3Jo3r8BqI=
+
+Name: res/drawable/channellogos_sporza.png
+SHA1-Digest: 7es4BBPfdi4oOHjwBuVHmFkA/Yg=
+
+Name: res/drawable/channellogos_rai3sbz.png
+SHA1-Digest: F1XyjfxwuT7gIM7PGZeLsNO7xUw=
+
+Name: res/drawable/icon_volume3_pressed.png
+SHA1-Digest: 1ktkOQC33koXpfJgxMaGZ/mZFRU=
+
+Name: res/drawable/alert_background.9.png
+SHA1-Digest: YBmBUrcmbin4qVFSHLb9ESDRpn0=
+
+Name: res/drawable/channellogos_rdiociutatbadalona.png
+SHA1-Digest: jWpITxvBeCrfDmE8GqKfxBYRQaU=
+
+Name: res/drawable/channellogos_studiouniversal.png
+SHA1-Digest: xytHSKA44i8cCwmsHBPhSVJR1d0=
+
+Name: res/layout/epgpanel_middle_part.xml
+SHA1-Digest: 9TKLseR8mkTrqZBDXUgxegR2Vzg=
+
+Name: res/drawable/channellogos_tmc.png
+SHA1-Digest: rmZjXOUrmUKpov+HuJh6r4RtTEA=
+
+Name: res/drawable/table_row_selected_51.9.png
+SHA1-Digest: +VXCL0iQLp7JpPkIUZStK6YtS6M=
+
+Name: res/drawable/channellogos_nederland3.png
+SHA1-Digest: i/f+ZZfL1Tn5yPvRwlrGTcJUAN0=
+
+Name: res/drawable/channellogos_rtltvi.png
+SHA1-Digest: eY0aOH/QJt6Liwp0ExLb+HoOm1A=
+
+Name: res/drawable/channellogos_radiob2.png
+SHA1-Digest: IlgC9oL+EDWxMThMK0n3aGWrPmE=
+
+Name: res/drawable/channellogos_channel41.png
+SHA1-Digest: +H7ZmLkzhNpX9g4BCYCB7VroPp4=
+
+Name: res/drawable/channellogos_bbc6music.png
+SHA1-Digest: KNYu6OVA04+yYcMtsKXM9KY6cQU=
+
+Name: res/drawable/channellogos_sbsradio1.png
+SHA1-Digest: eLGW6clYmv4nFUb3/g4RxCv8G3o=
+
+Name: res/drawable/channellogos_mdrfernsehen.png
+SHA1-Digest: nj7aBpUUI3PsbH4O5mC0vtXcZNg=
+
+Name: res/drawable/topbar_blue_button_pressed.xml
+SHA1-Digest: h4LTk13jkVFUGES2SH3PlRQk+/w=
+
+Name: res/drawable/channellogos_latiendaencasa.png
+SHA1-Digest: 1OCqP92Pvnw47dtN0JdKctwGADM=
+
+Name: res/drawable-xlarge/listicon_guide_selected.png
+SHA1-Digest: MOVna7blvs8WYAi3xZ8kIlPjQGM=
+
+Name: res/drawable/channellogos_rainews.png
+SHA1-Digest: nY57ZnTQEcyR3tidad+VOsrdp98=
+
+Name: res/drawable/channellogos_bbcnews.png
+SHA1-Digest: Rpg6hbWSwXaUQFmQ9pPxckGDuNU=
+
+Name: res/drawable/country_cz.png
+SHA1-Digest: tK/4kG6LrYwUDrTIi2fjzPbNkKk=
+
+Name: res/drawable-xlarge/listicon_eyetv_selected.png
+SHA1-Digest: pukNc+sCimTvvYTXFoo3FGW4+CA=
+
+Name: res/drawable/channellogos_radio1_be.png
+SHA1-Digest: CSisMs/tSZ1JcV2nnGwt+UaxWWg=
+
+Name: res/drawable/icon_volume2_normal.png
+SHA1-Digest: P/dCmiKMcrv2aQDA6ggVabeSpJc=
+
+Name: res/drawable/volume_bar.xml
+SHA1-Digest: ytUp8rjlPPUbsyUdkHN5e5VP+hs=
+
+Name: res/drawable/channellogos_musiq3.png
+SHA1-Digest: VZWf2UTKkfYolggkx9GN6RdX5JU=
+
+Name: res/drawable/btn_dec_pressed.png
+SHA1-Digest: 525FD69kH11Gh06ApJnXgc2LXM4=
+
+Name: res/drawable-xlarge/listicon_recordings.xml
+SHA1-Digest: UNkxZXSjmIZBOOvdgp36sEThBTg=
+
+Name: res/drawable/channellogos_idf1.png
+SHA1-Digest: Mk+iJcXw+ObykqeCwjDiuy3/Nck=
+
+Name: res/layout/frag_nodevice.xml
+SHA1-Digest: Yo6MQJZSpEBcCK4tEcAY2gTxcX0=
+
+Name: res/drawable/channellogos_radioteletaxi.png
+SHA1-Digest: 60hE4UO0/dkCtLgaym5A2iEWrsg=
+
+Name: res/drawable/channellogos_italia1.png
+SHA1-Digest: 9QnqZMSZvkAvR0pG/y80PpRAxWc=
+
+Name: res/drawable/details_preview43_top.png
+SHA1-Digest: 5uRoCsV5ER7ashg0B+XSEnQUaP8=
+
+Name: res/drawable/channellogos_rtvoost.png
+SHA1-Digest: 3gB8FOReQrkkpKzsnhoz0QCxKYw=
+
+Name: res/drawable/country_dk.png
+SHA1-Digest: wcsjUNXxoaWOxJyMeIM6Lr1xpCk=
+
+Name: res/drawable/channellogos_q.png
+SHA1-Digest: 3ufGRjx7b+1fwQ+DGxsCBCPpr4c=
+
+Name: res/drawable/country_sk.png
+SHA1-Digest: V9WBg+dtiyFd8pl5JZCA60Kc+vk=
+
+Name: res/drawable/channellogos_rtvbodengraven.png
+SHA1-Digest: ccWVp/6AwjMn8IJyqXg0Cc10AfY=
+
+Name: res/drawable/btn_rec7.png
+SHA1-Digest: h7Ek3jxbUZW9YzpPtqNjp9ddOg0=
+
+Name: res/drawable/channellogos_cuatro.png
+SHA1-Digest: wJex/53C2dO7ybxD44dXZYfnnZQ=
+
+Name: res/drawable/channellogos_cincoshop.png
+SHA1-Digest: xaknyFVXgHFQBch/MPfxK7tywZU=
+
+Name: res/drawable/channellogos_citv.png
+SHA1-Digest: nU9JfUR8bdJGggu8fzFsR8SqesE=
+
+Name: res/drawable/channellogos_radiofrance.png
+SHA1-Digest: GggUEbZ2FWzQhcri8txUOn2QtBE=
+
+Name: res/drawable/channellogos_bidtv.png
+SHA1-Digest: xbVQqfsFrXn6SsWwEoPlwxgc/8Y=
+
+Name: res/drawable/channellogos_canal.png
+SHA1-Digest: QEOI9ThFQlXM9aLfd6KKZP/lXAg=
+
+Name: res/drawable/btn_rec0.png
+SHA1-Digest: ze1tDWSAs8QyBhNt6VdCwjKAhfc=
+
+Name: res/drawable/channellogos_ilch99.png
+SHA1-Digest: 7H2CIaN4u1J+8zE+4momgOrPzOQ=
+
+Name: res/drawable/channellogos_wtv.png
+SHA1-Digest: cax/g/O6QpDkasjXn6ySq2ZuER4=
+
+Name: res/drawable/channellogos_c31melbourne.png
+SHA1-Digest: YS5vaJxpMvJWxMvCIrl7o7ZnS+U=
+
+Name: res/drawable/country_za.png
+SHA1-Digest: 0iVs23I1b7WqFkfYAhGuw6q6SMo=
+
+Name: res/drawable/channellogos_abc4.png
+SHA1-Digest: ytYgGzvebi5Il/cl8U+4L1QOCW8=
+
+Name: res/drawable/channellogos_picktv.png
+SHA1-Digest: dGL+iq9TtBqphcDmrxheIn99sio=
+
+Name: res/drawable/channellogos_bbcfour.png
+SHA1-Digest: SYi3rsebDT8jWzjlDWfOx+AENf0=
+
+Name: res/drawable/channellogos_4music.png
+SHA1-Digest: ucBZdvyXqXf2On5eWI0zfGuxi5g=
+
+Name: res/drawable/channellogos_kabeleins.png
+SHA1-Digest: wFffl4UF6/8dHKcqAYKuEjT/zIc=
+
+Name: res/drawable/btn_rec41.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/channellogos_radiom2o.png
+SHA1-Digest: ZQ1644m9DdrLmlwM2gpP9pjbx8M=
+
+Name: res/layout/listitem_tiled.xml
+SHA1-Digest: dBZMp/XJknJbOlJ9ax0wwezUuBI=
+
+Name: res/drawable/channellogos_europe2tv.png
+SHA1-Digest: GfDK4A11PQS1Ss5Tq76Unt0XHZE=
+
+Name: res/layout/titlebar_button.xml
+SHA1-Digest: HTJirXoSSx5OayLXyZdYPcmevtc=
+
+Name: res/drawable/channellogos_teledeporte.png
+SHA1-Digest: BxKKVxdCXmgj7k7b4r8vANmBKp8=
+
+Name: res/drawable/strip_background_piece.png
+SHA1-Digest: AZk5K5mHM4aB0Z+BYxB+de2xyhk=
+
+Name: res/drawable/button_black_pressed.9.png
+SHA1-Digest: wrmO7cGg8pm2BqA2YcHgbWExyIE=
+
+Name: res/drawable/channellogos_radioffn.png
+SHA1-Digest: yrWCi0ONSKPYu5WoNZmR62ADryQ=
+
+Name: res/drawable/channellogos_ndr.png
+SHA1-Digest: FsSHtqiMsW2kwy13bELpi6yVgK4=
+
+Name: res/anim/slidelefthide.xml
+SHA1-Digest: 8FxqByDe54bwCNqQAL4fsFkIVEg=
+
+Name: res/drawable/progressbar_channel.xml
+SHA1-Digest: ejcKduSvJPoByqJ9aMxP3ONqPrE=
+
+Name: res/drawable/channellogos_la1.png
+SHA1-Digest: IE0FkFNjLO83xDIjKrxADz4C3+w=
+
+Name: res/drawable/channellogos_rairadio2.png
+SHA1-Digest: 9pH7c4koQp1D3QHyDvMqeTqCEZI=
+
+Name: res/drawable/channellogos_nitv.png
+SHA1-Digest: s4OmRnDS0hRhjqvpNDvnBBAzc9I=
+
+Name: res/drawable/channellogos_mnm.png
+SHA1-Digest: ChbB2LTjD7YAopxR47vu3w6izEY=
+
+Name: res/drawable/channellogos_planete.png
+SHA1-Digest: 7XByDbIkGc/lJ/ks64haOdewtHo=
+
+Name: res/drawable/bg_grayblue_with_rounded_corners.xml
+SHA1-Digest: rNeYbD6OqA7tNZdotqblD6olY94=
+
+Name: res/layout/frag_options_recordings.xml
+SHA1-Digest: aKgBAjZnL9BH8DR7mzOeh6l9Ms4=
+
+Name: res/drawable/btn_rec17.png
+SHA1-Digest: iMo2wDhCYFKsfCjAhkvhOlrqV8E=
+
+Name: res/drawable/btn_rec44.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/channellogos_rai4.png
+SHA1-Digest: AVGMC3VwQJXRyr6RF3K4hh82Ib4=
+
+Name: res/drawable-hdpi/tspt_signal_4.png
+SHA1-Digest: JCIDHgcI5Sxs4qq0tgY8BIOH51U=
+
+Name: res/drawable/btn_rec32.png
+SHA1-Digest: uYaCYBt0Zz5k7LGSAYP5a00SHuU=
+
+Name: res/drawable/channellogos_pricedroptv.png
+SHA1-Digest: cgDUj8/YxwqmBbUeI294XPEI3gU=
+
+Name: res/drawable/channellogos_radiocapital.png
+SHA1-Digest: v+CmDl7z+TZ274Y5/qlTER2slHw=
+
+Name: res/layout/epgpanel_left_part.xml
+SHA1-Digest: 3IweukSvCYOoCACh5QIai1ocq8w=
+
+Name: res/drawable/channellogos_more4.png
+SHA1-Digest: O6k2iojsrqapuTRoavhycsnia24=
+
+Name: res/drawable/channellogos_npo.png
+SHA1-Digest: EqGymzig1prq2i0YNA1AMc3qDps=
+
+Name: res/drawable/channellogos_imusictv.png
+SHA1-Digest: 9Br4AMCf5cjQ1gmtfXtkdAqqCOY=
+
+Name: res/drawable/channellogos_bbcthree.png
+SHA1-Digest: b28lndlO52Tes323JzJrmbpb2Z0=
+
+Name: res/drawable/transparent.png
+SHA1-Digest: jr2Ln1NIn8CqEPlsCyHIc3z8PZc=
+
+Name: res/drawable/details_preview_left.png
+SHA1-Digest: 1ekWA6p9al8+2whO6qz3MUlPnIY=
+
+Name: res/drawable/listicon_debug.png
+SHA1-Digest: huQkV/3Wxc3HnIVGzrcsKQyOTLQ=
+
+Name: res/layout/frag_preview.xml
+SHA1-Digest: AvPKeeYg6L72oYtIeLMyjueMa5I=
+
+Name: res/layout/contents_popup_stdlist.xml
+SHA1-Digest: 4y1c5NRneYOWM9mtWgz63OxPUaM=
+
+Name: res/drawable/channellogos_dave.png
+SHA1-Digest: E+uxywgr2lAR4byBfD1k75msLpg=
+
+Name: res/drawable/button_add.png
+SHA1-Digest: S7/ImsJ/6bGflLoBfVaf3Q6u3JA=
+
+Name: res/drawable/channellogos_tvp1.png
+SHA1-Digest: nqBProkFbXjHtp/1GGBzPN8E6As=
+
+Name: res/drawable/channellogos_tvberlin.png
+SHA1-Digest: JyA3EHST9Ubwlatv/4mG2CjrUlk=
+
+Name: res/drawable/listitem_channel_popup.xml
+SHA1-Digest: ZW5INf9UyK1NaPBmae8mvaTtKJs=
+
+Name: res/drawable/channellogos_kerrang.png
+SHA1-Digest: nWlGRuFqICQMcQ5OexjlmHnbbjQ=
+
+Name: res/drawable/tspt_battery_loading_full.png
+SHA1-Digest: qPsE+nCTOpwIbVYfVpsciUcwx8I=
+
+Name: res/drawable/channellogos_rai.png
+SHA1-Digest: C5X2ol4Q0fjE7yT1g6F9Iw7Td/s=
+
+Name: res/layout/frag_livetv.xml
+SHA1-Digest: m/zIk0F1JIXy+sPEejJhUgQ39fc=
+
+Name: res/drawable/channellogos_yesterday.png
+SHA1-Digest: AYpadlRlbVRuQrguQkeu0k5ZJAU=
+
+Name: res/drawable/channellogos_cartoonnetworkpremium.png
+SHA1-Digest: G1kI0JUwrTaYtqD5ZluxpmpTRkE=
+
+Name: res/drawable/icon_remote_2x.png
+SHA1-Digest: 1uNtqjMmBLN0PaN56y05iL+jlpU=
+
+Name: res/drawable/topbar_red_button_normal.xml
+SHA1-Digest: TsGGAvqHotx0fl9Vy1ZnnNZvsHg=
+
+Name: res/layout/frag_home_mode.xml
+SHA1-Digest: W4YBuECsr40O/57SNF+G2nubTwU=
+
+Name: res/drawable/bg_darkblue_with_rounded_corners.xml
+SHA1-Digest: qioedMylnawRVZScvGTe9k93QJc=
+
+Name: res/drawable/channellogos_tv3hd.png
+SHA1-Digest: i+WJPhcNDaJv8m0QhjWrAnMjDzE=
+
+Name: res/drawable/country_se.png
+SHA1-Digest: gEABXwg1yA/IkQQqG24hJEsctQs=
+
+Name: res/layout/frag_settings.xml
+SHA1-Digest: tLgGwrM1T73Fkgtz0dW3QzmBteM=
+
+Name: res/layout/frag_debug.xml
+SHA1-Digest: 0TdwxYsfrjwtvsjsl8yXqKCci50=
+
+Name: res/drawable/channellogos_bayerischesfsnord.png
+SHA1-Digest: WNoSiXowPeILxfbOCgEme1Azdxo=
+
+Name: res/layout/listitem_satellite.xml
+SHA1-Digest: xTisBEFq/3tR54mpUGxKKErZLZo=
+
+Name: res/drawable/channellogos_telemadrid.png
+SHA1-Digest: i8ihHKjSQLQPAOkJpj30Kx1YnEM=
+
+Name: res/drawable/channellogos_tvdelbess.png
+SHA1-Digest: IB3UQ9O4C/V3G5BhyC4RJpSlxHU=
+
+Name: res/drawable/listitem_corner.xml
+SHA1-Digest: JI1gfNEsvxnIbjAKfiYwlYLpef4=
+
+Name: res/drawable/channellogos_tf1.png
+SHA1-Digest: oO5DvFiqdH3ikPYBt0k/u03VLDY=
+
+Name: res/drawable/line_horiz.png
+SHA1-Digest: JGsSECvyz/GZ+588FGuzr47RyEg=
+
+Name: res/drawable/channellogos_hiro.png
+SHA1-Digest: LE2CilaBTJFziuJ9QBZ3nHDs0Ak=
+
+Name: res/drawable/channellogos_euronews.png
+SHA1-Digest: +pCsi0Mzy91Y64UhySrC3WUwsmI=
+
+Name: res/drawable/channellogos_puntoradio.png
+SHA1-Digest: wSGhBs3Hj1voOw/3vhSMV1LCOWg=
+
+Name: res/drawable/icon_volume0_normal.png
+SHA1-Digest: /ypP9Dp7UnaIGXnTYPVagZJJUms=
+
+Name: res/drawable/channellogos_latrois.png
+SHA1-Digest: ziQMfG4HRVd33em6i+PTkuEnaVM=
+
+Name: res/drawable-xlarge/listicon_recordings_normal.png
+SHA1-Digest: UqW3oLfT6anV8jfZX+L2JsWC1GY=
+
+Name: res/drawable/channellogos_rai1.png
+SHA1-Digest: sMuE0MgqXX649LonNbcS5Jiue8M=
+
+Name: res/layout/epgpanel.xml
+SHA1-Digest: rlatQmdIUpfvveiUrPapbSxaOxM=
+
+Name: res/drawable/zoom_x15_pressed.png
+SHA1-Digest: 0mEuPrrhrmPitI5IFQZGbEqOWh4=
+
+Name: res/drawable/channellogos_atv2.png
+SHA1-Digest: SPKCVO6pzcidyrguMGwzysel2pY=
+
+Name: res/drawable-hdpi/tspt_battery_loading.png
+SHA1-Digest: HPbtWeU9lRpNUnM05kePW/TsFdY=
+
+Name: res/drawable/channellogos_cbeebies.png
+SHA1-Digest: FFAmCY/d5A4RhZlYn2+j8p0HJWM=
+
+Name: res/drawable/channellogos_hessenfernsehen.png
+SHA1-Digest: RJGEZRNg5I++/1eijTyIn2AEg8k=
+
+Name: res/drawable/channellogos_france2hd.png
+SHA1-Digest: Y1LcQL+yBDXMKqVI8pVIArEcc1E=
+
+Name: res/drawable/network_level_list.xml
+SHA1-Digest: HudZp8MUR7SlAir/ayFZoWIbwgc=
+
+Name: res/drawable/channellogos_eurosport.png
+SHA1-Digest: f8TMRPqugBTgRznztNFTxgIPIaM=
+
+Name: res/drawable/btn_rec6.png
+SHA1-Digest: 4pjGBecFWKtZLR+j/qfENUKcO88=
+
+Name: res/drawable/eyetv_bg_audio.png
+SHA1-Digest: +L4g6mEqP+RAxslNBs4THjce0zo=
+
+Name: res/drawable/channellogos_cap24.png
+SHA1-Digest: UuTHaEq+VErgS+V0HbSQB9vTzrQ=
+
+Name: res/drawable/details_preview_bottom.png
+SHA1-Digest: nsNBwrKoST5D4owEsx+R0eGAEY8=
+
+Name: res/drawable/zoom_no_bars.xml
+SHA1-Digest: vEo+nsJvtmpPY0R/Oo08T6BHzCw=
+
+Name: res/drawable/channellogos_la7.png
+SHA1-Digest: AW59jtT0De4nQ54pJ5yOqvFEuwI=
+
+Name: res/drawable/country_de.png
+SHA1-Digest: kh/8pXyvXhvH05rZHOQxoN85zIA=
+
+Name: res/drawable/btn_rec31.png
+SHA1-Digest: VFiNE1Mx/0fFhIk6s45vcjUYcPI=
+
+Name: res/drawable/topbar_button.xml
+SHA1-Digest: fJBTc5kxf3qqn4n4o2JrA5HeymE=
+
+Name: res/drawable/channellogos_challenge.png
+SHA1-Digest: la2AauKGdco3WbdnWSIpLj71NnM=
+
+Name: res/drawable/channellogos_univision.png
+SHA1-Digest: p8A7XJzIzgL7C/bgxCE6Led+rjo=
+
+Name: res/drawable/channellogos_zdf.png
+SHA1-Digest: iiky4QXwvBWKhW+vOLB0dQoNcnQ=
+
+Name: res/drawable/btn_rec4.png
+SHA1-Digest: Q/X71tlQM3FPb+08m/l+tXDJ8Zc=
+
+Name: res/drawable/channellogos_nieuws.png
+SHA1-Digest: LYZXyyn+DUrv2xHxbgwcEWC9PSI=
+
+Name: res/drawable/topbar_button_pressed.xml
+SHA1-Digest: cwZs//dlpEwBf2lPnyJekNgj79k=
+
+Name: res/drawable/clock_glow_small.png
+SHA1-Digest: E/UU/7lcCbs2ySmZZf9r4C6kt9c=
+
+Name: res/drawable-mdpi/chevron.png
+SHA1-Digest: C5teLP/Nu5/8e9Bb2Wt4rDx5Gl8=
+
+Name: res/drawable/btn_rec_on.xml
+SHA1-Digest: ARHJkMpQNWn5/tqqyDYz3zcao1I=
+
+Name: res/drawable/channellogos_canaleitaliamusica.png
+SHA1-Digest: 0zbEmTYCq9m/2lF6BaOx6l4FSJc=
+
+Name: res/drawable/channellogos_sbsradio2.png
+SHA1-Digest: 0nUR/LwqbAL/M09wvukjp5YM+CU=
+
+Name: res/drawable/btn_rounded_bg_normal.9.png
+SHA1-Digest: a0BkWrsZBHL1ZIjDHXsAODvCeoQ=
+
+Name: res/drawable/channellogos_2tenrtl.png
+SHA1-Digest: ZP677PeWnWbD10qIPbbjykvsiDk=
+
+Name: res/drawable/channel_select_pressed.png
+SHA1-Digest: PlEixuNThy7X8n+e8SHdX06uGqg=
+
+Name: res/drawable/channellogos_kvvu_mh.png
+SHA1-Digest: n/L+IuxPHl328ETgVCsFWn7wzBg=
+
+Name: res/drawable/btn_rec0_selected.png
+SHA1-Digest: IwQ1ikAX43PfwgvD9hamEfgr+pQ=
+
+Name: res/drawable/chevron_next.png
+SHA1-Digest: 6ZGRH0LepGn5cRGuGa4AaSf1wrw=
+
+Name: res/drawable/btn_rec8.png
+SHA1-Digest: uYaCYBt0Zz5k7LGSAYP5a00SHuU=
+
+Name: res/drawable/channellogos_itv2.png
+SHA1-Digest: uyPscjaC7GYu+k9jlw7L4eAbxKY=
+
+Name: res/drawable/btn_rec.xml
+SHA1-Digest: kw4Fomws0Xm9L6OiZhsrkXTO0BU=
+
+Name: res/drawable/channellogos_smiletv.png
+SHA1-Digest: MF/pkCVLv9fzpLMa6D9DhQAlm3U=
+
+Name: res/drawable/zoom_x2_pressed.png
+SHA1-Digest: DRsGQUAQ1UVLvVFgcYa+ZXv1mNw=
+
+Name: res/layout/mediacontrol_view.xml
+SHA1-Digest: JKD+Jgtz3xPqjUjdCgz5nqKvMBE=
+
+Name: res/drawable/av_btn_play_hilite.png
+SHA1-Digest: URd1//81a/F45CytnBGY1NiGUIU=
+
+Name: res/drawable/channellogos_ondacero.png
+SHA1-Digest: stJ2LRDaQmA4zHG2lMiu3ZupMaI=
+
+Name: res/drawable/channellogos_tvnhd.png
+SHA1-Digest: buBW9KVVjhAId6Yhi7KvtotTIIo=
+
+Name: res/drawable/channellogos_cnnint.png
+SHA1-Digest: UyGFn+pRmulIkpMTWTDCo+d5MOc=
+
+Name: res/drawable/channellogos_ritaliasmi.png
+SHA1-Digest: dCHX8N5IcmguCHSvwtuMvH34s90=
+
+Name: res/drawable/country_sg.png
+SHA1-Digest: /sQMg8+lWalbSTjXQWlXBQpEtHA=
+
+Name: res/drawable/country_sm.png
+SHA1-Digest: f8cam7HD49Oh6zRQka09e4aJ3UE=
+
+Name: resources.arsc
+SHA1-Digest: eFDT9ZhErW1Dsi1P9yc5pAI3C/A=
+
+Name: res/drawable/btn_rec14.png
+SHA1-Digest: LI4F+rGwX/JIWy79WjU/d7Yvs3E=
+
+Name: res/drawable/channellogos_fdf.png
+SHA1-Digest: XfEZnebk4TWfk9m2dp0XUOwYSbA=
+
+Name: res/drawable/zoom_black_bars.xml
+SHA1-Digest: laFKpdhg4YjrxF4Ms8ht/vRAEUk=
+
+Name: res/drawable/channellogos_kblr.png
+SHA1-Digest: Uhhcj0841FwHsFOshLmz4eaaNRE=
+
+Name: res/drawable/listitem_monotone_background.xml
+SHA1-Digest: va8kwA4kxuttoS8FYD4cYScO+zI=
+
+Name: res/drawable/channellogos_ondarambla.png
+SHA1-Digest: arVeujOZjChDtCKymZl0ddMuF2I=
+
+Name: res/drawable/channellogos_teletaxitv.png
+SHA1-Digest: YUaivSm8V2AFNDYvMZTBYy780Qk=
+
+Name: res/drawable/country_es.png
+SHA1-Digest: 85/jVI/eCzMPbotCMREWBydjsd4=
+
+Name: res/drawable/btn_inc_normal.png
+SHA1-Digest: XNTQN4d4oq9+8vxZEISq6oNq9SM=
+
+Name: res/drawable/channellogos_premiumcinemacomedy.png
+SHA1-Digest: +4/JsZ611wDChdxx9yr6sRSs3hg=
+
+Name: res/drawable/channellogos_radiohoreb.png
+SHA1-Digest: 7X9q0c0DenZEscWLxjpMWnweNZI=
+
+Name: res/drawable/channellogos_radiopaloma.png
+SHA1-Digest: z1q5ec35m0bCXzBD5JoSm/sWd3Q=
+
+Name: res/drawable/channellogos_raisport2.png
+SHA1-Digest: a3iL983nz8q0VSRK76x4BUCv9oU=
+
+Name: res/drawable/channellogos_etv.png
+SHA1-Digest: nPImylKxBpKMK1oNe0d4FoNShAg=
+
+Name: res/drawable/btn_fwd.xml
+SHA1-Digest: Rxd2BWIwd+nI7IOxysy7DFjokG8=
+
+Name: res/drawable/channellogos_davejavu.png
+SHA1-Digest: Hu27kE0yaJMJhFkHQ7IEjVaPmZs=
+
+Name: res/drawable/channellogos_swr.png
+SHA1-Digest: 5/m/W0yDnxEuW+y2GJIm8ixWd2c=
+
+Name: res/drawable/country_in.png
+SHA1-Digest: bkTIkzVolgvoTTuDqD+3ad/iTFU=
+
+Name: res/drawable/channellogos_premiumcinema.png
+SHA1-Digest: 5PZM1abHO2Af+BUotadJmTTC7+w=
+
+Name: res/drawable/channellogos_rtvnoord.png
+SHA1-Digest: 7LhmBdVzkwe7+gbX5oooNflUzls=
+
+Name: res/drawable/details_preview_top.png
+SHA1-Digest: alfd0HQI+b5X7wvZMCnKQQZ0I2I=
+
+Name: res/anim/grow_from_middle_horizontal.xml
+SHA1-Digest: 9mR3ytbYcwLIyLwn+78C22P9aoc=
+
+Name: res/drawable/country_fi.png
+SHA1-Digest: BYLRdVWs68LaY+50gIWt101nDFU=
+
+Name: res/drawable/zoom_x2.xml
+SHA1-Digest: eib/kmpRI3wd4EEiRXdeTqU+GDc=
+
+Name: res/drawable/icon.png
+SHA1-Digest: CMfs1nzrowfHrSJgJQJVtH8y4dM=
+
+Name: res/drawable/btn_rec11.png
+SHA1-Digest: f/hxaq8uYZTj7WmU4nSieU74fiU=
+
+Name: res/drawable/channellogos_phoenix.png
+SHA1-Digest: t20e3bJH1dKvVWkSwUAkuUrlK74=
+
+Name: res/drawable/country_ve.png
+SHA1-Digest: ESnqPs9MJ+k4jMVawwvS8i7MP6k=
+
+Name: res/drawable/topbar_blue_button_normal.xml
+SHA1-Digest: ZSPDslBwbV1ctoOzIn6EKSZVX30=
+
+Name: res/drawable/channellogos_raisatextra.png
+SHA1-Digest: PMZYyaysdXEF+LrqFUd/vWCDnNc=
+
+Name: res/drawable/channellogos_sfinfo.png
+SHA1-Digest: /Jay72ITU1Ad9bpafzpogIHUJEY=
+
+Name: res/drawable/country_ar.png
+SHA1-Digest: ytqO+f1iPt6IJo49b2c6+as2GHA=
+
+Name: res/drawable-hdpi/tspt_battery.png
+SHA1-Digest: SVkemNgS6vzAA5sQR/mTQl8JQ6U=
+
+Name: res/drawable/channellogos_radiorm.png
+SHA1-Digest: PGqv8YGoHPrpJoFEwfogmtglyXs=
+
+Name: res/drawable/channellogos_cadenadial.png
+SHA1-Digest: sf9XXflyTbwySlV/FwhOS0NSfOk=
+
+Name: res/drawable/channellogos_7digital.png
+SHA1-Digest: T2G7dNxEg7ekMGvvEPbt1PK+JpI=
+
+Name: res/drawable/thumbnail_placeholder.png
+SHA1-Digest: Yxtdn2PUKbIP1syd+/GR9egM3KQ=
+
+Name: res/drawable/country_hu.png
+SHA1-Digest: tjSt7NxN1iWPtQ/Pnak4nMpNUow=
+
+Name: res/drawable/channellogos_canaleitalia1.png
+SHA1-Digest: i7KNCwWMm+AatR+iI43d9GNGN+k=
+
+Name: res/drawable/channellogos_bayerischesfssd.png
+SHA1-Digest: WNoSiXowPeILxfbOCgEme1Azdxo=
+
+Name: res/drawable/channellogos_rneradio4.png
+SHA1-Digest: OtvA8rd1eFwd7clRMqxKKCmiV00=
+
+Name: res/drawable/country_us.png
+SHA1-Digest: rdhikko3o5mqBZuY4rWSVULEQZk=
+
+Name: res/drawable/channellogos_raifdauditorium.png
+SHA1-Digest: xfR3xu+qlTi8UfjeTU+/yBfWFx8=
+
+Name: res/drawable/btn_rec35.png
+SHA1-Digest: XBAqhNcnpT25r+EjvaCW+C3xj/4=
+
+Name: res/drawable/tspt_signal_2.png
+SHA1-Digest: ZIQyGt4cfyIwgL2Q7z8wJMFSjNQ=
+
+Name: res/drawable/channellogos_notturnoitaliano.png
+SHA1-Digest: tdHqkmCzesaWh+2FrPvaRCeqAbc=
+
+Name: res/drawable/channellogos_polsat.png
+SHA1-Digest: m2MvoNGo5UqXJN+eNnp+7RXhMjg=
+
+Name: res/drawable/channel_next_background.png
+SHA1-Digest: tM2uRAbBwkpPf/hNro/PVxpzOlk=
+
+Name: res/drawable/channellogos_komodt.png
+SHA1-Digest: dd/qNfo8/0DauQzc2DdIeN1Oefs=
+
+Name: res/drawable/channellogos_raipremium.png
+SHA1-Digest: MUpPcZ+djdVUM3T+iUizUrSW4ns=
+
+Name: res/drawable/channellogos_one.png
+SHA1-Digest: A8E4wLdZh1lz5KsThRpccumNaU4=
+
+Name: res/drawable/channellogos_schautv.png
+SHA1-Digest: sc9NLjY7vmTeq954z/c55VHhCNo=
+
+Name: res/drawable/channellogos_baratv.png
+SHA1-Digest: HzGuy4fUZcm3WJU8bt1R9tID/ug=
+
+Name: res/drawable/channellogos_catinfo.png
+SHA1-Digest: +xyGE+Q8PI8nIA9GK2Lu97J7aS8=
+
+Name: res/drawable/device_welcome.png
+SHA1-Digest: rXDWkSIkU0dhPaUqRKktH3tLIPc=
+
+Name: res/drawable/channellogos_canalcinema.png
+SHA1-Digest: /HczA81BS9iNLqrAz3BtXiUJk/k=
+
+Name: res/drawable/channellogos_rtvdrenthe.png
+SHA1-Digest: bzkznRP4sg2MWVlDDQZRoljkkX8=
+
+Name: res/drawable/channellogos_canale5.png
+SHA1-Digest: ZqoL1qQXsFBJ5aSmKtAAtOadnHs=
+
+Name: res/drawable/channellogos_bbctwo.png
+SHA1-Digest: NvH/PQ93e0uSO5/Lk+MT9Y5gLEI=
+
+Name: res/drawable/chevron.png
+SHA1-Digest: e/IveNCra9K9znhMZj8AMsQkcYc=
+
+Name: res/drawable/dialog_btn_bg.xml
+SHA1-Digest: m0aCeNRW6tFp8WB0iTAY7WdviQk=
+
+Name: res/drawable-xhdpi/chevron.png
+SHA1-Digest: 8vF5vvaXm2n/o9OdkT44oVjesZU=
+
+Name: res/drawable/channellogos_atv.png
+SHA1-Digest: R+Kk+D3iRtCSbtkeGMVI/XNjaHQ=
+
+Name: res/drawable/country_pe.png
+SHA1-Digest: SpqVVp9NuEdiu2pvAZePILvJ1LE=
+
+Name: res/drawable/channellogos_viva.png
+SHA1-Digest: /wCx49NcT4ysBxNF6E2E8mY2JJs=
+
+Name: res/drawable/channellogos_createcraft.png
+SHA1-Digest: ywgp6Ni0AZrrnFtvOBHP6BFQxb8=
+
+Name: res/drawable/icon_volume1_pressed.png
+SHA1-Digest: HevMmAw8I9+hpfbY9bMJskxw4Sg=
+
+Name: res/layout/frag_recordings.xml
+SHA1-Digest: eMxOGMjnAYmepLH62XigwNGtLG0=
+
+Name: res/drawable/channellogos_raisport1.png
+SHA1-Digest: 8MRbD2EzFOBKbAtpb4RbH29thQA=
+
+Name: res/drawable/button_remove_rotated.png
+SHA1-Digest: JLmFl7YleE/zC4Ppp6R47IM6WB0=
+
+Name: res/drawable/country_ua.png
+SHA1-Digest: TyPc7hcEuzveQW/I8zMNu9FUU7E=
+
+Name: res/drawable/channellogos_33.png
+SHA1-Digest: DgpZloWDEGHnRrWvwfp8mQCpt78=
+
+Name: res/drawable/btn_dec_normal.png
+SHA1-Digest: Az58nWRAAI/lEOqSFFlilv8Lz6c=
+
+Name: res/drawable/channellogos_sat1.png
+SHA1-Digest: EyyQh/hgUd6k1QPGqzlAw7hlBqo=
+
+Name: res/drawable/channellogos_tendigital.png
+SHA1-Digest: NcFx9gIiBfK6AgPBcFHR1vfatec=
+
+Name: res/drawable/channellogos_servustv.png
+SHA1-Digest: vC8yv1wRd139WkMbKLBha/J8yBI=
+
+Name: res/drawable/channellogos_smashhits.png
+SHA1-Digest: sLuZzvZctw2kZMGuGzmHHOHUEAE=
+
+Name: res/drawable/channellogos_mtv.png
+SHA1-Digest: Q+uNTYwX+w9mlFeJZmpdD4pRCQc=
+
+Name: res/drawable/channellogos_sf1.png
+SHA1-Digest: LpZp2GpvylM7XH7pW+0wgKqGwZY=
+
+Name: res/drawable/icon_volume2.xml
+SHA1-Digest: vHhcq3V15ewOmBmX7SCpC/4OyVw=
+
+Name: res/drawable/table_row_selected_81.9.png
+SHA1-Digest: O46uNzgZzGSGc6e/TwqF1EsGI2Q=
+
+Name: res/drawable/channellogos_quest.png
+SHA1-Digest: HejvEXCGWgjaz3j+aOqBn+ZPPTc=
+
+Name: res/drawable/channellogos_bbcr5l.png
+SHA1-Digest: WavtGGwtSzF5pz3ks+/w7Olcpes=
+
+Name: res/drawable/channellogos_ilch10.png
+SHA1-Digest: RK0wHeJz9OR0R0ug8QPm4M+5uEo=
+
+Name: res/drawable/channellogos_orfeins.png
+SHA1-Digest: ppk32dVFaXORL91O3Nd166435q4=
+
+Name: res/drawable/channellogos_babestation.png
+SHA1-Digest: +Gi7FjsEZbgAHItSgfE/IxTEfk4=
+
+Name: res/drawable/channellogos_gemstv.png
+SHA1-Digest: KMSyknrQ1byZfrh0r7Zj6UI/gY4=
+
+Name: res/drawable/channellogos_rtl2.png
+SHA1-Digest: 2YeJ3gb9GYZRCXWwdHYpvSTcRb0=
+

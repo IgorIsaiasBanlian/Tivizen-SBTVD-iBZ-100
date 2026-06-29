@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="EyeTVAppTheme" parent="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
+    <style name="AlertTheme" parent="@android:style/Theme.Translucent.NoTitleBar" />
+    <style name="AlertTheme2" parent="@android:style/Theme.Dialog">
+        <item name="android:colorForeground">#fff</item>
+        <item name="android:colorBackground">#fff</item>
+        <item name="android:windowBackground">@drawable/translucent_background</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="fill_parent">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+    <style name="vertical_and_fill_parent" parent="@style/fill_parent">
+        <item name="android:orientation">vertical</item>
+    </style>
+    <style name="horizontal_and_fill_parent" parent="@style/fill_parent">
+        <item name="android:orientation">horizontal</item>
+    </style>
+    <style name="wrap2">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="row_of_items">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="complete_column_of_items">
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="stdscreen_background" parent="@style/vertical_and_fill_parent">
+        <item name="android:background">@drawable/strip_background</item>
+    </style>
+    <style name="stdscreen_black_background" parent="@style/vertical_and_fill_parent">
+        <item name="android:background">@drawable/black_background</item>
+    </style>
+    <style name="vertical_pane_for_fragments">
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/black_background</item>
+        <item name="android:layout_width">0.0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="topbar_button">
+        <item name="android:background">@drawable/topbar_button</item>
+        <item name="android:paddingLeft">@dimen/std_padding</item>
+        <item name="android:paddingTop">4.0dp</item>
+        <item name="android:paddingRight">@dimen/std_padding</item>
+        <item name="android:paddingBottom">4.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_centerVertical">true</item>
+    </style>
+    <style name="topbar_text_button" parent="@style/topbar_button">
+        <item name="android:textSize">@dimen/small_text</item>
+        <item name="android:paddingTop">0.0dp</item>
+        <item name="android:paddingBottom">0.0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">@dimen/x3_0</item>
+        <item name="android:minHeight">@dimen/std_padding</item>
+    </style>
+    <style name="ImportantText">
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="RecTitle" parent="@style/ImportantText">
+        <item name="android:textSize">15.0sp</item>
+    </style>
+    <style name="SubtitleTextLine">
+        <item name="android:textSize">@dimen/std_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#cccccccc</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="listitem_leftbox">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_width">@dimen/p81</item>
+        <item name="android:layout_height">@dimen/p81</item>
+    </style>
+    <style name="listitem_thumbnail" parent="@style/listitem_leftbox">
+        <item name="android:scaleType">center</item>
+    </style>
+    <style name="stdlist">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:divider">@android:color/transparent</item>
+        <item name="android:dividerHeight">1.0px</item>
+    </style>
+    <style name="stdlistitem" parent="@style/horizontal_and_fill_parent">
+        <item name="android:background">@drawable/listitem_category</item>
+        <item name="android:minHeight">@dimen/p81</item>
+    </style>
+    <style name="stdlistitem_textview" parent="@style/stdlistitem">
+        <item name="android:textSize">@dimen/std_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">center_vertical</item>
+    </style>
+    <style name="small_listitem" parent="@style/horizontal_and_fill_parent">
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/listitem_monotone_background</item>
+        <item name="android:minHeight">@dimen/x2</item>
+    </style>
+    <style name="small_listitem_textview" parent="@style/small_listitem">
+        <item name="android:textSize">@dimen/std_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">center_vertical</item>
+    </style>
+    <style name="listitem_stack_of_lines">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">fill_horizontal|center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingLeft">4.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="listitem_line_of_text">
+        <item name="android:textSize">15.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="listitem_title" parent="@style/listitem_line_of_text">
+        <item name="android:textSize">@dimen/std_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">@dimen/extratiny_padding</item>
+    </style>
+    <style name="listitem_subtitle" parent="@style/listitem_line_of_text">
+        <item name="android:textSize">@dimen/small_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">@dimen/extratiny_padding</item>
+    </style>
+    <style name="listitem_right_image">
+        <item name="android:paddingRight">4.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+    <style name="listitem_chevron" parent="@style/listitem_right_image">
+        <item name="android:src">@drawable/chevron</item>
+    </style>
+    <style name="form_input_field">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:lines">1</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="form_button" parent="@style/topbar_text_button">
+        <item name="android:textSize">@dimen/dialog_button_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/dialog_btn_bg</item>
+        <item name="android:layout_height">@dimen/one_and_half_padding</item>
+        <item name="android:layout_margin">@dimen/std_padding</item>
+        <item name="android:minWidth">@dimen/quintuple_padding</item>
+    </style>
+    <style name="form_compact_button" parent="@style/form_button">
+        <item name="android:textSize">@dimen/small_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/dialog_btn_bg</item>
+        <item name="android:layout_height">@dimen/one_and_quoter_padding</item>
+        <item name="android:layout_margin">@dimen/x0_25</item>
+        <item name="android:minWidth">@dimen/triple_padding</item>
+    </style>
+    <style name="form_compact_wide_button" parent="@style/form_compact_button">
+        <item name="android:paddingLeft">@dimen/x0_25</item>
+        <item name="android:paddingRight">@dimen/x0_25</item>
+        <item name="android:minWidth">@dimen/quadruple_padding</item>
+    </style>
+    <style name="remove_button_confirm" parent="@style/wrap2">
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/topbar_red_button_normal</item>
+        <item name="android:layout_marginRight">@dimen/x0_5</item>
+        <item name="android:minWidth">@dimen/x3_0</item>
+        <item name="android:minHeight">@dimen/x1_5</item>
+        <item name="android:shadowColor">#ff000000</item>
+    </style>
+    <style name="progress_loading_content" parent="@android:attr/progressBarStyle">
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:padding">@dimen/x2</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="popup_printer_options">
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/bg_darkblue_with_rounded_corners</item>
+        <item name="android:layout_width">@dimen/popup_printer_options_width</item>
+        <item name="android:layout_height">@dimen/popup_printer_options_height</item>
+    </style>
+    <style name="option_printer">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/option_printer_height</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="image_button" parent="@style/wrap2">
+        <item name="android:background">#00000000</item>
+    </style>
+    <style name="frag_home_mode_text" parent="@style/fill_parent">
+        <item name="android:textSize">@dimen/std_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffeeeeee</item>
+        <item name="android:gravity">left</item>
+    </style>
+    <style name="rounded_corners_frame">
+        <item name="android:padding">@dimen/x0_25</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">@dimen/x1</item>
+        <item name="android:layout_marginTop">@dimen/x1</item>
+        <item name="android:layout_marginRight">@dimen/x1</item>
+        <item name="android:layout_marginBottom">@dimen/x1</item>
+        <item name="android:foreground">@drawable/listitem_corner</item>
+        <item name="android:foregroundGravity">fill</item>
+    </style>
+    <style name="tiled_item_settings">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:background">@drawable/listitem_monotone_background</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/settings_tiled_item_height</item>
+        <item name="android:minHeight">@dimen/settings_tiled_item_height</item>
+    </style>
+    <style name="tiled_item_settings_base_text">
+        <item name="android:textSize">@dimen/settings_tiled_item_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:drawablePadding">@dimen/settings_tiled_item_drawable_padding</item>
+    </style>
+    <style name="tiled_item_settings_text_left" parent="@style/tiled_item_settings_base_text">
+        <item name="android:textColor">@color/listitem_tiled_text_color_left</item>
+        <item name="android:layout_gravity">left|center</item>
+        <item name="android:paddingLeft">@dimen/settings_tiled_item_padding_horizontal</item>
+    </style>
+    <style name="tiled_item_settings_text_right" parent="@style/tiled_item_settings_base_text">
+        <item name="android:textColor">@color/listitem_tiled_text_color_right</item>
+        <item name="android:layout_gravity">right|center</item>
+        <item name="android:paddingRight">@dimen/settings_tiled_item_padding_horizontal</item>
+    </style>
+    <style name="tiled_item_settings_with_checkbox" parent="@style/tiled_item_settings">
+        <item name="android:textSize">@dimen/settings_tiled_item_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/listitem_tiled_text_color_left</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">@dimen/settings_tiled_item_padding_horizontal</item>
+        <item name="android:paddingRight">@dimen/settings_tiled_item_padding_horizontal</item>
+    </style>
+    <style name="tiled_item_settings_sort_channel_name" parent="@style/tiled_item_settings_base_text">
+        <item name="android:textColor">@color/listitem_tiled_text_color_left</item>
+        <item name="android:layout_gravity">left|center</item>
+        <item name="android:paddingLeft">@dimen/settings_tiled_item_padding_horizontal</item>
+        <item name="android:layout_weight">2.0</item>
+    </style>
+    <style name="tiled_item_settings_sort_channels_button_move">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:padding">@dimen/settings_tiled_item_button_move_padding</item>
+        <item name="android:layout_width">@dimen/settings_tiled_item_button_move_width</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:src">@drawable/band</item>
+        <item name="android:scaleType">fitXY</item>
+    </style>
+    <style name="tiled_item_settings_sort_channels_button_delete">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:padding">@dimen/settings_tiled_item_button_delete_padding</item>
+        <item name="android:layout_width">@dimen/settings_tiled_item_button_delete_width</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:src">@drawable/button_remove</item>
+        <item name="android:scaleType">fitXY</item>
+    </style>
+    <style name="tiled_item_settings_sort_channels_button_delete_confirm">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/button_red</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_margin">@dimen/settings_tiled_item_button_padding</item>
+        <item name="android:text">@string/button_delete</item>
+    </style>
+    <style name="channel_item_popup">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:background">@drawable/listitem_channel_popup</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:minHeight">@dimen/channel_item_popup_height</item>
+    </style>
+    <style name="channel_item_popup_icon">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">@dimen/channel_item_popup_height</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:adjustViewBounds">true</item>
+    </style>
+    <style name="channel_item_popup_padding">
+        <item name="android:layout_width">@dimen/channel_item_popup_padding</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="channel_item_popup_text">
+        <item name="android:textSize">@dimen/channel_item_popup_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="channel_item">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:background">@drawable/listitem_channel</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:minHeight">@dimen/channel_item_height</item>
+    </style>
+    <style name="channel_item_channel_number">
+        <item name="android:textSize">@dimen/channel_item_text_size_channel_number</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_width">@dimen/channel_item_height</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="channel_item_channel_icon">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_width">@dimen/channel_item_height</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:adjustViewBounds">true</item>
+        <item name="android:maxWidth">@dimen/channel_item_icon_size</item>
+        <item name="android:maxHeight">@dimen/channel_item_icon_size</item>
+    </style>
+    <style name="channel_item_channel_name">
+        <item name="android:textSize">@dimen/channel_item_text_size_channel_name</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="channel_item_epg">
+        <item name="android:textSize">@dimen/channel_item_text_size_epg</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#aaaaba</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="channel_item_channel_name_and_epg_container">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">fill_horizontal|center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="channel_item_chevron">
+        <item name="android:paddingRight">@dimen/channel_item_chevron_padding_right</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:src">@drawable/chevron</item>
+    </style>
+    <style name="country_item_popup" parent="@style/channel_item_popup">
+        <item name="android:textSize">@dimen/country_item_popup_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">@dimen/country_item_popup_padding</item>
+        <item name="android:minHeight">@dimen/country_item_popup_height</item>
+        <item name="android:drawablePadding">@dimen/country_item_popup_padding</item>
+    </style>
+    <style name="category_item">
+        <item name="android:textSize">@dimen/category_item_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/listitem_category</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:minHeight">@dimen/category_item_height</item>
+    </style>
+    <style name="category_item_tablet" parent="@style/category_item">
+        <item name="android:textSize">@dimen/category_item_text_size_tablet</item>
+    </style>
+    <style name="satellite_item">
+        <item name="android:textSize">@dimen/satellite_item_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/listitem_satellite</item>
+        <item name="android:paddingLeft">@dimen/satellite_item_padding_left</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:minHeight">@dimen/satellite_item_height</item>
+    </style>
+    <style name="navigation_bar">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:background">@drawable/topbar_background</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/navigation_bar_height</item>
+    </style>
+    <style name="navigation_bar_caption">
+        <item name="android:textSize">@dimen/navigation_bar_caption_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:focusable">false</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:layout_centerHorizontal">true</item>
+        <item name="android:layout_centerVertical">true</item>
+    </style>
+    <style name="navigation_bar_button_blue">
+        <item name="android:textSize">@dimen/navigation_bar_button_blue_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/button_blue</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/navigation_bar_button_blue_height</item>
+        <item name="android:layout_margin">@dimen/navigation_bar_button_blue_padding</item>
+        <item name="android:text">@string/button_done</item>
+    </style>
+    <style name="navigation_bar_button_black">
+        <item name="android:textSize">@dimen/navigation_bar_button_black_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/button_black</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/navigation_bar_button_black_height</item>
+        <item name="android:layout_margin">@dimen/navigation_bar_button_black_padding</item>
+        <item name="android:text">@string/button_done</item>
+    </style>
+    <style name="navigation_bar_button_back">
+        <item name="android:textSize">@dimen/navigation_bar_button_back_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/button_back</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/navigation_bar_button_back_height</item>
+        <item name="android:layout_margin">@dimen/navigation_bar_button_back_padding</item>
+        <item name="android:text">@string/button_back</item>
+    </style>
+    <style name="navigation_bar_channels">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/navigation_bar_channels_height</item>
+    </style>
+    <style name="navigation_bar_channels_button_base">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_width">@dimen/navigation_bar_channels_prev_next_button_width</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:scaleType">center</item>
+    </style>
+    <style name="navigation_bar_channels_button_prev" parent="@style/navigation_bar_channels_button_base">
+        <item name="android:background">@drawable/topbar_prev_button</item>
+        <item name="android:src">@drawable/browser_back_button</item>
+    </style>
+    <style name="navigation_bar_channels_button_next" parent="@style/navigation_bar_channels_button_base">
+        <item name="android:background">@drawable/topbar_next_button</item>
+        <item name="android:src">@drawable/browser_forward_button</item>
+    </style>
+    <style name="navigation_bar_channels_popup_button">
+        <item name="android:textSize">@dimen/navigation_bar_channels_popup_button_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#fefefe</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/topbar_channel_button</item>
+        <item name="android:layout_width">@dimen/navigation_bar_channels_popup_button_width</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+    <style name="navigation_bar_settings">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+    <style name="navigation_bar_settings_icon">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/transparent</item>
+        <item name="android:layout_width">@dimen/navigation_bar_settings_icon_width</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+    <style name="autoscan_button_country">
+        <item name="android:textSize">@dimen/autoscan_button_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/button_black</item>
+        <item name="android:paddingLeft">@dimen/autoscan_button_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/autoscan_button_padding_vertical</item>
+        <item name="android:paddingRight">@dimen/autoscan_button_padding_horizontal</item>
+        <item name="android:paddingBottom">@dimen/autoscan_button_padding_vertical</item>
+        <item name="android:layout_width">0.0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">@dimen/autoscan_button_minimum_width</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:drawablePadding">@dimen/autoscan_button_country_icon_padding_left</item>
+    </style>
+    <style name="autoscan_button_scan">
+        <item name="android:textSize">@dimen/autoscan_button_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/button_blue</item>
+        <item name="android:paddingLeft">@dimen/autoscan_button_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/autoscan_button_padding_vertical</item>
+        <item name="android:paddingRight">@dimen/autoscan_button_padding_horizontal</item>
+        <item name="android:paddingBottom">@dimen/autoscan_button_padding_vertical</item>
+        <item name="android:layout_width">0.0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">@dimen/autoscan_button_minimum_width</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="channellist_download_text">
+        <item name="android:textSize">@dimen/channellist_download_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center|bottom</item>
+        <item name="android:layout_gravity">center|bottom</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">0.4</item>
+    </style>
+    <style name="device_not_supported_button_ok" parent="@style/autoscan_button_country" />
+    <style name="device_not_supported_button_tell_us" parent="@style/autoscan_button_scan" />
+</resources>

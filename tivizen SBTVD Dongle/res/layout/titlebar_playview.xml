@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/titlebar_playview" style="@style/navigation_bar"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/btn_left" style="@style/navigation_bar_button_blue" />
+    <View android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="3.0" />
+    <LinearLayout style="@style/navigation_bar_channels">
+        <ImageButton android:id="@id/btn_channel_prev" android:contentDescription="@android:string/untitled" style="@style/navigation_bar_channels_button_prev" />
+        <Button android:id="@id/btn_channel" style="@style/navigation_bar_channels_popup_button" />
+        <ImageButton android:id="@id/btn_channel_next" android:contentDescription="@android:string/untitled" style="@style/navigation_bar_channels_button_next" />
+    </LinearLayout>
+    <View android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="2.0" />
+    <LinearLayout style="@style/navigation_bar_settings">
+        <ImageButton android:id="@id/btn_settings" android:src="@drawable/settings_gear_icon" android:contentDescription="@android:string/untitled" style="@style/navigation_bar_settings_icon" />
+        <ImageButton android:id="@id/btn_sound_vol" android:src="@drawable/volume_level_list" android:contentDescription="@android:string/untitled" style="@style/navigation_bar_settings_icon" />
+        <ImageButton android:id="@id/btn_scale" android:src="@drawable/zoom_black_bars" android:contentDescription="@android:string/untitled" style="@style/navigation_bar_settings_icon" />
+        <Button android:id="@id/btn_debug" android:visibility="gone" android:text="@string/debug" style="@style/navigation_bar_button_black" />
+        <View android:layout_width="@dimen/navigation_bar_settings_right_spacing" android:layout_height="match_parent" />
+    </LinearLayout>
+</LinearLayout>

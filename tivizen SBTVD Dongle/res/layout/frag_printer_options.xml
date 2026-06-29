@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/popup_printer_options"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar_with_navi" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_gray_with_rounded_corners" android:padding="@dimen/x0_5" android:weightSum="3.0" style="@style/fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/select_printer" android:background="@drawable/select_printer_background" android:padding="@dimen/x0_5" android:clickable="true" android:weightSum="2.0" style="@style/option_printer">
+            <TextView android:textSize="@dimen/std_text" android:textStyle="bold" android:textColor="#ff000000" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/caption_printer" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/std_text" android:textColor="#77f" android:gravity="right" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/select_printer" android:layout_weight="1.0" />
+            <ImageView android:paddingLeft="@dimen/x0_25" android:src="@drawable/chevron" style="@style/wrap2" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/bg_white_with_corners_and_border" android:padding="@dimen/x0_5" android:layout_marginTop="@dimen/x0_5" android:layout_marginBottom="@dimen/x0_5" android:weightSum="2.0" style="@style/option_printer">
+            <include layout="@layout/button_inc_dec" />
+        </LinearLayout>
+        <Button android:textSize="@dimen/std_text" android:textStyle="bold" android:id="@id/btn_print" android:text="@string/button_print" style="@style/option_printer" />
+    </LinearLayout>
+</LinearLayout>

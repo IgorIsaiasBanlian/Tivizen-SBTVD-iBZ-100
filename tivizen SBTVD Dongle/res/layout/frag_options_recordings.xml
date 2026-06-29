@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_darkblue_with_rounded_corners" android:padding="@dimen/x0_5" android:layout_width="@dimen/popup_options_recordings_width" style="@style/wrap2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/listview_with_rounded_corners" />
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/stdlistitem"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/thumbnail" android:src="@drawable/thumbnail_placeholder" android:scaleType="centerCrop" style="@style/listitem_thumbnail" />
+    <LinearLayout style="@style/listitem_stack_of_lines">
+        <TextView android:textColor="#fff" android:id="@id/title" style="@style/listitem_title" />
+        <TextView android:id="@id/subtitle" style="@style/listitem_subtitle" />
+    </LinearLayout>
+    <ImageView android:id="@id/chevron" style="@style/listitem_chevron" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:baselineAligned="false" style="@style/fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/vertical_pane_for_fragments">
+        <include layout="@layout/titlebar_main" />
+        <ListView android:id="@id/stdlist" style="@style/stdlist" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/fragment_panel" android:layout_width="0.0dp" android:layout_weight="@integer/fragment_panel_weight" style="@style/vertical_pane_for_fragments" />
+</LinearLayout>

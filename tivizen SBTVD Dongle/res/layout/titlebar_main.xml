@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/titlebar" style="@style/navigation_bar"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/btn_left" android:visibility="gone" android:layout_alignParentLeft="true" style="@style/navigation_bar_button_blue" />
+    <TextView android:id="@id/caption" android:layout_alignLeft="@id/titlebar" android:layout_alignTop="@id/titlebar" android:layout_alignRight="@id/titlebar" android:layout_alignBottom="@id/titlebar" style="@style/navigation_bar_caption" />
+</RelativeLayout>

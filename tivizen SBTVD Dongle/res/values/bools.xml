@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="netstream">false</bool>
+    <bool name="tivizen">true</bool>
+    <bool name="satip">false</bool>
+    <bool name="feature_timeshift">false</bool>
+    <bool name="feature_recordings">false</bool>
+    <bool name="feature_play_in_background">false</bool>
+    <bool name="feature_epg">false</bool>
+    <bool name="feature_epg_current_next">false</bool>
+    <bool name="feature_geo_location">false</bool>
+    <bool name="feature_tivizen_extended_settings">false</bool>
+    <bool name="feature_subtitle">false</bool>
+    <bool name="feature_teletext">false</bool>
+    <bool name="feature_sharing">false</bool>
+    <bool name="feature_discovery_ssdp">false</bool>
+    <bool name="feature_discovery_bonjour">true</bool>
+    <bool name="debug_feature_add_fake_devices">false</bool>
+    <bool name="debug_feature_player">false</bool>
+    <bool name="debug_feature_ignore_cpu_requirements">false</bool>
+    <bool name="time_limit">false</bool>
+</resources>

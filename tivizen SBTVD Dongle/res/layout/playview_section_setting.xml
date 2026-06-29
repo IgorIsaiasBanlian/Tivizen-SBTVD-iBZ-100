@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/vertical_and_fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/caption" android:paddingLeft="@dimen/x1_5" android:text="@string/dummy" style="@style/SubtitleTextLine" />
+    <include layout="@layout/listview_with_rounded_corners" />
+</LinearLayout>

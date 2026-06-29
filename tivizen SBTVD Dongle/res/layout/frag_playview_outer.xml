@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/frag_playview" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/screenshot" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:contentDescription="@android:string/untitled" />
+        <ImageView android:id="@id/bg_player" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/eyetv_bg_audio" android:scaleType="fitCenter" android:contentDescription="@android:string/untitled" />
+    </RelativeLayout>
+    <include android:id="@id/epgpanel" layout="@layout/epgpanel" />
+    <FrameLayout android:layout_above="@id/epgpanel" android:layout_centerHorizontal="true" style="@style/wrap2">
+        <include layout="@layout/mediacontrol_view" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/message_control" android:paddingBottom="@dimen/x6" android:visibility="gone" android:layout_centerInParent="true" style="@style/wrap2">
+        <TextView android:textSize="@dimen/very_big_text" android:textStyle="bold" android:id="@id/message" android:paddingBottom="@dimen/x0_25" android:text="@string/msg_no_signal" style="@style/wrap2" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" style="@style/wrap2">
+            <TextView android:textSize="@dimen/large_text" android:paddingRight="@dimen/x0_5" android:text="@string/text_more_info" style="@style/wrap2" />
+            <ImageButton android:id="@id/btn_more_info" android:background="#00000000" android:src="@drawable/arrow_moreinfo_2x" android:contentDescription="@android:string/untitled" style="@style/wrap2" />
+        </LinearLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@id/progress" android:paddingBottom="@dimen/x5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="?android:attr/progressBarStyle" />
+</RelativeLayout>

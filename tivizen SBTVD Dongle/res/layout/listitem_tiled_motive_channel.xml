@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/tiled_item_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/remove" style="@style/tiled_item_settings_sort_channels_button_delete" />
+    <TextView android:id="@id/title" style="@style/tiled_item_settings_sort_channel_name" />
+    <ImageView android:id="@id/band" style="@style/tiled_item_settings_sort_channels_button_move" />
+    <Button android:id="@id/confirm" style="@style/tiled_item_settings_sort_channels_button_delete_confirm" />
+    <ImageView android:layout_width="@dimen/settings_tiled_item_button_right_padding" android:layout_height="match_parent" />
+</LinearLayout>
