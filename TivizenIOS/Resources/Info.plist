@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key><string>pt_BR</string>
+  <key>CFBundleExecutable</key><string>Tivizen</string>
+  <key>CFBundleIdentifier</key><string>br.preservacao.tivizen.ibz100</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleName</key><string>Tivizen</string>
+  <key>CFBundleDisplayName</key><string>Tivizen</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>0.1</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleSupportedPlatforms</key><array><string>iPhoneOS</string></array>
+  <key>CFBundleIconFiles</key><array><string>Icon.png</string><string>Icon@2x.png</string></array>
+  <key>MinimumOSVersion</key><string>6.0</string>
+  <key>LSRequiresIPhoneOS</key><true/>
+  <key>UIDeviceFamily</key><array><integer>1</integer></array>
+  <key>UIRequiredDeviceCapabilities</key><array><string>armv7</string></array>
+  <key>UIStatusBarStyle</key><string>UIStatusBarStyleBlackOpaque</string>
+  <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+  <key>UIBackgroundModes</key><array><string>audio</string></array>
+
+  <!-- ATENCAO: a string REAL do protocolo MFi do iBZ-100 nao esta documentada em lugar nenhum
+       do repositorio. As entradas abaixo sao PALPITES. O iOS so mostra ao app os acessorios
+       cujo protocolo esteja declarado aqui. Veja o README ("Descobrindo o protocolo"). -->
+  <key>UISupportedExternalAccessoryProtocols</key>
+  <array>
+    <string>com.tivizen.ibz100</string>
+    <string>com.tivizen.ibz-100</string>
+    <string>com.tivizen.sbtvd</string>
+    <string>com.tivizen.tv</string>
+    <string>com.tivizen.dongle</string>
+    <string>com.tivizen.data</string>
+    <string>com.tivizen.control</string>
+    <string>com.tivizen.oneseg</string>
+    <string>com.aprotech.tivizen</string>
+    <string>com.aprotech.ibz100</string>
+    <string>com.geniatech.tivizen</string>
+    <string>com.geniatech.mobiletv</string>
+    <string>com.geniatech.ibz100</string>
+    <string>com.icube.tivizen</string>
+    <string>kr.co.icube.tivizen</string>
+    <string>com.valups.tivizen</string>
+    <string>com.valups.glovane</string>
+    <string>com.elgato.eyetv.tivizen</string>
+    <string>com.elgato.tivizen</string>
+    <string>com.siano.sms</string>
+    <string>com.siano.isdbt</string>
+  </array>
+</dict>
+</plist>
