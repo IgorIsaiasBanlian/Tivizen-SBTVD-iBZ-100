@@ -3,7 +3,7 @@
 # Antes: sudo apt install clang git make autoconf automake libtool libssl-dev libplist-dev pkg-config python3
 set -euo pipefail
 cd "$(dirname "$0")/.."; mkdir -p toolchain/bin toolchain/src; R="$PWD/toolchain"
-[ -d "$R/sdks/iPhoneOS9.3.sdk" ] || tools/baixar_sdk.sh "$R/sdks/iPhoneOS9.3.sdk"
+[ -d "$R/sdks/iPhoneOS9.3.sdk" ] || bash tools/baixar_sdk.sh "$R/sdks/iPhoneOS9.3.sdk"
 if [ ! -x "$R/bin/ld" ]; then              # ld64-264.3: a ultima versao que le .tbd sem a libtapi
   git clone -q --depth 1 -b 886-ld64-264.3 https://github.com/tpoechtrager/cctools-port "$R/src/cctools-port"; cd "$R/src/cctools-port/cctools"
   ./configure --target=arm-apple-darwin11 --disable-lto-support CC=clang CXX=clang++ \

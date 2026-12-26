@@ -1,10 +1,12 @@
 #import <Foundation/Foundation.h>
 extern NSString *const EAAccessoryDidConnectNotification, *const EAAccessoryDidDisconnectNotification, *const EAAccessoryKey;
-@interface EAAccessory : NSObject
-@property (nonatomic, copy) NSString *name, *manufacturer, *modelNumber; @property (nonatomic) NSUInteger connectionID; @property (nonatomic, copy) NSArray *protocolStrings;
+@interface EAAccessoryInternal : NSObject { @public NSArray *_protocols; }
+@end
+@interface EAAccessory : NSObject { EAAccessoryInternal *_internal; }
+@property (nonatomic, copy) NSString *name, *manufacturer, *modelNumber, *serialNumber, *firmwareRevision, *hardwareRevision; @property (nonatomic) NSUInteger connectionID; @property (nonatomic) BOOL connected; @property (nonatomic, copy) NSArray *protocolStrings;
 @end
 @interface EAAccessoryManager : NSObject
-+ (EAAccessoryManager *)sharedAccessoryManager; - (void)registerForLocalNotifications;
++ (EAAccessoryManager *)sharedAccessoryManager; - (void)registerForLocalNotifications; - (NSArray *)connectedAccessories;
 @end
 @interface EASession : NSObject
 - (id)initWithAccessory:(EAAccessory *)a forProtocol:(NSString *)p;

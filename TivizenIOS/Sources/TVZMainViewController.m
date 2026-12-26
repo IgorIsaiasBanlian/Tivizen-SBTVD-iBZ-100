@@ -43,7 +43,7 @@ enum { ALERT_TUNE = 1, ALERT_PROTOCOL };
 - (void)viewDidLoad {
   [super viewDidLoad]; self.view.backgroundColor = [UIColor blackColor];
   _top = [[UIView alloc] initWithFrame:CGRectZero]; [self.view addSubview:_top];
-  _status = [self label:14 color:[UIColor whiteColor] in:_top]; _status.adjustsFontSizeToFitWidth = YES;
+  _status = [self label:14 color:[UIColor whiteColor] in:_top]; _status.adjustsFontSizeToFitWidth = YES; _status.minimumScaleFactor = 0.7;
   _signal = [[TVZSignalView alloc] initWithFrame:CGRectZero]; _signal.backgroundColor = [UIColor blackColor]; _signal.percent = -1; _signal.isAccessibilityElement = YES; _signal.accessibilityLabel = @"Sinal"; [_top addSubview:_signal];
   _table = [[UITableView alloc] initWithFrame:CGRectZero style:UITableViewStylePlain]; _table.dataSource = self; _table.delegate = self; [self.view addSubview:_table];
   _program = [self label:13 color:[UIColor lightGrayColor] in:self.view]; _program.numberOfLines = 2;
@@ -105,7 +105,7 @@ enum { ALERT_TUNE = 1, ALERT_PROTOCOL };
   NSString *t = @"", *h = nil; BOOL busy = NO;
   switch (_rx.phase) {
     case TVZPhaseIdle: t = @"Desconectado"; h = @"Toque em Mais > Reconectar"; break;
-    case TVZPhaseNoAccessory: t = @"Dongle não encontrado"; h = @"Encaixe o Tivizen no iPhone.\nSe já está encaixado, abra Mais > Diagnóstico."; break;
+    case TVZPhaseNoAccessory: t = @"Dongle não encontrado"; h = @"Encaixe o Tivizen no iPhone.\nSe já encaixou, veja Mais > Diagnóstico."; break;
     case TVZPhaseConnecting: t = @"Conversando com o dongle…"; busy = YES; break;
     case TVZPhaseFirmware: t = @"Preparando o sintonizador…"; busy = YES; break;
     case TVZPhaseReady: t = @"Dongle pronto"; h = _rx.channels.count ? @"Escolha um canal" : @"Toque em Buscar canais"; break;
@@ -113,6 +113,7 @@ enum { ALERT_TUNE = 1, ALERT_PROTOCOL };
     case TVZPhaseLive: t = [NSString stringWithFormat:@"%@ · canal %d", [self nameOf:_rx.channel], _rx.channel]; busy = _player == nil; if (busy) h = @"Carregando vídeo…"; break;
     case TVZPhaseFailed: t = @"O dongle não respondeu"; h = @"Abra Mais > Diagnóstico e Mais > Log.\nOs detalhes ajudam a corrigir o app."; break;
   }
+  if (_rx.scanning) { h = @"Buscando canais…\nPode levar alguns minutos."; busy = YES; }
   if (_rx.recording) t = [@"● REC  " stringByAppendingString:t];
   if (_rx.demo) t = [t stringByAppendingString:@"  [demo]"];
   if (!_rx.scanning) _status.text = t;
